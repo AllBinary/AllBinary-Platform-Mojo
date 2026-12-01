@@ -1,0 +1,39 @@
+# jpackage org.allbinary.physics.movement
+# jclass SimpleGravityVelocityMovement extends BasicConstantVelocityMovement
+# jfield SimpleGravityVelocityMovement gravityUtil
+var SimpleGravityVelocityMovement__sinit: Int64 = 0
+def SimpleGravityVelocityMovement__clinit(mut j: JS) -> Int64:
+    if (j.SimpleGravityVelocityMovement__sinit != 0):
+        return 0
+    j.SimpleGravityVelocityMovement__sinit = 1
+    _ = BasicConstantVelocityMovement__clinit(j)
+    return 0
+def SimpleGravityVelocityMovement__initFields(mut j: JS, var this: Int64) -> Int64:
+    _ = SimpleGravityVelocityMovement__uset_gravityUtil(j, this, GravityUtil__s_getInstance_0(j))
+    if (j.jexc != 0):
+        return 0
+    return 0
+def SimpleGravityVelocityMovement__init_1(mut j: JS, var this: Int64, var p_speedBasicDecimal: Int64) -> Int64:
+    var l_speedBasicDecimal: Int64 = p_speedBasicDecimal
+    _ = BasicConstantVelocityMovement__init_2(j, this, l_speedBasicDecimal, VelocityProperties__new_2(j, ji(j, jm_getUnscaled_0(j, l_speedBasicDecimal)), ji(j, jm_getUnscaled_0(j, l_speedBasicDecimal))))
+    if (j.jexc != 0):
+        return 0
+    _ = SimpleGravityVelocityMovement__initFields(j, this)
+    return 0
+def SimpleGravityVelocityMovement__new_1(mut j: JS, var p_speedBasicDecimal: Int64) -> Int64:
+    _ = SimpleGravityVelocityMovement__clinit(j)
+    var this: Int64 = jnew(j, jcid_SimpleGravityVelocityMovement, jsize_SimpleGravityVelocityMovement)
+    _ = SimpleGravityVelocityMovement__init_1(j, this, p_speedBasicDecimal)
+    if (j.jexc != 0):
+        return 0
+    return this
+def SimpleGravityVelocityMovement__m_process_1__pO(mut j: JS, var this: Int64, var p_layer: Int64) -> Int64:
+    var l_layer: Int64 = p_layer
+    _ = jm_process_2__hUI(j, SimpleGravityVelocityMovement__uget_gravityUtil(j, this), jm_getVelocityProperties_0(j, this), jgetf_GAME_GRAVITY_VELOCITY(j, SimpleGravityVelocityMovement__uget_gravityUtil(j, this)))
+    if (j.jexc != 0):
+        return 0
+    _ = BasicConstantVelocityMovement__m_process_1__hO(j, this, l_layer)
+    if (j.jexc != 0):
+        return 0
+    return 0
+

@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMMojo</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMMojo</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryMojoM</module>
+        <module>../TempBaseJavaLibraryMojoM</module>
+        
+        <module>../../allbinary_src/LogMojoM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcMojoM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryMojoM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryMojoM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryMojoM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryMojoM</module>
+
+        <module>../ExceptionHTMLJavaLibraryMojoM</module>
+        <module>../J2MEExceptionLibraryMojoM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryMojoM</module>
+        <module>../J2MEUtilJavaLibraryMojoM</module>
+        <module>../J2MEColorJavaLibraryMojoM</module>
+        <module>../EventJ2MELibraryMojoM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryMojoM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryMojoM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryMojoM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryMojoM</module>-->
+        <module>../logging/LoggingNoneMojoM</module>
+        <module>../logging/LoggingJ2MEAllMojoM</module>
+        <module>../logging/LoggingJ2MEExceptionMojoM</module>
+        <!--<module>../logging/LoggingAndroidAllMojoM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionMojoM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryMojoM</module>
+        
+        <module>../lib/BaseMathLibraryMojoM</module>
+        <module>../lib/BasicMathLibraryMojoM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryMojoM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryMojoM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryMojoM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryMojoM</module>
+        <module>../time/TimeJavaLibraryMojoM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryMojoM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryMojoM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryMojoM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryMojoM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryMojoM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOMojoM</module>
+
+        <module>../lib/TrigBaseLibraryMojoM</module>
+
+    </modules>
+
+</project>
+

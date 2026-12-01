@@ -1,0 +1,16 @@
+# jpackage org.allbinary.game.behavior.topview
+# jinterface TopViewCharacterInterface
+# jabstract TopViewCharacterInterface terrainMove_4
+# jabstract TopViewCharacterInterface terrainEvent_5
+# jabstract TopViewCharacterInterface move_0
+# jabstract TopViewCharacterInterface upp_0
+# jabstract TopViewCharacterInterface leftp_0
+# jabstract TopViewCharacterInterface rightp_0
+# jabstract TopViewCharacterInterface reset_0
+var TopViewCharacterInterface__sinit: Int64 = 0
+def TopViewCharacterInterface__clinit(mut j: JS) -> Int64:
+    if (j.TopViewCharacterInterface__sinit != 0):
+        return 0
+    j.TopViewCharacterInterface__sinit = 1
+    return 0
+

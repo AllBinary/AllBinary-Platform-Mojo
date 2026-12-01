@@ -1,0 +1,10 @@
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway.processor
+# jinterface PaymentProcessorInterface extends DomNodeInterface
+# jabstract PaymentProcessorInterface process_0
+var PaymentProcessorInterface__sinit: Int64 = 0
+def PaymentProcessorInterface__clinit(mut j: JS) -> Int64:
+    if (j.PaymentProcessorInterface__sinit != 0):
+        return 0
+    j.PaymentProcessorInterface__sinit = 1
+    return 0
+

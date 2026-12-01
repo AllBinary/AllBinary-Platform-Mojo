@@ -1,0 +1,10 @@
+# jpackage org.allbinary.game.input
+# jinterface RTSLayerFormFactoryInterface
+# jabstract RTSLayerFormFactoryInterface getInstance_1
+var RTSLayerFormFactoryInterface__sinit: Int64 = 0
+def RTSLayerFormFactoryInterface__clinit(mut j: JS) -> Int64:
+    if (j.RTSLayerFormFactoryInterface__sinit != 0):
+        return 0
+    j.RTSLayerFormFactoryInterface__sinit = 1
+    return 0
+

@@ -1,0 +1,77 @@
+# jpackage org.allbinary.input.motion.button
+# jclass FullTouchButton extends TouchButton
+var FullTouchButton__sinit: Int64 = 0
+def FullTouchButton__clinit(mut j: JS) -> Int64:
+    if (j.FullTouchButton__sinit != 0):
+        return 0
+    j.FullTouchButton__sinit = 1
+    _ = TouchButton__clinit(j)
+    return 0
+def FullTouchButton__initFields(mut j: JS, var this: Int64) -> Int64:
+    return 0
+def FullTouchButton__s_createButton_6__pOOOOII(mut j: JS, var p_touchButtonInput: Int64, var p_touchButtonResource: Int64, var p_rawRectangle: Int64, var p_cellPosition: Int64, var p_xBorder: Int64, var p_yBorder: Int64) -> Int64:
+    _ = FullTouchButton__clinit(j)
+    var l_touchButtonInput: Int64 = p_touchButtonInput
+    var l_touchButtonResource: Int64 = p_touchButtonResource
+    var l_rawRectangle: Int64 = p_rawRectangle
+    var l_cellPosition: Int64 = p_cellPosition
+    var l_xBorder: Int64 = p_xBorder
+    var l_yBorder: Int64 = p_yBorder
+    return FullTouchButton__new_7(j, l_touchButtonInput, jm_getInstance_1__hI(j, jm_get_1__hS(j, FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(j), jgetf_RESOURCE(j, l_touchButtonResource)), 0), jm_getInstance_1__hI(j, jm_get_1__hS(j, FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(j), jgetf_HINT(j, l_touchButtonResource)), 0), l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
+def FullTouchButton__init_7(mut j: JS, var this: Int64, var p_touchButtonInput: Int64, var p_animationInterface: Int64, var p_hintAnimationInterface: Int64, var p_rawRectangle: Int64, var p_cellPosition: Int64, var p_xBorder: Int64, var p_yBorder: Int64) -> Int64:
+    var l_touchButtonInput: Int64 = p_touchButtonInput
+    var l_animationInterface: Int64 = p_animationInterface
+    var l_hintAnimationInterface: Int64 = p_hintAnimationInterface
+    var l_rawRectangle: Int64 = p_rawRectangle
+    var l_cellPosition: Int64 = p_cellPosition
+    var l_xBorder: Int64 = p_xBorder
+    var l_yBorder: Int64 = p_yBorder
+    _ = TouchButton__init_7(j, this, l_touchButtonInput, l_animationInterface, l_hintAnimationInterface, l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
+    if (j.jexc != 0):
+        return 0
+    _ = FullTouchButton__initFields(j, this)
+    return 0
+def FullTouchButton__new_7(mut j: JS, var p_touchButtonInput: Int64, var p_animationInterface: Int64, var p_hintAnimationInterface: Int64, var p_rawRectangle: Int64, var p_cellPosition: Int64, var p_xBorder: Int64, var p_yBorder: Int64) -> Int64:
+    _ = FullTouchButton__clinit(j)
+    var this: Int64 = jnew(j, jcid_FullTouchButton, jsize_FullTouchButton)
+    _ = FullTouchButton__init_7(j, this, p_touchButtonInput, p_animationInterface, p_hintAnimationInterface, p_rawRectangle, p_cellPosition, p_xBorder, p_yBorder)
+    if (j.jexc != 0):
+        return 0
+    return this
+def FullTouchButton__m_updateRectangle_0(mut j: JS, var this: Int64) -> Int64:
+    while True:
+        var l_pointFactory: Int64 = PointFactory__s_getInstance_0(j)
+        if (j.jexc != 0):
+            break
+        var l_x: Int64 = ji(j, (jm_getWidth_0(j, FullTouchButton__uget_rawRectangle(j, this)) * jm_getColumn_0(j, FullTouchButton__uget_cellPositionP(j, this))))
+        if (j.jexc != 0):
+            break
+        var l_y: Int64 = ji(j, (jm_getHeight_0(j, FullTouchButton__uget_rawRectangle(j, this)) * jm_getRow_0(j, FullTouchButton__uget_cellPositionP(j, this))))
+        if (j.jexc != 0):
+            break
+        _ = FullTouchButton__uset_rectangleP(j, this, Rectangle__new_3(j, jm_createXY_2__hII(j, l_pointFactory, l_x, l_y), ji(j, (jm_getWidth_0(j, FullTouchButton__uget_rawRectangle(j, this)) + (ji(j, (2 * FullTouchButton__uget_xBorder(j, this)))))), ji(j, (jm_getHeight_0(j, FullTouchButton__uget_rawRectangle(j, this)) + (ji(j, (2 * FullTouchButton__uget_yBorder(j, this))))))))
+        if (j.jexc != 0):
+            break
+        var l_point: Int64 = jm_getPoint_0(j, FullTouchButton__uget_rectangleP(j, this))
+        if (j.jexc != 0):
+            break
+        _ = FullTouchButton__uset_animationX(j, this, ji(j, (jm_getX_0(j, l_point) + FullTouchButton__uget_xBorder(j, this))))
+        if (j.jexc != 0):
+            break
+        _ = FullTouchButton__uset_animationY(j, this, ji(j, (jm_getY_0(j, l_point) + FullTouchButton__uget_yBorder(j, this))))
+        if (j.jexc != 0):
+            break
+        _ = FullTouchButton__uset_hintAnimationY(j, this, jishr(j, ji(j, (FullTouchButton__uget_animationY(j, this) - jm_getHeight_0(j, FullTouchButton__uget_rectangleP(j, this)))), 1))
+        if (j.jexc != 0):
+            break
+        break
+    if ((j.jexc != 0) and (jr_catch(j, jcid_Exception))):
+        var l_e: Int64 = j.jexc
+        j.jexc = 0
+        _ = jm_put_4__hSOSU(j, FullTouchButton__uget_logUtil(j, this), jgetf_EXCEPTION(j, FullTouchButton__uget_commonStrings(j, this)), this, jr_str(j, "updateRectangle"), l_e)
+        if (j.jexc != 0):
+            return 0
+    if (j.jexc != 0):
+        return 0
+    return 0
+

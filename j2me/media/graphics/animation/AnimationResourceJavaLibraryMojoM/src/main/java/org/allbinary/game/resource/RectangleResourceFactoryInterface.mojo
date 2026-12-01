@@ -1,0 +1,11 @@
+# jpackage org.allbinary.game.resource
+# jinterface RectangleResourceFactoryInterface
+# jabstract RectangleResourceFactoryInterface getRectangle_1
+# jabstract RectangleResourceFactoryInterface getRectangleArrayOfArrays_1
+var RectangleResourceFactoryInterface__sinit: Int64 = 0
+def RectangleResourceFactoryInterface__clinit(mut j: JS) -> Int64:
+    if (j.RectangleResourceFactoryInterface__sinit != 0):
+        return 0
+    j.RectangleResourceFactoryInterface__sinit = 1
+    return 0
+

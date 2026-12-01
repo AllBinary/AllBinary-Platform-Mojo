@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMMojo</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMMojo</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryMojoM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryMojoM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryMojoM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryMojoM</module>
+                <module>../../games/GameScoresLocalLibraryMojoM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryMojoM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryMojoM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryMojoM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryMojoM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryMojoM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryMojoM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryMojoM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryMojoM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryMojoM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workmojo/j2me/media/graphics/FormJMEJavaLibraryMojoM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workmojo/j2me/media/graphics/FormJSEJavaLibraryMojoM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryMojoM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryMojoM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryMojoM</module>-->
+
+        <!--
+                <module>../../../../workmojo/j2me/ScreenCaptureAndroidJavaLibraryMojoM</module>
+        -->
+    </modules>
+
+</project>
+

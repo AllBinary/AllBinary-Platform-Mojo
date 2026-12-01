@@ -1,0 +1,43 @@
+# jpackage org.allbinary
+# jclass DisposalUtil extends Object
+var DisposalUtil__sinit: Int64 = 0
+var DisposalUtil__sv_instance: Int64 = 0
+def DisposalUtil__sget_instance(mut j: JS) -> Int64:
+    _ = DisposalUtil__clinit(j)
+    return j.DisposalUtil__sv_instance
+def DisposalUtil__sset_instance(mut j: JS, var v: Int64) -> Int64:
+    _ = DisposalUtil__clinit(j)
+    j.DisposalUtil__sv_instance = v
+    return v
+def DisposalUtil__clinit(mut j: JS) -> Int64:
+    if (j.DisposalUtil__sinit != 0):
+        return 0
+    j.DisposalUtil__sinit = 1
+    _ = Object__clinit(j)
+    j.DisposalUtil__sv_instance = DisposalUtil__new_0(j)
+    return 0
+def DisposalUtil__initFields(mut j: JS, var this: Int64) -> Int64:
+    return 0
+def DisposalUtil__init_0(mut j: JS, var this: Int64) -> Int64:
+    _ = Object__init_0(j, this)
+    if (j.jexc != 0):
+        return 0
+    return DisposalUtil__initFields(j, this)
+def DisposalUtil__new_0(mut j: JS) -> Int64:
+    _ = DisposalUtil__clinit(j)
+    var this: Int64 = jnew(j, jcid_DisposalUtil, jsize_DisposalUtil)
+    _ = DisposalUtil__init_0(j, this)
+    if (j.jexc != 0):
+        return 0
+    return this
+def DisposalUtil__s_getInstance_0(mut j: JS) -> Int64:
+    _ = DisposalUtil__clinit(j)
+    return DisposalUtil__sget_instance(j)
+def DisposalUtil__m_dispose_1__pO(mut j: JS, var this: Int64, var p_resource: Int64) -> Int64:
+    var l_resource: Int64 = p_resource
+    if jt(j, jnot(j, jm_isDisposed_0(j, l_resource))):
+        _ = jm_dispose_0(j, l_resource)
+        if (j.jexc != 0):
+            return 0
+    return 0
+
