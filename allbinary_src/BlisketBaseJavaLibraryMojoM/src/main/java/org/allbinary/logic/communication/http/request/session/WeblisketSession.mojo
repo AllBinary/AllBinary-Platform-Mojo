@@ -35,7 +35,7 @@ def WeblisketSession__init_b_2(mut j: JS, var this: Int64, var p_hashMap: Int64,
     if (j.jexc != 0):
         return 0
     if (jm_getStoreName_0(j, this) == 0):
-        _ = jm_setStoreName_1__hO(j, this, jm_get_1__hU(j, l_propertiesHashMap, jgetf_NAME(j, StoreFrontData__s_getInstance_0(j))))
+        _ = jm_setStoreName_1__hO(j, this, jm_get_1__hS(j, l_propertiesHashMap, jgetf_NAME(j, StoreFrontData__s_getInstance_0(j))))
         if (j.jexc != 0):
             return 0
     return 0
@@ -91,7 +91,7 @@ def WeblisketSession__m_setTimeout_1__pS(mut j: JS, var this: Int64, var p_value
     return 0
 def WeblisketSession__m_setStoreName_1__pS(mut j: JS, var this: Int64, var p_value: Int64) -> Int64:
     var l_value: Int64 = p_value
-    _ = jm_setAttribute_2__hUS(j, WeblisketSession__uget_session(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)), l_value)
+    _ = jm_setAttribute_2__hSS(j, WeblisketSession__uget_session(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)), l_value)
     if (j.jexc != 0):
         return 0
     return 0
@@ -110,7 +110,7 @@ def WeblisketSession__m_getAttempts_0(mut j: JS, var this: Int64) -> Int64:
 def WeblisketSession__m_getTimeout_0(mut j: JS, var this: Int64) -> Int64:
     return jm_getAttribute_1__hU(j, WeblisketSession__uget_session(j, this), WeblisketSessionData__sget_TIMEOUT(j))
 def WeblisketSession__m_getStoreName_0(mut j: JS, var this: Int64) -> Int64:
-    return jm_getAttribute_1__hU(j, WeblisketSession__uget_session(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)))
+    return jm_getAttribute_1__hS(j, WeblisketSession__uget_session(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)))
 def WeblisketSession__m_getRole_0(mut j: JS, var this: Int64) -> Int64:
     var l_userRole: Int64 = jm_getAttribute_1__hS(j, WeblisketSession__uget_session(j, this), jm_toString_0(j, UserRoleData__sget_NAME(j)))
     if (j.jexc != 0):

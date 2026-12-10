@@ -76,7 +76,7 @@ def BasicWeblisketSession__m_setTimeout_1__pS(mut j: JS, var this: Int64, var p_
     return 0
 def BasicWeblisketSession__m_setStoreName_1__pS(mut j: JS, var this: Int64, var p_value: Int64) -> Int64:
     var l_value: Int64 = p_value
-    _ = jm_setAttribute_2__hUS(j, BasicWeblisketSession__uget_session(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)), l_value)
+    _ = jm_setAttribute_2__hSS(j, BasicWeblisketSession__uget_session(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)), l_value)
     if (j.jexc != 0):
         return 0
     return 0
@@ -95,7 +95,7 @@ def BasicWeblisketSession__m_getAttempts_0(mut j: JS, var this: Int64) -> Int64:
 def BasicWeblisketSession__m_getTimeout_0(mut j: JS, var this: Int64) -> Int64:
     return jm_getAttribute_1__hU(j, BasicWeblisketSession__uget_session(j, this), WeblisketSessionData__sget_TIMEOUT(j))
 def BasicWeblisketSession__m_getStoreName_0(mut j: JS, var this: Int64) -> Int64:
-    return jm_getAttribute_1__hU(j, BasicWeblisketSession__uget_session(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)))
+    return jm_getAttribute_1__hS(j, BasicWeblisketSession__uget_session(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)))
 def BasicWeblisketSession__m_setAuthenticated_1__pZ(mut j: JS, var this: Int64, var p_value: Int64) -> Int64:
     var l_value: Int64 = p_value
     _ = jm_setAttribute_2__hSS(j, BasicWeblisketSession__uget_session(j, this), WeblisketSessionData__sget_AUTHENTICATED(j), jgetf_FALSE_STRING(j, BooleanFactory__s_getInstance_0(j)))

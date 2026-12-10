@@ -350,7 +350,7 @@ def PaymentGatewayEntity__m_createTableStatement_0(mut j: JS, var this: Int64) -
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(j, PaymentGatewayEntity__uget_sqlTypeStrings(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hU(j, l_stringBuffer, jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)))
+    _ = jm_append_1__hS(j, l_stringBuffer, jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(j, PaymentGatewayEntity__uget_sqlTypeStrings(j, this)))

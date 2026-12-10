@@ -436,7 +436,7 @@ def TransformInfoObjectConfig__m_getInputOutputTypeName_0(mut j: JS, var this: I
         return 0
     return DomNodeHelper__s_getTextNodeValue_1__hO(j, l_node)
 def TransformInfoObjectConfig__m_getInputOutputTypeFile_0(mut j: JS, var this: Int64) -> Int64:
-    var l_node: Int64 = DomSearchHelper__s_getNode_2__hUU(j, jgetf_FILE(j, InputOutputTypeData__s_getInstance_0(j)), jm_getChildNodes_0(j, jm_getRootNode_0(j, this)))
+    var l_node: Int64 = DomSearchHelper__s_getNode_2__hSU(j, jgetf_FILE(j, InputOutputTypeData__s_getInstance_0(j)), jm_getChildNodes_0(j, jm_getRootNode_0(j, this)))
     if (j.jexc != 0):
         return 0
     return DomNodeHelper__s_getTextNodeValue_1__hO(j, l_node)

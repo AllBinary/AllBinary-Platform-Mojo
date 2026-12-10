@@ -41,7 +41,7 @@ def StoreFileGenerator__init_1(mut j: JS, var this: Int64, var p_transformInfoIn
     var l_abPath: Int64 = AbPath__new_2(j, jm_toString_0(j, l_stringBuffer), jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    var l_fileName: Int64 = jm_get_1__hU(j, jm_getPropertiesHashMap_0(j, l_httpTransformInfoInterface), jgetf_FILE(j, InputOutputTypeData__s_getInstance_0(j)))
+    var l_fileName: Int64 = jm_get_1__hS(j, jm_getPropertiesHashMap_0(j, l_httpTransformInfoInterface), jgetf_FILE(j, InputOutputTypeData__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
     var l_stringValidationUtil: Int64 = StringValidationUtil__s_getInstance_0(j)

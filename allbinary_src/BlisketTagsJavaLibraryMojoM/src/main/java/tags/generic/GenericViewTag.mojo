@@ -40,7 +40,7 @@ def GenericViewTag__m_setOutput_1__pS(mut j: JS, var this: Int64, var p_value: I
 def GenericViewTag__m_setFile_1__pS(mut j: JS, var this: Int64, var p_value: Int64) -> Int64:
     var l_value: Int64 = p_value
     _ = GenericViewTag__uset_file(j, this, l_value)
-    _ = jm_put_2__hUS(j, jm_getPropertiesHashMap_0(j, this), jgetf_FILE(j, InputOutputTypeData__s_getInstance_0(j)), GenericViewTag__uget_file(j, this))
+    _ = jm_put_2__hSS(j, jm_getPropertiesHashMap_0(j, this), jgetf_FILE(j, InputOutputTypeData__s_getInstance_0(j)), GenericViewTag__uget_file(j, this))
     if (j.jexc != 0):
         return 0
     return 0

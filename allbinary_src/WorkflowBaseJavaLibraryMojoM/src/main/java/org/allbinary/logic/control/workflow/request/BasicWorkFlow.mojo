@@ -27,7 +27,7 @@ def BasicWorkFlow__init_0(mut j: JS, var this: Int64) -> Int64:
     _ = BasicWorkFlow__uset_workFlowDoc(j, this, DomDocumentHelper__s_create_0(j))
     if (j.jexc != 0):
         return 0
-    var l_workFlowNode: Int64 = jm_createElement_1__hU(j, BasicWorkFlow__uget_workFlowDoc(j, this), jgetf_WORKFLOW(j, WorkFlowData__s_getInstance_0(j)))
+    var l_workFlowNode: Int64 = jm_createElement_1__hS(j, BasicWorkFlow__uget_workFlowDoc(j, this), jgetf_WORKFLOW(j, WorkFlowData__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
     _ = jm_appendChild_1__hO(j, BasicWorkFlow__uget_workFlowDoc(j, this), l_workFlowNode)
@@ -158,7 +158,7 @@ def BasicWorkFlow__m_toXmlNode_1__pO(mut j: JS, var this: Int64, var p_document:
         var l_keySet: Int64 = jm_keySet_0(j, l_hashMap)
         if (j.jexc != 0):
             break
-        var l_node: Int64 = jm_createElement_1__hU(j, l_document, jgetf_WORKFLOW(j, WorkFlowData__s_getInstance_0(j)))
+        var l_node: Int64 = jm_createElement_1__hS(j, l_document, jgetf_WORKFLOW(j, WorkFlowData__s_getInstance_0(j)))
         if (j.jexc != 0):
             break
         var l_nameArray: Int64 = jm_toArray_0(j, l_keySet)

@@ -25,7 +25,7 @@ def OrderHelper__init_2(mut j: JS, var this: Int64, var p_propertiesHashMap: Int
     _ = OrderHelper__uset_request(j, this, jm_getRequest_0(j, l_pageContext))
     if (j.jexc != 0):
         return 0
-    var l_storeName: Int64 = jm_get_1__hU(j, l_propertiesHashMap, jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)))
+    var l_storeName: Int64 = jm_get_1__hS(j, l_propertiesHashMap, jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
     if jt(j, jnot(j, jm_isEmpty_1__hS(j, StringValidationUtil__s_getInstance_0(j), l_storeName))):

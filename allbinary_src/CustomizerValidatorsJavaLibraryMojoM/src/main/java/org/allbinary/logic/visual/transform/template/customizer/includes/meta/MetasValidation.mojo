@@ -110,7 +110,7 @@ def MetasValidation__m_toValidationInfoNode_1__pO(mut j: JS, var this: Int64, va
     return 0
 def MetasValidation__m_toXmlNode_1__pO(mut j: JS, var this: Int64, var p_document: Int64) -> Int64:
     var l_document: Int64 = p_document
-    var l_node: Int64 = jm_createElement_1__hU(j, l_document, jgetf_NAME(j, HtmlMetasData__s_getInstance_0(j)))
+    var l_node: Int64 = jm_createElement_1__hS(j, l_document, jgetf_NAME(j, HtmlMetasData__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
     var l_metaArray: Int64 = jm_toArrayType_1__hA(j, MetasValidation__uget_metaValidationVector(j, this), jr_newArray(j, jm_size_0(j, MetasValidation__uget_metaValidationVector(j, this))))

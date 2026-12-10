@@ -101,7 +101,7 @@ def BasicPopupMenuPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int6
             _ = BasicPopupMenuPaintable__uset_heightOffset(j, this, ji(j, (BasicPopupMenuPaintable__uget_heightOffset(j, this) - ji(j, (jm_getHeight_0(j, l_font) + 2)))))
             if (j.jexc != 0):
                 return 0
-    _ = BasicPopupMenuPaintable__uset_offset(j, this, ji(j, ((jishr(j, BasicPopupMenuPaintable__uget_heightOffset(j, this), 1)) + (4 if jt(j, jm_isJOGL_0(j, SWTJOGLProcessor__s_getInstance_0(j))) else 0))))
+    _ = BasicPopupMenuPaintable__uset_offset(j, this, ji(j, ((jishr(j, BasicPopupMenuPaintable__uget_heightOffset(j, this), 1)) + (Int64(4) if jt(j, jm_isJOGL_0(j, SWTJOGLProcessor__s_getInstance_0(j))) else Int64(0)))))
     if (j.jexc != 0):
         return 0
     _ = BasicPopupMenuPaintable__uset_myFontProcessor(j, this, MyFontProcessor__s_getInstance_0(j))

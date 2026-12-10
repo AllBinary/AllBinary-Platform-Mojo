@@ -916,7 +916,7 @@ def UnitLayer__m_fireOrMove_0(mut j: JS, var this: Int64) -> Int64:
         if (j.jexc != 0):
             return 0
     else:
-        _ = jm_update_2__hUU(j, UnitLayer__uget_captionAnimationHelper(j, this), jgetf_FIRE(j, CommonPhoneStrings__s_getInstance_0(j)), jgetf_RED(j, UnitLayer__uget_basicColorFactory(j, this)))
+        _ = jm_update_2__hSU(j, UnitLayer__uget_captionAnimationHelper(j, this), jgetf_FIRE(j, CommonPhoneStrings__s_getInstance_0(j)), jgetf_RED(j, UnitLayer__uget_basicColorFactory(j, this)))
         if (j.jexc != 0):
             return 0
         _ = jm_steeringFireOrStop_1__hO(j, UnitLayer__uget_rtsLayer2LogHelper(j, this), this)

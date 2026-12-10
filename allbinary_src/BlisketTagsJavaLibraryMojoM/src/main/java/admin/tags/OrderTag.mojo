@@ -106,7 +106,7 @@ def OrderTag__m_doStartTag_0(mut j: JS, var this: Int64) -> Int64:
             _ = OrderTag__uset_propertiesHashMap(j, this, jm_createHashMap_0(j, StdUtil__s_getInstance_0(j)))
             if (j.jexc != 0):
                 break
-            _ = jm_put_2__hUS(j, OrderTag__uget_propertiesHashMap(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)), OrderTag__uget_storeName(j, this))
+            _ = jm_put_2__hSS(j, OrderTag__uget_propertiesHashMap(j, this), jgetf_NAME(j, StoreFrontData__s_getInstance_0(j)), OrderTag__uget_storeName(j, this))
             if (j.jexc != 0):
                 break
             if (jm_compareTo_1__hS(j, OrderTag__uget_command(j, this), GLOBALS2__sget_PROCESS(j)) == 0):

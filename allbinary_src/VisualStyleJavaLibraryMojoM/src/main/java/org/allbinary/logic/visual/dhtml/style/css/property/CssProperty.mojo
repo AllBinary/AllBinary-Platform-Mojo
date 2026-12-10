@@ -47,7 +47,7 @@ def CssProperty__init_b_1(mut j: JS, var this: Int64, var p_node: Int64) -> Int6
         _ = jm_putF_3__hSOS(j, CssProperty__uget_logUtil(j, this), jr_concat(j, jr_str(j, "Name: "), jm_getName_0(j, this)), this, jr_str(j, "CssProperty()"))
         if (j.jexc != 0):
             return 0
-    var l_propertyValuesNode: Int64 = DomSearchHelper__s_getNode_2__hUU(j, jgetf_VALUES(j, CssPropertyData__s_getInstance_0(j)), jm_getChildNodes_0(j, l_node))
+    var l_propertyValuesNode: Int64 = DomSearchHelper__s_getNode_2__hSU(j, jgetf_VALUES(j, CssPropertyData__s_getInstance_0(j)), jm_getChildNodes_0(j, l_node))
     if (j.jexc != 0):
         return 0
     _ = CssProperty__uset_cssPropertyValues(j, this, CssPropertyValues__new_1(j, l_propertyValuesNode))

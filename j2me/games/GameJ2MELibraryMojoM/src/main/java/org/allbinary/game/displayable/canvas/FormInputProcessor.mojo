@@ -50,7 +50,7 @@ def FormInputProcessor__m_keyPressedByDevice_2__pII(mut j: JS, var this: Int64, 
     var l_keyCode: Int64 = p_keyCode
     var l_deviceId: Int64 = p_deviceId
     while True:
-        _ = PreLogUtil__s_put_3__hSOU(j, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hU(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_KEY_CODE_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_keyCode), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jgetf_DEVICE_ID_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_deviceId)), this, jgetf_KEY_PRESSED(j, FormInputProcessor__uget_gameInputStrings(j, this)))
+        _ = PreLogUtil__s_put_3__hSOU(j, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_KEY_CODE_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_keyCode), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jgetf_DEVICE_ID_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_deviceId)), this, jgetf_KEY_PRESSED(j, FormInputProcessor__uget_gameInputStrings(j, this)))
         if (j.jexc != 0):
             break
         var l_input: Int64 = jm_getInstanceById_1__hI(j, FormInputProcessor__uget_inputFactory(j, this), l_keyCode)
@@ -81,7 +81,7 @@ def FormInputProcessor__m_keyReleasedByDevice_3__pOII(mut j: JS, var this: Int64
         if (j.jexc != 0):
             break
         if jt(j, jm_isEnter_1__hO(j, FormInputProcessor__uget_platformKeyFactory(j, this), l_input)):
-            _ = PreLogUtil__s_put_3__hSOU(j, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hU(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_KEY_CODE_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_keyCode), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jgetf_DEVICE_ID_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_deviceId)), this, jgetf_KEY_RELEASED(j, FormInputProcessor__uget_gameInputStrings(j, this)))
+            _ = PreLogUtil__s_put_3__hSOU(j, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_KEY_CODE_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_keyCode), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jgetf_DEVICE_ID_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_deviceId)), this, jgetf_KEY_RELEASED(j, FormInputProcessor__uget_gameInputStrings(j, this)))
             if (j.jexc != 0):
                 break
             var l_gameKey: Int64 = jgetf_KEY_NUM0(j, GameKeyFactory__s_getInstance_0(j))

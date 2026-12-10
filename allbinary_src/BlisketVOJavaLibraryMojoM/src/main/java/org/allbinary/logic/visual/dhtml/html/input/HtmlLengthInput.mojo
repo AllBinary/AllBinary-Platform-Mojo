@@ -39,7 +39,7 @@ def HtmlLengthInput__m_setMaxLength_1__pO(mut j: JS, var this: Int64, var p_leng
     _ = HtmlLengthInput__uset_length(j, this, jr_newString1(j, jm_toString_0(j, l_length)))
     if (j.jexc != 0):
         return 0
-    _ = HtmlLengthInput__u_addAttribute_2__hSI(j, this, HtmlLengthInput__uget_MAXLENGTH(j, this), jr_alen(j, this))
+    _ = HtmlLengthInput__u_addAttribute_2__hSI(j, this, HtmlLengthInput__uget_MAXLENGTH(j, this), HtmlLengthInput__uget_length(j, this))
     if (j.jexc != 0):
         return 0
     return 0

@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks the Mojo files the Mojo converter generated. The files are the Goose converter's output translated to Mojo, so a
+# Own converter and runtime (2026-12): the Mojo files now come from the Mojo converter's own XSL (converter/mojo),
+# not from the Goose output translated as said below, and the runtime class files in workmojo J2SEForMojoLibraryMojoM are
+# Mojo source (the Goose route that first made them is retired: planned_language_build/mojo/retired_goose_route).
+# Checks the Mojo files the Mojo converter generated. The files were once the Goose converter's output translated to Mojo, so a
 # project is one program like Goose: the runtime (allbinary_java.mojo and the class files), the Mojo of the dependencies
 # (META-INF/mojo/src of their jars) and this project are one tree (MojoProgramGenerator reads the folders in that order, a
 # later file replacing an earlier one of the same path, as a cp -R of them would; nothing is copied or deleted) and
@@ -12,7 +15,10 @@
 # - mojo build (Mojo 1.3 nightly through pixi in WSL Ubuntu, environment ~/allbinary_wsl/mojoenv) parses, type checks and
 #   elaborates the program (an unknown declaration, a wrong argument count, a value of the wrong type, a missing return
 #   ... fail; jr_reach_all makes it elaborate every function), then compiles and links it,
-# - the program runs: every static initializer (an exception nothing caught or a runtime error fails).
+# - the program runs: every static initializer (an exception nothing caught or a runtime error fails). Tier 3 (-clinits):
+#   every static initializer of the program runs in class order; one that leaves a Java exception is reported ("Mojo static
+#   initializer X left exception E") and reset, and the final "Mojo static initializers run: N (K left an exception)" line
+#   is required (mojo.log); a mojo build error, a runtime error or a nonzero exit fails.
 # mojo build and the program run in WSL (wsl.exe -d Ubuntu-26.04, mojo_wsl_check.sh); the generator runs here (Windows Java).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
@@ -109,7 +115,9 @@ if [ -d "$dependency_dir/modules" ]; then
 fi
 folders+=("$(cygpath -m "$source_dir")")
 
-generated="$(java "$generator" "-program=$(cygpath -m "$object_dir/jprogram.mojo")" -clinits "${folders[@]}")" || { echo "$generated"; exit 1; }
+# -own: a program of more than 6000 functions keeps the module's own functions, every static initializer and what they reach
+# (MojoProgramGenerator.prune, the F* Tier 3 precedent): big root programs stay small enough for mojo build in the shared WSL VM
+generated="$(java -Xmx2g "$generator" "-program=$(cygpath -m "$object_dir/jprogram.mojo")" -clinits "-own=$(cygpath -m "$source_dir")" "${folders[@]}")" || { echo "$generated"; exit 1; }
 echo "$generated" | grep -v '^Mojo program: same name interface'
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^# j(class|interface) [A-Za-z0-9_]+" "$object_dir/jprogram.mojo" | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"

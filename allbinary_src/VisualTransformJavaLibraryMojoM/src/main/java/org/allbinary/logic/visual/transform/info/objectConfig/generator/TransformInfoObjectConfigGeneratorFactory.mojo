@@ -52,7 +52,7 @@ def TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(mut j: JS, va
             return 0
     if (((l_type == 0) or (jm_compareTo_1__hS(j, l_type, jgetf_RESPONSE(j, InputOutputTypeData__s_getInstance_0(j))) == 0)) or jt(j, jm_isChild_0(j, l_transformInfoInterface))):
         return BasicGenerator__new_0(j)
-    elif (jm_compareTo_1__hU(j, l_type, jgetf_FILE(j, InputOutputTypeData__s_getInstance_0(j))) == 0):
+    elif (jm_compareTo_1__hS(j, l_type, jgetf_FILE(j, InputOutputTypeData__s_getInstance_0(j))) == 0):
         return StoreFileGenerator__new_1(j, l_transformInfoInterface)
     else:
         _ = jthrow(j, Exception__new_1(j, jr_str(j, "No Such TransformInfoObjectConfigGenerator Type")))

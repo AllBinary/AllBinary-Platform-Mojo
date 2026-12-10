@@ -82,7 +82,7 @@ def CustomTextBox__m_keyPressedByDevice_2__pII(mut j: JS, var this: Int64, var p
     var l_keyCode: Int64 = p_keyCode
     var l_deviceId: Int64 = p_deviceId
     while True:
-        _ = jm_putF_3__hSOU(j, CustomTextBox__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hU(j, StringMaker__new_0(j), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), l_keyCode)), this, jgetf_KEY_PRESSED(j, CustomTextBox__uget_gameInputStrings(j, this)))
+        _ = jm_putF_3__hSOU(j, CustomTextBox__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), l_keyCode)), this, jgetf_KEY_PRESSED(j, CustomTextBox__uget_gameInputStrings(j, this)))
         if (j.jexc != 0):
             break
         var l_platformKeyFactory: Int64 = PlatformKeyFactory__s_getInstance_0(j)

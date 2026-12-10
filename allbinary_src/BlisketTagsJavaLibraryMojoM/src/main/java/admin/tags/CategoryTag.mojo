@@ -109,7 +109,7 @@ def CategoryTag__m_doStartTag_0(mut j: JS, var this: Int64) -> Int64:
                 _ = jm_put_2__hSS(j, jm_getPropertiesHashMap_0(j, this), jgetf_TEMPLATEFILENAME(j, TransformInfoData__s_getInstance_0(j)), CategoryTag__uget_xsl(j, this))
                 if (j.jexc != 0):
                     break
-                if (jm_compareTo_1__hU(j, jm_getCommand_0(j, this), jgetf_VIEW(j, CategoryData__s_getInstance_0(j))) == 0):
+                if (jm_compareTo_1__hS(j, jm_getCommand_0(j, this), jgetf_VIEW(j, CategoryData__s_getInstance_0(j))) == 0):
                     var l_output: Int64 = jm_viewCategory_0(j, this)
                     if (j.jexc != 0):
                         break
@@ -117,7 +117,7 @@ def CategoryTag__m_doStartTag_0(mut j: JS, var this: Int64) -> Int64:
                         _ = jm_print_1__hS(j, jm_getOut_0(j, CategoryTag__uget_pageContext(j, this)), l_output)
                         if (j.jexc != 0):
                             break
-                elif (jm_compareTo_1__hU(j, jm_getCommand_0(j, this), jgetf_VIEW(j, CategoryData__s_getInstance_0(j))) == 0):
+                elif (jm_compareTo_1__hS(j, jm_getCommand_0(j, this), jgetf_VIEW(j, CategoryData__s_getInstance_0(j))) == 0):
                     var l_output_d1: Int64 = jm_viewCategories_0(j, this)
                     if (j.jexc != 0):
                         break

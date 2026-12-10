@@ -131,7 +131,7 @@ def Email__m_init_7__pSSSSSSS(mut j: JS, var this: Int64, var p_from: Int64, var
         var l_stringValidationUtil: Int64 = StringValidationUtil__s_getInstance_0(j)
         if (j.jexc != 0):
             break
-        var l_mimeBodyParts: Int64 = jr_newArray(j, (2 if jt(j, jnot(j, jm_isEmpty_1__hS(j, l_stringValidationUtil, l_htmlAttachment))) else 1))
+        var l_mimeBodyParts: Int64 = jr_newArray(j, (Int64(2) if jt(j, jnot(j, jm_isEmpty_1__hS(j, l_stringValidationUtil, l_htmlAttachment))) else Int64(1)))
         if (j.jexc != 0):
             break
         _ = jr_aset(j, l_mimeBodyParts, 0, MimeBodyPart__new_0(j))
