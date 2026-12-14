@@ -106,13 +106,13 @@ def LicenseServerInitFileUtil__m_write_0(mut j: JS, var this: Int64) -> Int64:
         if (j.jexc != 0):
             return 0
     if True:
-        var jsave_N71670: Int64 = j.jexc
+        var jsave_N72461: Int64 = j.jexc
         j.jexc = 0
-        _ = jm_close_1__hO(j, StreamUtil__s_getInstance_0(j), l_fileOutputStream)
+        _ = jm_close_1__hO__xOutputStream(j, StreamUtil__s_getInstance_0(j), l_fileOutputStream)
         if (j.jexc != 0):
             return 0
         if (j.jexc == 0):
-            j.jexc = jsave_N71670
+            j.jexc = jsave_N72461
     if (j.jexc != 0):
         return 0
     return 0

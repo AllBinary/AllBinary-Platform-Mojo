@@ -38,7 +38,7 @@ def DemoGameMidletEventHandler__m_process_2__pOO(mut j: JS, var this: Int64, var
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_demoGameMidletEventListener: Int64 = l_eventListenerInterface
-    _ = jm_onDemoGameMidletEvent_1__hO(j, l_demoGameMidletEventListener, l_eventObject)
+    _ = jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent(j, l_demoGameMidletEventListener, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

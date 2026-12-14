@@ -67,7 +67,7 @@ def PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(mut j: JS, var t
     _ = jm_init_3__hOOA(j, this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
     if (j.jexc != 0):
         return 0
-    _ = jm_init_1__hO(j, PathFindingInfoFactory__uget_pathFinder(j, this), l_geographicMapInterface)
+    _ = jm_init_1__hO__xBasicGeographicMap(j, PathFindingInfoFactory__uget_pathFinder(j, this), l_geographicMapInterface)
     if (j.jexc != 0):
         return 0
     _ = jm_setPathFinder_1__hO(j, l_pathFindingInfo, PathFindingInfoFactory__uget_pathFinder(j, this))

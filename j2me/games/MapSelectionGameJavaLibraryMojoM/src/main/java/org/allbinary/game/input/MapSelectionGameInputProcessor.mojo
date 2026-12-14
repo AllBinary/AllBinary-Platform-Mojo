@@ -65,7 +65,7 @@ def MapSelectionGameInputProcessor__m_onInput_1__pO(mut j: JS, var this: Int64, 
             var l_anyType: Int64 = jm_get_1__hI(j, l_list, l_index)
             if (j.jexc != 0):
                 break
-            var l_key: Int64 = GameKeyEventUtil__s_getKey_1__hO(j, l_anyType)
+            var l_key: Int64 = GameKeyEventUtil__s_getKey_1__hO__xAny(j, l_anyType)
             if (j.jexc != 0):
                 break
             if ((((l_key == Canvas__sget_LEFT(j)) or (l_key == Canvas__sget_RIGHT(j))) or (l_key == Canvas__sget_UP(j))) or (l_key == Canvas__sget_DOWN(j))):
@@ -86,7 +86,7 @@ def MapSelectionGameInputProcessor__m_onInput_1__pO(mut j: JS, var this: Int64, 
                         _ = jm_setRunning_1__hZ(j, MapSelectionGameInputProcessor__uget_abRunnable(j, this), 1)
                         if (j.jexc != 0):
                             break
-                        _ = jm_processThread_1__hO(j, ThreadObjectUtil__s_getInstance_0(j), MapSelectionGameInputProcessor__uget_abRunnable(j, this))
+                        _ = jm_processThread_1__hO__xABRunnable(j, ThreadObjectUtil__s_getInstance_0(j), MapSelectionGameInputProcessor__uget_abRunnable(j, this))
                         if (j.jexc != 0):
                             break
                     break
@@ -109,7 +109,7 @@ def MapSelectionGameInputProcessor__m_getName_0(mut j: JS, var this: Int64) -> I
     return jm_toString_0(j, this)
 def MapSelectionGameInputProcessor__m_getPlayerGameInput_0(mut j: JS, var this: Int64) -> Int64:
     return MapSelectionGameInputProcessor__uget_playerGameInput(j, this)
-# jclass MapSelectionRunnable extends Processor
+# jclass MapSelectionRunnable extends ABRunnable
 # jfield MapSelectionRunnable jouter inputProcessor
 # jouter MapSelectionRunnable MapSelectionGameInputProcessor
 var MapSelectionRunnable__sinit: Int64 = 0
@@ -117,26 +117,27 @@ def MapSelectionRunnable__clinit(mut j: JS) -> Int64:
     if (j.MapSelectionRunnable__sinit != 0):
         return 0
     j.MapSelectionRunnable__sinit = 1
-    _ = Processor__clinit(j)
+    _ = ABRunnable__clinit(j)
     return 0
 def MapSelectionRunnable__initFields(mut j: JS, var this: Int64) -> Int64:
     return 0
-def MapSelectionGameInputProcessor__init_1(mut j: JS, var this: Int64, var p_inputProcessor: Int64) -> Int64:
+def MapSelectionRunnable__init_2(mut j: JS, var this: Int64, var p_jouter: Int64, var p_inputProcessor: Int64) -> Int64:
+    _ = MapSelectionRunnable__uset_jouter(j, this, p_jouter)
     var l_inputProcessor: Int64 = p_inputProcessor
-    _ = Processor__init_0(j, this)
+    _ = ABRunnable__init_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = MapSelectionGameInputProcessor__initFields(j, this)
-    _ = MapSelectionGameInputProcessor__uset_inputProcessor(j, this, l_inputProcessor)
+    _ = MapSelectionRunnable__initFields(j, this)
+    _ = MapSelectionRunnable__uset_inputProcessor(j, this, l_inputProcessor)
     return 0
-def MapSelectionGameInputProcessor__new_1(mut j: JS, var p_inputProcessor: Int64) -> Int64:
-    _ = MapSelectionGameInputProcessor__clinit(j)
-    var this: Int64 = jnew(j, jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor)
-    _ = MapSelectionGameInputProcessor__init_1(j, this, p_inputProcessor)
+def MapSelectionRunnable__new_2(mut j: JS, var p_jouter: Int64, var p_inputProcessor: Int64) -> Int64:
+    _ = MapSelectionRunnable__clinit(j)
+    var this: Int64 = jnew(j, jcid_MapSelectionRunnable, jsize_MapSelectionRunnable)
+    _ = MapSelectionRunnable__init_2(j, this, p_jouter, p_inputProcessor)
     if (j.jexc != 0):
         return 0
     return this
-def MapSelectionGameInputProcessor__m_run_0(mut j: JS, var this: Int64) -> Int64:
+def MapSelectionRunnable__m_run_0(mut j: JS, var this: Int64) -> Int64:
     while True:
         _ = jm_setRunning_1__hZ(j, this, 1)
         if (j.jexc != 0):
@@ -144,19 +145,19 @@ def MapSelectionGameInputProcessor__m_run_0(mut j: JS, var this: Int64) -> Int64
         _ = jm_add_1__hU(j, SecondaryPlayerQueueFactory__s_getInstance_0(j), SelectSound__s_getInstance_0(j))
         if (j.jexc != 0):
             break
-        var l_track: Int64 = ji(j, (jm_getSelectedIndex_0(j, jm_getPreGameSelectionForm_0(j, jgetf_preGameSelectorPaintable(j, MapSelectionGameInputProcessor__uget_inputProcessor(j, this)))) + 1))
+        var l_track: Int64 = ji(j, (jm_getSelectedIndex_0(j, jm_getPreGameSelectionForm_0(j, jgetf_preGameSelectorPaintable(j, MapSelectionRunnable__uget_inputProcessor(j, this)))) + 1))
         if (j.jexc != 0):
             break
-        var l_wave: Int64 = jm_getFirstWaveWithTrack_1__hI(j, jgetf_raceTrackGeographicMapInterfaceFactoryInterface(j, MapSelectionGameInputProcessor__uget_inputProcessor(j, this)), l_track)
+        var l_wave: Int64 = jm_getFirstWaveWithTrack_1__hI(j, jgetf_raceTrackGeographicMapInterfaceFactoryInterface(j, MapSelectionRunnable__uget_inputProcessor(j, this)), l_track)
         if (j.jexc != 0):
             break
-        _ = jm_setCurrentLevel_1__hI(j, jm_getGameInfo_0(j, jm_getLayerManager_0(j, jgetf_gameCanvas(j, MapSelectionGameInputProcessor__uget_inputProcessor(j, this)))), l_wave)
+        _ = jm_setCurrentLevel_1__hI(j, jm_getGameInfo_0(j, jm_getLayerManager_0(j, jgetf_gameCanvas(j, MapSelectionRunnable__uget_inputProcessor(j, this)))), l_wave)
         if (j.jexc != 0):
             break
-        _ = jm_buildGameInit_1__hZ(j, jgetf_gameCanvas(j, MapSelectionGameInputProcessor__uget_inputProcessor(j, this)), 0)
+        _ = jm_buildGameInit_1__hZ(j, jgetf_gameCanvas(j, MapSelectionRunnable__uget_inputProcessor(j, this)), 0)
         if (j.jexc != 0):
             break
-        _ = jm_removeListener_1__hU(j, GameKeyEventHandler__s_getInstance_0(j), jm_getPlayerGameInput_0(j, MapSelectionGameInputProcessor__uget_inputProcessor(j, this)))
+        _ = jm_removeListener_1__hU(j, GameKeyEventHandler__s_getInstance_0(j), jm_getPlayerGameInput_0(j, MapSelectionRunnable__uget_inputProcessor(j, this)))
         if (j.jexc != 0):
             break
         _ = jm_setRunning_1__hZ(j, this, 0)

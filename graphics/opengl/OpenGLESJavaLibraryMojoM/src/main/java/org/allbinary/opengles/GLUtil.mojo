@@ -62,7 +62,7 @@ def GLUtil__m_makeFloatBuffer3_3__pDDD(mut j: JS, var this: Int64, var p_p_a: In
     _ = jm_put_1__hD(j, l_buffer, l_p_c)
     if (j.jexc != 0):
         return 0
-    _ = jm_position_2__hOI(j, this, l_buffer, 0)
+    _ = jm_position_2__hOI__xFloatBuffer_int(j, this, l_buffer, 0)
     if (j.jexc != 0):
         return 0
     return l_buffer
@@ -92,7 +92,7 @@ def GLUtil__m_makeFloatBuffer4_4__pDDDD(mut j: JS, var this: Int64, var p_p_a: I
     _ = jm_put_1__hD(j, l_buffer, l_p_d)
     if (j.jexc != 0):
         return 0
-    _ = jm_position_2__hOI(j, this, l_buffer, 0)
+    _ = jm_position_2__hOI__xFloatBuffer_int(j, this, l_buffer, 0)
     if (j.jexc != 0):
         return 0
     return l_buffer
@@ -119,7 +119,7 @@ def GLUtil__m_makeFloatBuffer_1__pO(mut j: JS, var this: Int64, var p_byteBuffer
             break
     if (j.jexc != 0):
         return 0
-    _ = jm_position_2__hOI(j, this, l_buffer, 0)
+    _ = jm_position_2__hOI__xFloatBuffer_int(j, this, l_buffer, 0)
     if (j.jexc != 0):
         return 0
     return l_buffer

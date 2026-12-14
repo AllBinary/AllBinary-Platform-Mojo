@@ -24,10 +24,10 @@ def WaypointLayer__init_10(mut j: JS, var this: Int64, var p_remoteInfo: Int64, 
     if (j.jexc != 0):
         return 0
     _ = WaypointLayer__initFields(j, this)
-    _ = jm_setCollidableInferface_1__hO(j, this, CollidableWaypointBehavior__new_1(j, 1))
+    _ = jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(j, this, CollidableWaypointBehavior__new_1(j, 1))
     if (j.jexc != 0):
         return 0
-    _ = jm_setWaypoint_1__hO(j, jm_getWaypointBehavior_0(j, this), Waypoint__new_2(j, this, AttackSound__s_getInstance_0(j)))
+    _ = jm_setWaypoint_1__hO__xWaypoint(j, jm_getWaypointBehavior_0(j, this), Waypoint__new_2(j, this, AttackSound__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
     _ = jm_setAnimationInterface_1__hU(j, this, WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(j, this))
@@ -44,14 +44,14 @@ def WaypointLayer__new_10(mut j: JS, var p_remoteInfo: Int64, var p_parentLayer:
 def WaypointLayer__m_construct_1__pO(mut j: JS, var this: Int64, var p_rtsPlayerLayerInterface: Int64) -> Int64:
     var l_rtsPlayerLayerInterface: Int64 = p_rtsPlayerLayerInterface
     _ = WaypointLayer__uset_percentCompleteP(j, this, 100)
-    _ = jm_initVisibility_1__hO(j, this, l_rtsPlayerLayerInterface)
+    _ = jm_initVisibility_1__hO__xRTSPlayerLayerInterface(j, this, l_rtsPlayerLayerInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def WaypointLayer__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     if jt(j, jm_isVisible_0(j, this)):
-        _ = AdvancedRTSGameLayer__m_paint_1__hO(j, this, l_graphics)
+        _ = AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(j, this, l_graphics)
         if (j.jexc != 0):
             return 0
     return 0

@@ -34,17 +34,17 @@ def IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(mut j: JS, var p_wid
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N71234: Bool = True
+        var jfirst_N71261: Bool = True
         while True:
-            if (not jfirst_N71234):
+            if (not jfirst_N71261):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N71234 = False
+            jfirst_N71261 = False
             if (not (l_index < l_size)):
                 break
             _ = jm_setFrame_1__hI(j, l_sequentialAnimationInterface, l_index)
             if (j.jexc != 0):
                 break
-            _ = jr_aset(j, l_imageArray, l_index, jm_getInstanceWH_3__hIIO(j, AnimationFrameToImageUtil__s_getInstance_0(j), l_width, l_height, l_sequentialAnimationInterface))
+            _ = jr_aset(j, l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(j, AnimationFrameToImageUtil__s_getInstance_0(j), l_width, l_height, l_sequentialAnimationInterface))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

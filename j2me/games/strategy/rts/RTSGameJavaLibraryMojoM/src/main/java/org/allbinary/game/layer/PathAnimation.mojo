@@ -80,11 +80,11 @@ def PathAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_graphics:
                 var l_start: Int64 = ji(j, (l_size - 2))
                 if True:
                     var l_index: Int64 = 0
-                    var jfirst_N76923: Bool = True
+                    var jfirst_N76938: Bool = True
                     while True:
-                        if (not jfirst_N76923):
+                        if (not jfirst_N76938):
                             l_index = ji(j, (l_index + 1))
-                        jfirst_N76923 = False
+                        jfirst_N76938 = False
                         if (not (l_index < ji(j, (l_size - 1)))):
                             break
                         if (l_index == l_start):
@@ -94,7 +94,7 @@ def PathAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_graphics:
                             _ = jm_setBasicColorP3_3__hOUI(j, PathAnimation__uget_basicSetColorUtil(j, this), l_graphics, jm_getBasicColorP_0(j, this), jm_getColor_0(j, this))
                             if (j.jexc != 0):
                                 break
-                        elif jt(j, jm_isVisited_1__hO(j, l_geographicMapCellHistory, l_geographicMapCellPosition)):
+                        elif jt(j, jm_isVisited_1__hO__xGeographicMapCellPosition(j, l_geographicMapCellHistory, l_geographicMapCellPosition)):
                             _ = jm_setBasicColorP_1__hO(j, this, PathAnimation__uget_endColor(j, this))
                             if (j.jexc != 0):
                                 break
@@ -120,7 +120,7 @@ def PathAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_graphics:
                         l_nextPoint = jm_getMidPoint_0(j, l_geographicMapCellPosition)
                         if (j.jexc != 0):
                             break
-                        _ = jm_paint_4__hOOOO(j, PathAnimation__uget_linePathAnimation(j, this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
+                        _ = jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(j, PathAnimation__uget_linePathAnimation(j, this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
                         if (j.jexc != 0):
                             break
                 if (j.jexc != 0):

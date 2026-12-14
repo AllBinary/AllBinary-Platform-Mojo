@@ -43,7 +43,7 @@ def PositionWidget__m_set_1__pI(mut j: JS, var this: Int64, var p_position: Int6
     return 0
 def PositionWidget__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = BasicHud__m_paintString_2__hOS(j, this, l_graphics, PositionWidget__uget_positionString(j, this))
+    _ = BasicHud__m_paintString_2__hOS__xGraphics_String(j, this, l_graphics, PositionWidget__uget_positionString(j, this))
     if (j.jexc != 0):
         return 0
     return 0

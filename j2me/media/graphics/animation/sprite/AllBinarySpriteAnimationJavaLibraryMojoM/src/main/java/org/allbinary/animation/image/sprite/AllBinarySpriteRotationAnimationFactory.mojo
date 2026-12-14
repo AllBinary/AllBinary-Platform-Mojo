@@ -30,7 +30,7 @@ def AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(mut j: JS, var p_
     _ = AllBinarySpriteRotationAnimationFactory__clinit(j)
     var l_image: Int64 = p_image
     var l_animationBehaviorFactory: Int64 = p_animationBehaviorFactory
-    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(j, l_image, 0, 0, l_animationBehaviorFactory)
+    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(j, l_image, 0, 0, l_animationBehaviorFactory)
 def AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(mut j: JS, var p_image: Int64, var p_dx: Int64, var p_dy: Int64, var p_animationBehaviorFactory: Int64) -> Int64:
     _ = AllBinarySpriteRotationAnimationFactory__clinit(j)
     var l_image: Int64 = p_image

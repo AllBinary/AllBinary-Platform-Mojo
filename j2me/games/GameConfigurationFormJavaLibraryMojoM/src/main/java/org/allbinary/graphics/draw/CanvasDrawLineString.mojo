@@ -61,10 +61,10 @@ def CanvasDrawLineString__m_paint_3__pOSI(mut j: JS, var this: Int64, var p_grap
     var l_graphics: Int64 = p_graphics
     var l_string: Int64 = p_string
     var l_line: Int64 = p_line
-    _ = jm_process_1__hO(j, CanvasDrawLineString__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, CanvasDrawLineString__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_drawCenterString_6__hOSIIII(j, CanvasDrawLineString__uget_drawStringUtil(j, this), l_graphics, l_string, 0, jm_length_0(j, l_string), CanvasDrawLineString__uget_x(j, this), ji(j, (CanvasDrawLineString__uget_y(j, this) + (ji(j, (l_line * CanvasDrawLineString__uget_fontHeight(j, this)))))))
+    _ = jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(j, CanvasDrawLineString__uget_drawStringUtil(j, this), l_graphics, l_string, 0, jm_length_0(j, l_string), CanvasDrawLineString__uget_x(j, this), ji(j, (CanvasDrawLineString__uget_y(j, this) + (ji(j, (l_line * CanvasDrawLineString__uget_fontHeight(j, this)))))))
     if (j.jexc != 0):
         return 0
     return 0

@@ -56,19 +56,19 @@ def LayerInterfaceFactory__m_getNexInstance_4__pOIII(mut j: JS, var this: Int64,
     var l_commonStrings: Int64 = CommonStrings__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    _ = jm_putF_3__hSOS(j, LayerInterfaceFactory__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), LayerInterfaceFactory__uget_HASHTABLE_LABEL(j, this)), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_hashtable))), this, jgetf_GET_INSTANCE(j, l_commonStrings))
+    _ = jm_putF_3__hSOS(j, LayerInterfaceFactory__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), LayerInterfaceFactory__uget_HASHTABLE_LABEL(j, this)), jm_toString_1__hO__xABHashtable(j, StringUtil__s_getInstance_0(j), l_hashtable))), this, jgetf_GET_INSTANCE(j, l_commonStrings))
     if (j.jexc != 0):
         return 0
-    var l_typeInteger: Int64 = jm_get_1__hO(j, l_hashtable, Layer__sget_ID(j))
+    var l_typeInteger: Int64 = jm_get_1__hO__xAny(j, l_hashtable, Layer__sget_ID(j))
     if (j.jexc != 0):
         return 0
     var l_layerInterfaceFactoryInterface: Int64 = jr_aget(j, jgetf_objectArray(j, LayerInterfaceFactory__uget_list(j, this)), ji(j, (jm_intValue_0(j, l_typeInteger) - 1)))
     if (j.jexc != 0):
         return 0
-    return jm_getNextInstance_4__hOIII(j, l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
+    return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(j, l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
 def LayerInterfaceFactory__m_add_1__pO(mut j: JS, var this: Int64, var p_layerInterfaceFactoryInterface: Int64) -> Int64:
     var l_layerInterfaceFactoryInterface: Int64 = p_layerInterfaceFactoryInterface
-    _ = jm_add_1__hO(j, LayerInterfaceFactory__uget_list(j, this), l_layerInterfaceFactoryInterface)
+    _ = jm_add_1__hO__xLayerInterfaceFactoryInterface(j, LayerInterfaceFactory__uget_list(j, this), l_layerInterfaceFactoryInterface)
     if (j.jexc != 0):
         return 0
     return 0

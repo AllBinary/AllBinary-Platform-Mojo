@@ -39,7 +39,7 @@ def EndLevelNoBuildingSelectedTouchButtonsBuilder__m_getList_0(mut j: JS, var th
         _ = jm_addAllList_1__hU(j, l_list, jm_getList_0(j, BuildingScrollTouchButtonsBuilder__new_0(j)))
         if (j.jexc != 0):
             break
-        _ = jm_addList_1__hO(j, this, l_list)
+        _ = jm_addList_1__hO__xBasicArrayList(j, this, l_list)
         if (j.jexc != 0):
             break
         return l_list

@@ -46,7 +46,7 @@ def LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(mut j: JS, var this: In
     var l_topLeftGeographicMapCellPosition: Int64 = jm_getCellPositionAtXY_2__hII(j, l_geographicMapInterface, l_x, l_y)
     if (j.jexc != 0):
         return 0
-    return jm_getAll_4__hOOOO(j, this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
+    return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(j, this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
 def LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(mut j: JS, var this: Int64, var p_geographicMapInterface: Int64, var p_topLeftGeographicMapCellPosition: Int64, var p_layerInterface: Int64, var p_reusableList: Int64) -> Int64:
     var l_geographicMapInterface: Int64 = p_geographicMapInterface
     var l_topLeftGeographicMapCellPosition: Int64 = p_topLeftGeographicMapCellPosition
@@ -65,5 +65,5 @@ def LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(mut j: JS, var this: Int64
         l_columns = 1
     if (l_rows == 0):
         l_rows = 1
-    return jm_getAll_5__hOOIIO(j, LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(j, this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
+    return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(j, LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(j, this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
 

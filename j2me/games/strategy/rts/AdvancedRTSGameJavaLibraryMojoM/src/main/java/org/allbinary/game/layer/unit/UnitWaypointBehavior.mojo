@@ -97,11 +97,11 @@ def UnitWaypointBehavior__m_onWaypointEvent_1__pO(mut j: JS, var this: Int64, va
     if (j.jexc != 0):
         return 0
     if jt(j, jm_isSelected_0(j, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this))):
-        _ = jm_addWaypointFromUser_1__hO(j, this, l_advancedRTSGameLayer)
+        _ = jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer(j, this, l_advancedRTSGameLayer)
         if (j.jexc != 0):
             return 0
     elif jt(j, jm_shouldAddWaypointFromBuilding_0(j, l_advancedRTSGameLayer)):
-        _ = jm_addWaypointFromBuilding_1__hO(j, this, l_advancedRTSGameLayer)
+        _ = jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer(j, this, l_advancedRTSGameLayer)
         if (j.jexc != 0):
             return 0
     return 0
@@ -111,7 +111,7 @@ def UnitWaypointBehavior__m_addWaypointFromUser_1__pO(mut j: JS, var this: Int64
 def UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO(mut j: JS, var this: Int64, var p_advancedRTSGameLayer: Int64) -> Int64:
     var l_advancedRTSGameLayer: Int64 = p_advancedRTSGameLayer
     if ((l_advancedRTSGameLayer == jm_getWaypointLayer_0(j, PrimaryWaypointHelper__s_getInstance_0(j))) or (jm_getParentLayer_0(j, l_advancedRTSGameLayer) == jm_getParentLayer_0(j, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this)))):
-        if jt(j, jnot(j, jm_contains_1__hO(j, UnitWaypointBehavior__uget_targetList(j, this), l_advancedRTSGameLayer))):
+        if jt(j, jnot(j, jm_contains_1__hO__xAdvancedRTSGameLayer(j, UnitWaypointBehavior__uget_targetList(j, this), l_advancedRTSGameLayer))):
             _ = jm_addWaypointFromBuilding_2__hOO(j, jgetf_waypointLogHelperP(j, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this), l_advancedRTSGameLayer)
             if (j.jexc != 0):
                 return 0
@@ -119,7 +119,7 @@ def UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO(mut j: JS, var this: I
                 _ = jthrow(j, Exception__new_1(j, jr_concat(j, jr_str(j, "Trying to add a dead: "), jr_strOf(j, l_advancedRTSGameLayer))))
                 if (j.jexc != 0):
                     return 0
-            _ = jm_add_1__hO(j, UnitWaypointBehavior__uget_targetList(j, this), l_advancedRTSGameLayer)
+            _ = jm_add_1__hO__xAdvancedRTSGameLayer(j, UnitWaypointBehavior__uget_targetList(j, this), l_advancedRTSGameLayer)
             if (j.jexc != 0):
                 return 0
             _ = jm_addWaypointFromBuildingList_3__hOOO(j, jgetf_waypointLogHelperP(j, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this), l_advancedRTSGameLayer, UnitWaypointBehavior__uget_targetList(j, this))
@@ -131,7 +131,7 @@ def UnitWaypointBehavior__m_isWaypointListEmptyOrOnlyTargets_0(mut j: JS, var th
 def UnitWaypointBehavior__m_insertWaypoint_2__pIO(mut j: JS, var this: Int64, var p_index: Int64, var p_rtsLayer: Int64) -> Int64:
     var l_index: Int64 = p_index
     var l_rtsLayer: Int64 = p_rtsLayer
-    if jt(j, jm_canInsertWaypoint_2__hIO(j, this, l_index, l_rtsLayer)):
+    if jt(j, jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(j, this, l_index, l_rtsLayer)):
         _ = jm_insertWaypoint_4__hOIOS(j, jgetf_waypointLogHelperP(j, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this), l_index, l_rtsLayer, jm_getName_0(j, this))
         if (j.jexc != 0):
             return 0
@@ -139,7 +139,7 @@ def UnitWaypointBehavior__m_insertWaypoint_2__pIO(mut j: JS, var this: Int64, va
             _ = jthrow(j, Exception__new_1(j, jr_concat(j, jr_str(j, "Trying to add a dead: "), jr_strOf(j, l_rtsLayer))))
             if (j.jexc != 0):
                 return 0
-        _ = jm_addAt_2__hIO(j, UnitWaypointBehavior__uget_targetList(j, this), l_index, l_rtsLayer)
+        _ = jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer(j, UnitWaypointBehavior__uget_targetList(j, this), l_index, l_rtsLayer)
         if (j.jexc != 0):
             return 0
         _ = jm_insertWaypointList_5__hOIOSO(j, jgetf_waypointLogHelperP(j, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this), l_index, l_rtsLayer, jm_getName_0(j, this), UnitWaypointBehavior__uget_targetList(j, this))
@@ -169,10 +169,10 @@ def UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO(mut j: JS, v
     if (j.jexc != 0):
         return 0
     if (l_size > 0):
-        var l_geographicMapCellPositionBasicArrayList: Int64 = jm_getRandom_1__hO(j, BasicArrayListUtil__s_getInstance_0(j), l_pathsList)
+        var l_geographicMapCellPositionBasicArrayList: Int64 = jm_getRandom_1__hO__xBasicArrayList(j, BasicArrayListUtil__s_getInstance_0(j), l_pathsList)
         if (j.jexc != 0):
             return 0
-        _ = jm_setGeographicMapCellHistoryPath_1__hO(j, this, l_geographicMapCellPositionBasicArrayList)
+        _ = jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(j, this, l_geographicMapCellPositionBasicArrayList)
         if (j.jexc != 0):
             return 0
     return 0
@@ -201,7 +201,7 @@ def UnitWaypointBehavior__m_canInsertWaypoint_2__pIO(mut j: JS, var this: Int64,
     var l_rtsLayer: Int64 = p_rtsLayer
     if (jm_size_0(j, UnitWaypointBehavior__uget_targetList(j, this)) > 4):
         pass
-    elif jt(j, jm_contains_1__hO(j, UnitWaypointBehavior__uget_targetList(j, this), l_rtsLayer)):
+    elif jt(j, jm_contains_1__hO__xCollidableDestroyableDamageableLayer(j, UnitWaypointBehavior__uget_targetList(j, this), l_rtsLayer)):
         pass
     else:
         return 1
@@ -218,18 +218,18 @@ def UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO(mut j: JS, var this: Int6
     var l_list: Int64 = jm_getOccupyingGeographicMapCellPositionList_0(j, jgetf_geographicMapCellPositionAreaBase(j, l_buildingLayer))
     if (j.jexc != 0):
         return 0
-    if jt(j, jm_contains_1__hO(j, l_list, l_geographicMapCellPosition)):
+    if jt(j, jm_contains_1__hO__xGeographicMapCellPosition(j, l_list, l_geographicMapCellPosition)):
         if jt(j, jm_insertWaypoint_2__hIO(j, this, 0, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(j, this))):
             _ = jm_moveAwayFromBuilding_1__hO(j, jgetf_waypointLogHelperP(j, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this))
             if (j.jexc != 0):
                 return 0
-            _ = jm_setCurrentTargetLayerInterface_1__hO(j, this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(j, this))
+            _ = jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer(j, this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(j, this))
             if (j.jexc != 0):
                 return 0
-            var l_pathsList: Int64 = jm_getMoveOutOfBuildAreaPath_1__hO(j, l_buildingLayer, l_geographicMapCellPosition)
+            var l_pathsList: Int64 = jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition(j, l_buildingLayer, l_geographicMapCellPosition)
             if (j.jexc != 0):
                 return 0
-            _ = jm_setClosestGeographicMapCellHistory_1__hO(j, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this), l_pathsList)
+            _ = jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList(j, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(j, this), l_pathsList)
             if (j.jexc != 0):
                 return 0
     return 0

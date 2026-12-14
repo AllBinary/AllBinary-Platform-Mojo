@@ -36,5 +36,5 @@ def RTSGameLayerPositionFinder__new_0(mut j: JS) -> Int64:
     return this
 def RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(mut j: JS, var this: Int64, var p_geographicMapCellPosition: Int64) -> Int64:
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    return jm_getLayerInterface_1__hO(j, DropCellPositionHistory__s_getInstance_0(j), l_geographicMapCellPosition)
+    return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(j, DropCellPositionHistory__s_getInstance_0(j), l_geographicMapCellPosition)
 

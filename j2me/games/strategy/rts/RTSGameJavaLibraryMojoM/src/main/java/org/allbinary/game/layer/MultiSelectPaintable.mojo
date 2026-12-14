@@ -40,7 +40,7 @@ def MultiSelectPaintable__new_0(mut j: JS) -> Int64:
     return this
 def MultiSelectPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = SelectionHudPaintable__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     var l_font: Int64 = jm_getFont_0(j, l_graphics)
@@ -66,11 +66,11 @@ def MultiSelectPaintable__m_update_1__pO(mut j: JS, var this: Int64, var p_list:
         return 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, l_list) - 1))
-        var jfirst_N77804: Bool = True
+        var jfirst_N77819: Bool = True
         while True:
-            if (not jfirst_N77804):
+            if (not jfirst_N77819):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N77804 = False
+            jfirst_N77819 = False
             if (not (l_index >= 0)):
                 break
             var l_rtsLayer: Int64 = jm_get_1__hI(j, l_list, l_index)
@@ -90,11 +90,11 @@ def MultiSelectPaintable__m_update_1__pO(mut j: JS, var this: Int64, var p_list:
         return 0
     if True:
         var l_index_d1: Int64 = ji(j, (jm_size_0(j, MultiSelectPaintable__uget_rootNameList(j, this)) - 1))
-        var jfirst_N78161: Bool = True
+        var jfirst_N78176: Bool = True
         while True:
-            if (not jfirst_N78161):
+            if (not jfirst_N78176):
                 l_index_d1 = ji(j, (l_index_d1 - 1))
-            jfirst_N78161 = False
+            jfirst_N78176 = False
             if (not (l_index_d1 >= 0)):
                 break
             var l_rootName: Int64 = jm_get_1__hI(j, MultiSelectPaintable__uget_rootNameList(j, this), l_index_d1)

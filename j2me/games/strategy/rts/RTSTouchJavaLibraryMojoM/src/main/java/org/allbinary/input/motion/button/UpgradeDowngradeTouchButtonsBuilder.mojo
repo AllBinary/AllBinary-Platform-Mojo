@@ -52,10 +52,10 @@ def UpgradeDowngradeTouchButtonsBuilder__m_getList_0(mut j: JS, var this: Int64)
             var l_DOWN: Int64 = TouchButton__s_createButton_6__hUUUUII(j, jgetf_SPECIAL_BUTTON_ONE(j, BasicTouchInputFactory__s_getInstance_0(j)), TouchButtonDowngradeResource__s_getInstance_0(j), jgetf_NORMAL_BUTTON(j, l_commonButtons), jgetf_SECOND_FROM_TOP_RIGHT(j, l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(j, l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(j, l_touchButtonLocationHelper))
             if (j.jexc != 0):
                 break
-            _ = jm_add_1__hO(j, l_list, l_UP)
+            _ = jm_add_1__hO__xTouchButton(j, l_list, l_UP)
             if (j.jexc != 0):
                 break
-            _ = jm_add_1__hO(j, l_list, l_DOWN)
+            _ = jm_add_1__hO__xTouchButton(j, l_list, l_DOWN)
             if (j.jexc != 0):
                 break
         return l_list

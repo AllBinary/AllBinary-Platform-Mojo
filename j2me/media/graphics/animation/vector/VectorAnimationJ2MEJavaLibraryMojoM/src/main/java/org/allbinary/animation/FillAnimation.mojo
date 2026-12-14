@@ -35,7 +35,7 @@ def FillAnimation__m_setBasicColorP_1__pO(mut j: JS, var this: Int64, var p_basi
     var l_changed: Int64 = 0
     if ((jm_getBasicColorP_0(j, this) == 0) or (jm_intValue_0(j, jm_getBasicColorP_0(j, this)) != jm_intValue_0(j, l_basicColor))):
         l_changed = 1
-    _ = IndexedAnimation__m_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     if jt(j, l_changed):
@@ -48,7 +48,7 @@ def FillAnimation__m_changeBasicColor_1__pO(mut j: JS, var this: Int64, var p_ba
     var l_changed: Int64 = 0
     if ((jm_getChangeBasicColor_0(j, this) == 0) or (jm_intValue_0(j, jm_getChangeBasicColor_0(j, this)) != jm_intValue_0(j, l_basicColor))):
         l_changed = 1
-    _ = IndexedAnimation__m_changeBasicColor_1__hO(j, this, l_basicColor)
+    _ = IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     if jt(j, l_changed):

@@ -77,7 +77,7 @@ def DamageUtil__m_debugDamage_2__pOO(mut j: JS, var this: Int64, var p_collidabl
         _ = jm_appendint_1__hI(j, l_stringBuffer, l_damage)
         if (j.jexc != 0):
             return 0
-        _ = jm_putF_3__hSOS(j, DamageUtil__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(j, this))
+        _ = jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(j, DamageUtil__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(j, this))
         if (j.jexc != 0):
             return 0
     return 0

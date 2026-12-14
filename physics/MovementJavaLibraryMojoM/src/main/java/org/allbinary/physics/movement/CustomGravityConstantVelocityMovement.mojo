@@ -31,7 +31,7 @@ def CustomGravityConstantVelocityMovement__new_2(mut j: JS, var p_speedBasicDeci
     return this
 def CustomGravityConstantVelocityMovement__m_process_1__pO(mut j: JS, var this: Int64, var p_layer: Int64) -> Int64:
     var l_layer: Int64 = p_layer
-    _ = BasicConstantVelocityMovement__m_process_1__hO(j, this, l_layer)
+    _ = BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(j, this, l_layer)
     if (j.jexc != 0):
         return 0
     _ = jm_process_2__hUI(j, CustomGravityConstantVelocityMovement__uget_gravityUtil(j, this), jm_getVelocityProperties_0(j, this), CustomGravityConstantVelocityMovement__uget_customGravity(j, this))

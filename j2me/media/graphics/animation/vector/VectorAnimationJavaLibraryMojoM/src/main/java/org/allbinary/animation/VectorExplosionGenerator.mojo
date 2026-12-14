@@ -89,7 +89,7 @@ def VectorExplosionGenerator__m_getInstance_3__pAIO(mut j: JS, var this: Int64, 
     var l_tempBasicArrayList: Int64 = jr_aget(j, jgetf_objectArray(j, l_pointsBasicArrayList), 0)
     if (j.jexc != 0):
         return 0
-    var l_newPoints: Int64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(j, VectorExplosionGenerator__uget_vectorAnimationUtil(j, this), l_pointsBasicArrayList, jm_size_0(j, l_tempBasicArrayList))
+    var l_newPoints: Int64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(j, VectorExplosionGenerator__uget_vectorAnimationUtil(j, this), l_pointsBasicArrayList, jm_size_0(j, l_tempBasicArrayList))
     if (j.jexc != 0):
         return 0
     return l_newPoints
@@ -115,7 +115,7 @@ def VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(mut j: JS, var th
             l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(j, this, l_tempBasicArrayList, l_points, l_howMuch, l_type)
             if (j.jexc != 0):
                 break
-            _ = jm_add_1__hO(j, l_pointsBasicArrayList, l_pointBasicArrayList)
+            _ = jm_add_1__hO__xBasicArrayList(j, l_pointsBasicArrayList, l_pointBasicArrayList)
             if (j.jexc != 0):
                 break
             l_frameIndex = ji(j, (l_frameIndex + 1))
@@ -158,11 +158,11 @@ def VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(mut j: JS, var thi
                 break
         if (j.jexc != 0):
             break
-        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(j, l_sectionBasicArrayList, l_howMuch)
+        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(j, l_sectionBasicArrayList, l_howMuch)
         if (j.jexc != 0):
             break
         if (l_type == VectorExplosionGenerator__uget_ROTATION(j, this)):
-            l_sectionBasicArrayList = jm_getInstanceList_2__hOI(j, VectorExplosionGenerator__uget_randomRotationFactory(j, this), l_sectionBasicArrayList, l_howMuch)
+            l_sectionBasicArrayList = jm_getInstanceList_2__hOI__xBasicArrayList_int(j, VectorExplosionGenerator__uget_randomRotationFactory(j, this), l_sectionBasicArrayList, l_howMuch)
             if (j.jexc != 0):
                 break
         var l_size: Int64 = jm_size_0(j, l_sectionBasicArrayList)

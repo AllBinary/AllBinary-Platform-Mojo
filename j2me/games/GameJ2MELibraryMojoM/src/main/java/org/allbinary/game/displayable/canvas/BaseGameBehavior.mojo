@@ -63,7 +63,7 @@ def BaseGameBehavior__m_unPause_1__pO(mut j: JS, var this: Int64, var p_allBinar
         _ = jm_setRunnable_1__hU(j, l_currentDisplayableFactory, jgetf_gameRunnable(j, l_allBinaryGameCanvas))
         if (j.jexc != 0):
             return 0
-        _ = jm_setDisplayable_1__hO(j, l_currentDisplayableFactory, l_allBinaryGameCanvas)
+        _ = jm_setDisplayable_1__hO__xAllBinaryGameCanvas(j, l_currentDisplayableFactory, l_allBinaryGameCanvas)
         if (j.jexc != 0):
             return 0
     return 0
@@ -116,7 +116,7 @@ def BaseGameBehavior__m_setHighScore_6__pOOSLZZ(mut j: JS, var this: Int64, var 
     var l_score: Int64 = p_score
     var l_autoSubmit: Int64 = p_autoSubmit
     var l_isLast: Int64 = p_isLast
-    _ = jm_setHighScore2_5__hOSLZZ(j, l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
+    _ = jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(j, l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
     if (j.jexc != 0):
         return 0
     return 0

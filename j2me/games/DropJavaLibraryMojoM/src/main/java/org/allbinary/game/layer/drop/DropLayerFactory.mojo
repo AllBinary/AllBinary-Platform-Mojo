@@ -52,7 +52,7 @@ def DropLayerFactory__m_getRandomInstance_0(mut j: JS, var this: Int64) -> Int64
     return jm_getRandom_1__hO(j, DropLayerFactory__uget_basicArrayListUtil(j, this), DropLayerFactory__uget_list(j, this))
 def DropLayerFactory__m_add_1__pO(mut j: JS, var this: Int64, var p_layerInterfaceFactoryInterface: Int64) -> Int64:
     var l_layerInterfaceFactoryInterface: Int64 = p_layerInterfaceFactoryInterface
-    _ = jm_add_1__hO(j, DropLayerFactory__uget_list(j, this), l_layerInterfaceFactoryInterface)
+    _ = jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(j, DropLayerFactory__uget_list(j, this), l_layerInterfaceFactoryInterface)
     if (j.jexc != 0):
         return 0
     return 0

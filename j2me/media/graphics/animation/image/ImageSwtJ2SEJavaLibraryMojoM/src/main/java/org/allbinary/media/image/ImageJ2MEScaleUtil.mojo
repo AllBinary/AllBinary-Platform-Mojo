@@ -43,9 +43,9 @@ def ImageJ2MEScaleUtil__m_scaleArray_3__pAII(mut j: JS, var this: Int64, var p_i
         return 0
     if True:
         var l_index: Int64 = jr_alen(j, l_images)
-        var jfirst_N71406: Bool = True
+        var jfirst_N71433: Bool = True
         while True:
-            jfirst_N71406 = False
+            jfirst_N71433 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             _ = jr_aset(j, l_scaledImages, l_index, jm_scale_3__hOII(j, this, jr_aget(j, l_images, l_index), l_width, l_height))
@@ -58,7 +58,7 @@ def ImageJ2MEScaleUtil__m_scale_3__pOII(mut j: JS, var this: Int64, var p_image:
     var l_image: Int64 = p_image
     var l_width: Int64 = p_width
     var l_height: Int64 = p_height
-    var l_scaledImage: Int64 = jm_createImageWH_4__hOIIZ(j, ImageCopyUtil__s_getInstance_0(j), l_image, l_width, l_height, 1)
+    var l_scaledImage: Int64 = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(j, ImageCopyUtil__s_getInstance_0(j), l_image, l_width, l_height, 1)
     if (j.jexc != 0):
         return 0
     return l_scaledImage

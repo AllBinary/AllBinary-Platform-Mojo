@@ -221,7 +221,7 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(mut j: JS, var this: Int64, var
             break
         if jt(j, jm_isDefault_1__hU(j, l_features, jgetf_OPENGL_AUTO_SELECT(j, l_openGLFeatureFactory))):
             if jt(j, OpenGLCapabilities__uget_vertexBufferObjectSupport(j, this)):
-                _ = jm_setImageFactory_1__hO(j, l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0(j))
+                _ = jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(j, l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0(j))
                 if (j.jexc != 0):
                     break
             else:
@@ -237,7 +237,7 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(mut j: JS, var this: Int64, var
                 _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, l_stringBuffer), this, l_METHOD_NAME)
                 if (j.jexc != 0):
                     break
-                _ = jm_setImageFactory_1__hO(j, l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0(j))
+                _ = jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(j, l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0(j))
                 if (j.jexc != 0):
                     break
         else:
@@ -250,7 +250,7 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(mut j: JS, var this: Int64, var
             _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, l_stringBuffer), this, l_METHOD_NAME)
             if (j.jexc != 0):
                 break
-            _ = jm_setImageFactory_1__hO(j, l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0(j))
+            _ = jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(j, l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0(j))
             if (j.jexc != 0):
                 break
         var l_maxTextureSizeArray: Int64 = jr_newArray(j, 1)
@@ -404,7 +404,7 @@ def OpenGLCapabilities__m_toString_0(mut j: JS, var this: Int64) -> Int64:
         var l_tokenizer: Int64 = Tokenizer__new_1(j, jgetf_SPACE(j, l_commonSeps))
         if (j.jexc != 0):
             break
-        var l_list: Int64 = jm_getTokensFromString_2__hSO(j, l_tokenizer, OpenGLCapabilities__uget_glExtensions(j, this), BasicArrayListD__new_0(j))
+        var l_list: Int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(j, l_tokenizer, OpenGLCapabilities__uget_glExtensions(j, this), BasicArrayListD__new_0(j))
         if (j.jexc != 0):
             break
         var l_size: Int64 = jm_size_0(j, l_list)
@@ -412,11 +412,11 @@ def OpenGLCapabilities__m_toString_0(mut j: JS, var this: Int64) -> Int64:
             break
         if True:
             var l_index: Int64 = 0
-            var jfirst_N79144: Bool = True
+            var jfirst_N80327: Bool = True
             while True:
-                if (not jfirst_N79144):
+                if (not jfirst_N80327):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N79144 = False
+                jfirst_N80327 = False
                 if (not (l_index < l_size)):
                     break
                 _ = jm_append_1__hS(j, l_stringBuffer, jgetf_NEW_LINE(j, l_commonSeps))

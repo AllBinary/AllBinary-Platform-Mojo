@@ -116,7 +116,7 @@ def NullGameCanvas__m_initCommands_1__pO(mut j: JS, var this: Int64, var p_cmdLi
     _ = jm_removeAllCommands_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_setCommandListener_1__hO(j, this, l_cmdListener)
+    _ = jm_setCommandListener_1__hO__xCommandListener(j, this, l_cmdListener)
     if (j.jexc != 0):
         return 0
     return 0

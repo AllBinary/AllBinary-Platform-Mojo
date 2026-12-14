@@ -107,7 +107,7 @@ def AllBinaryLayer__m_isVisible_0(mut j: JS, var this: Int64) -> Int64:
     return Layer__m_isVisible_0(j, this)
 def AllBinaryLayer__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = Layer__m_paint_1__hO(j, this, l_graphics)
+    _ = Layer__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -234,7 +234,7 @@ def AllBinaryLayer__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     var l_stringBuffer: Int64 = StringMaker__new_0(j)
     if (j.jexc != 0):
         return 0
-    _ = jm_toStringAppend_1__hO(j, this, l_stringBuffer)
+    _ = jm_toStringAppend_1__hO__xStringMaker(j, this, l_stringBuffer)
     if (j.jexc != 0):
         return 0
     return jm_toString_0(j, l_stringBuffer)

@@ -23,7 +23,7 @@ def CircleAnimation__init_3(mut j: JS, var this: Int64, var p_width: Int64, var 
     _ = CircleAnimation__initFields(j, this)
     _ = CircleAnimation__uset_width(j, this, l_width)
     _ = CircleAnimation__uset_height(j, this, l_height)
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0
@@ -51,7 +51,7 @@ def CircleAnimation__m_getBasicColorP_0(mut j: JS, var this: Int64) -> Int64:
     return Animation__m_getBasicColorP_0(j, this)
 def CircleAnimation__m_setBasicColorP_1__pO(mut j: JS, var this: Int64, var p_basicColor: Int64) -> Int64:
     var l_basicColor: Int64 = p_basicColor
-    _ = Animation__m_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = Animation__m_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0

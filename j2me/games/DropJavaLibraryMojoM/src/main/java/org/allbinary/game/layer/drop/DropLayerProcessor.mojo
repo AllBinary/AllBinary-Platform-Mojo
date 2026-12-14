@@ -46,11 +46,11 @@ def DropLayerProcessor__m_process_1__pO(mut j: JS, var this: Int64, var p_allBin
     var l_dropLayerInterface: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70131: Bool = True
+        var jfirst_N70146: Bool = True
         while True:
-            if (not jfirst_N70131):
+            if (not jfirst_N70146):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70131 = False
+            jfirst_N70146 = False
             if (not (l_index < l_size)):
                 break
             l_layerInterface = jr_aget(j, jgetf_objectArray(j, l_list), l_index)

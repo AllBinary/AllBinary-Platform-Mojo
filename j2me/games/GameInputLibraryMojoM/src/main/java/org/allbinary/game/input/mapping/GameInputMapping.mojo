@@ -26,7 +26,7 @@ def GameInputMapping__init_2(mut j: JS, var this: Int64, var p_name: Int64, var 
     _ = jm_setName_1__hS(j, this, l_name)
     if (j.jexc != 0):
         return 0
-    _ = jm_setGameKey_1__hO(j, this, l_gameKey)
+    _ = jm_setGameKey_1__hO__xGameKey(j, this, l_gameKey)
     if (j.jexc != 0):
         return 0
     return 0

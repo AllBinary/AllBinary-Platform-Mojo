@@ -42,7 +42,7 @@ def AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(mut j: JS, var this: I
     _ = jm_setPosition_2__hII(j, AdjustedSpriteIndexedAnimation__uget_sprite(j, this), ji(j, (l_x + AdjustedSpriteIndexedAnimation__uget_dx(j, this))), ji(j, (l_y + AdjustedSpriteIndexedAnimation__uget_dy(j, this))))
     if (j.jexc != 0):
         return 0
-    _ = SpriteIndexedAnimation__m_paint_1__hO(j, this, l_graphics)
+    _ = SpriteIndexedAnimation__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -53,7 +53,7 @@ def AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64
     _ = jm_setPosition_2__hII(j, AdjustedSpriteIndexedAnimation__uget_sprite(j, this), ji(j, (l_x + AdjustedSpriteIndexedAnimation__uget_dx(j, this))), ji(j, (l_y + AdjustedSpriteIndexedAnimation__uget_dy(j, this))))
     if (j.jexc != 0):
         return 0
-    _ = SpriteIndexedAnimation__m_paint_1__hO(j, this, l_g)
+    _ = SpriteIndexedAnimation__m_paint_1__hO__xGraphics(j, this, l_g)
     if (j.jexc != 0):
         return 0
     return 0
@@ -62,7 +62,7 @@ def AdjustedSpriteIndexedAnimation__m_paint_1__pO(mut j: JS, var this: Int64, va
     _ = jm_setPosition_2__hII(j, AdjustedSpriteIndexedAnimation__uget_sprite(j, this), AdjustedSpriteIndexedAnimation__uget_dx(j, this), AdjustedSpriteIndexedAnimation__uget_dy(j, this))
     if (j.jexc != 0):
         return 0
-    _ = SpriteIndexedAnimation__m_paint_1__hO(j, this, l_g)
+    _ = SpriteIndexedAnimation__m_paint_1__hO__xGraphics(j, this, l_g)
     if (j.jexc != 0):
         return 0
     return 0

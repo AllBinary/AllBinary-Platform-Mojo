@@ -26,10 +26,10 @@ def PCClipWavPlayer__init_1(mut j: JS, var this: Int64, var p_inputStream: Int64
     if (j.jexc != 0):
         return 0
     while True:
-        l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO(j, l_inputStream)
+        l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(j, l_inputStream)
         if (j.jexc != 0):
             break
-        l_clip = jm_create_1__hO(j, this, l_audioInputStream)
+        l_clip = jm_create_1__hO__xAudioInputStream(j, this, l_audioInputStream)
         if (j.jexc != 0):
             break
         if (l_clip == 0):
@@ -59,7 +59,7 @@ def PCClipWavPlayer__new_1(mut j: JS, var p_inputStream: Int64) -> Int64:
         return 0
     return this
 def PCClipWavPlayer__m_close_0(mut j: JS, var this: Int64) -> Int64:
-    _ = jm_runTask_1__hO(j, MusicThreadPool__s_getInstance_0(j), PCClipWavPlayer_1__new_1(j, this))
+    _ = jm_runTask_1__hO__xARunnable(j, MusicThreadPool__s_getInstance_0(j), PCClipWavPlayer_1__new_1(j, this))
     if (j.jexc != 0):
         return 0
     return 0
@@ -77,7 +77,7 @@ def PCClipWavPlayer__m_close2_0(mut j: JS, var this: Int64) -> Int64:
 def PCClipWavPlayer__m_getContentType_0(mut j: JS, var this: Int64) -> Int64:
     return jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j))
 def PCClipWavPlayer__m_start_0(mut j: JS, var this: Int64) -> Int64:
-    _ = jm_runTask_1__hO(j, MusicThreadPool__s_getInstance_0(j), PCClipWavPlayer_2__new_1(j, this))
+    _ = jm_runTask_1__hO__xARunnable(j, MusicThreadPool__s_getInstance_0(j), PCClipWavPlayer_2__new_1(j, this))
     if (j.jexc != 0):
         return 0
     return 0
@@ -103,12 +103,12 @@ def PCClipWavPlayer__m_create_1__pO(mut j: JS, var this: Int64, var p_audioInput
     _ = jm_addLineListener_1__hO(j, l_clip, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_open_1__hO(j, l_clip, l_audioInputStream)
+    _ = jm_open_1__hO__xAudioInputStream(j, l_clip, l_audioInputStream)
     if (j.jexc != 0):
         return 0
     return l_clip
 def PCClipWavPlayer__m_stop_0(mut j: JS, var this: Int64) -> Int64:
-    _ = jm_runTask_1__hO(j, MusicThreadPool__s_getInstance_0(j), PCClipWavPlayer_3__new_1(j, this))
+    _ = jm_runTask_1__hO__xARunnable(j, MusicThreadPool__s_getInstance_0(j), PCClipWavPlayer_3__new_1(j, this))
     if (j.jexc != 0):
         return 0
     return 0
@@ -160,11 +160,11 @@ def PCClipWavPlayer__m_update_1__pO(mut j: JS, var this: Int64, var p_event: Int
             return 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N85687: Bool = True
+            var jfirst_N85747: Bool = True
             while True:
-                if (not jfirst_N85687):
+                if (not jfirst_N85747):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N85687 = False
+                jfirst_N85747 = False
                 if (not (l_index < l_size)):
                     break
                 var l_listener: Int64 = jm_get_1__hI(j, PCClipWavPlayer__uget_listenersList(j, this), l_size)

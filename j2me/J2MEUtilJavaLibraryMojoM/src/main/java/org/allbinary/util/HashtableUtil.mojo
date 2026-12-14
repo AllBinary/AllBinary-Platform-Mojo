@@ -45,17 +45,17 @@ def HashtableUtil__m_putAll_2__pOO(mut j: JS, var this: Int64, var p_fromHashtab
         return 0
     var l_keyCanBeNull: Int64 = 0
     var l_valueCanBeNull: Int64 = 0
-    while jt(j, jm_hasMoreElements_1__hO(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration)):
-        l_keyCanBeNull = jm_nextElement_1__hO(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration)
+    while jt(j, jm_hasMoreElements_1__hO__xEnumeration(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration)):
+        l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration)
         if (j.jexc != 0):
             break
-        l_valueCanBeNull = jm_get_1__hO(j, l_hashtable, l_keyCanBeNull)
+        l_valueCanBeNull = jm_get_1__hO__xAny(j, l_hashtable, l_keyCanBeNull)
         if (j.jexc != 0):
             break
         if (l_valueCanBeNull == 0):
             pass
         else:
-            _ = jm_put_2__hOO(j, l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
+            _ = jm_put_2__hOO__xAny_Any(j, l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -70,8 +70,8 @@ def HashtableUtil__m_getKeysAsArray_1__pO(mut j: JS, var this: Int64, var p_hash
     var l_enumeration: Int64 = jm_keys_0(j, l_hashtable)
     if (j.jexc != 0):
         return 0
-    while jt(j, jm_hasMoreElements_1__hO(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration)):
-        _ = jr_aset(j, l_objectArray, jr_postinc(l_index), jm_nextElement_1__hO(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration))
+    while jt(j, jm_hasMoreElements_1__hO__xEnumeration(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration)):
+        _ = jr_aset(j, l_objectArray, jr_postinc(l_index), jm_nextElement_1__hO__xEnumeration(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration))
         if (j.jexc != 0):
             break
     if (j.jexc != 0):
@@ -85,8 +85,8 @@ def HashtableUtil__m_getKeysAsList_1__pO(mut j: JS, var this: Int64, var p_hasht
     var l_enumeration: Int64 = jm_keys_0(j, l_hashtable)
     if (j.jexc != 0):
         return 0
-    while jt(j, jm_hasMoreElements_1__hO(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration)):
-        _ = jm_add_1__hU(j, l_list, jm_nextElement_1__hO(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration))
+    while jt(j, jm_hasMoreElements_1__hO__xEnumeration(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration)):
+        _ = jm_add_1__hU(j, l_list, jm_nextElement_1__hO__xEnumeration(j, HashtableUtil__uget_enumerationUtil(j, this), l_enumeration))
         if (j.jexc != 0):
             break
     if (j.jexc != 0):

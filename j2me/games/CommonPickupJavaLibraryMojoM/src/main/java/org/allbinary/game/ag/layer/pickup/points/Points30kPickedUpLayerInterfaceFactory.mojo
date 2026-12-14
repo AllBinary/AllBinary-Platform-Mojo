@@ -48,7 +48,7 @@ def Points30kPickedUpLayerInterfaceFactory__s_getInstance_0(mut j: JS) -> Int64:
     return Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface(j)
 def Points30kPickedUpLayerInterfaceFactory__m_process_1__pO(mut j: JS, var this: Int64, var p_sourceLayerInterface: Int64) -> Int64:
     var l_sourceLayerInterface: Int64 = p_sourceLayerInterface
-    _ = jm_visit_1__hO(j, Points30kPickedUpLayerInterfaceFactory__uget_pool(j, this), l_sourceLayerInterface)
+    _ = jm_visit_1__hO__xAllBinaryLayer(j, Points30kPickedUpLayerInterfaceFactory__uget_pool(j, this), l_sourceLayerInterface)
     if (j.jexc != 0):
         return 0
     return 0

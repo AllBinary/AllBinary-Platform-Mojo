@@ -246,7 +246,7 @@ def AllBinaryGameCanvas__init_5(mut j: JS, var this: Int64, var p_commandListene
     if (j.jexc != 0):
         return 0
     _ = AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface(j, this, l_gameInitializationInterfaceFactoryInterface)
-    _ = jm_init_2__hOZ(j, this, l_gameLayerManager, l_buffered)
+    _ = jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean(j, this, l_gameLayerManager, l_buffered)
     if (j.jexc != 0):
         return 0
     _ = AllBinaryGameCanvas__uset_highScoresFactoryInterface(j, this, l_highScoresFactoryInterface)
@@ -290,13 +290,13 @@ def AllBinaryGameCanvas__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, v
         var l_font: Int64 = jm_getFont_0(j, l_graphics)
         if (j.jexc != 0):
             break
-        _ = jm_putF_3__hSOS(j, AllBinaryGameCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START(j, AllBinaryGameCanvas__uget_commonStrings(j, this))), jgetf_FD_WIDTH(j, AllBinaryGameCanvas__uget_canvasStrings(j, this))), MyFontProcessor__s_defaultCharWidth_1__hO(j, l_font)), jgetf_FD_HEIGHT(j, AllBinaryGameCanvas__uget_canvasStrings(j, this))), jm_getHeight_0(j, l_font))), this, jgetf_UPDATE_MEASUREMENT(j, AllBinaryGameCanvas__uget_canvasStrings(j, this)))
+        _ = jm_putF_3__hSOS(j, AllBinaryGameCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START(j, AllBinaryGameCanvas__uget_commonStrings(j, this))), jgetf_FD_WIDTH(j, AllBinaryGameCanvas__uget_canvasStrings(j, this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(j, l_font)), jgetf_FD_HEIGHT(j, AllBinaryGameCanvas__uget_canvasStrings(j, this))), jm_getHeight_0(j, l_font))), this, jgetf_UPDATE_MEASUREMENT(j, AllBinaryGameCanvas__uget_canvasStrings(j, this)))
         if (j.jexc != 0):
             break
         _ = AllBinaryGameCanvas__uset_fontHeightP(j, this, jm_getHeight_0(j, l_font))
         if (j.jexc != 0):
             break
-        _ = jm_updateMeasurement_1__hO(j, AllBinaryGameCanvas__uget_myFormUtil(j, this), l_graphics)
+        _ = jm_updateMeasurement_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_myFormUtil(j, this), l_graphics)
         if (j.jexc != 0):
             break
         var l_popupMenuRectangle: Int64 = jm_getPopupMenuRectangle_0(j, AllBinaryGameCanvas__uget_myFormUtil(j, this))
@@ -305,14 +305,14 @@ def AllBinaryGameCanvas__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, v
         var l_basicPopupMenuPaintable: Int64 = (jm_getOpenMenuPaintable_0(j, this))
         if (j.jexc != 0):
             break
-        _ = jm_init_1__hO(j, l_basicPopupMenuPaintable, l_popupMenuRectangle)
+        _ = jm_init_1__hO__xRectangle(j, l_basicPopupMenuPaintable, l_popupMenuRectangle)
         if (j.jexc != 0):
             break
         if (jm_getPopupMenuInputProcessor_0(j, this) != NoMenuInputProcessor__s_getInstance_0(j)):
             var l_popupMenuInputProcessor: Int64 = (jm_getPopupMenuInputProcessor_0(j, this))
             if (j.jexc != 0):
                 break
-            _ = jm_init_1__hO(j, l_popupMenuInputProcessor, l_popupMenuRectangle)
+            _ = jm_init_1__hO__xRectangle(j, l_popupMenuInputProcessor, l_popupMenuRectangle)
             if (j.jexc != 0):
                 break
         _ = AllBinaryGameCanvas__uset_myFontProcessor(j, this, MyFontProcessor__s_getInstance_0(j))
@@ -374,7 +374,7 @@ def AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(mut j: JS, var this: Int64,
     var l_rectangle: Int64 = jm_createFormRectangle_0(j, AllBinaryGameCanvas__uget_formUtil(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_init_2__hOO(j, AllBinaryGameCanvas__uget_menuForm(j, this), l_rectangle, l_formType)
+    _ = jm_init_2__hOO__xRectangle_FormType(j, AllBinaryGameCanvas__uget_menuForm(j, this), l_rectangle, l_formType)
     if (j.jexc != 0):
         return 0
     if (AllBinaryGameCanvas__uget_currentTouchInputFactory(j, this) != NoButtonsTouchInputFactory__s_getInstance_0(j)):
@@ -406,10 +406,10 @@ def AllBinaryGameCanvas__m_initPopupMenu_0(mut j: JS, var this: Int64) -> Int64:
         if (j.jexc != 0):
             return 0
         if jt(j, jm_isFeature_1__hU(j, l_features, jgetf_TOUCH_ENABLED(j, AllBinaryGameCanvas__uget_touchFeatureFactory(j, this)))):
-            _ = jm_setOpenMenuPaintable_1__hO(j, this, BasicPopupMenuPaintable__new_3(j, l_popupMenuRectangle, jm_getBackgroundBasicColor_0(j, AllBinaryGameCanvas__uget_gameLayerManager(j, this)), jm_getForegroundBasicColor_0(j, AllBinaryGameCanvas__uget_gameLayerManager(j, this))))
+            _ = jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable(j, this, BasicPopupMenuPaintable__new_3(j, l_popupMenuRectangle, jm_getBackgroundBasicColor_0(j, AllBinaryGameCanvas__uget_gameLayerManager(j, this)), jm_getForegroundBasicColor_0(j, AllBinaryGameCanvas__uget_gameLayerManager(j, this))))
             if (j.jexc != 0):
                 return 0
-            _ = jm_setPopupMenuInputProcessor_1__hO(j, this, PopupMenuInputProcessor__new_4(j, BasicArrayListD__new_0(j), (-1), this, l_popupMenuRectangle))
+            _ = jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor(j, this, PopupMenuInputProcessor__new_4(j, BasicArrayListD__new_0(j), (-1), this, l_popupMenuRectangle))
             if (j.jexc != 0):
                 return 0
     else:
@@ -468,7 +468,7 @@ def AllBinaryGameCanvas__m_initMenu2_0(mut j: JS, var this: Int64) -> Int64:
     if (j.jexc != 0):
         return 0
     if (l_scrollSelectionForm != ScrollSelectionFormNoneFactory__s_getInstance_0(j)):
-        _ = jm_setFormPaintable_1__hO(j, this, FormPaintable__new_1(j, l_scrollSelectionForm))
+        _ = jm_setFormPaintable_1__hO__xFormPaintable(j, this, FormPaintable__new_1(j, l_scrollSelectionForm))
         if (j.jexc != 0):
             return 0
     else:
@@ -511,11 +511,11 @@ def AllBinaryGameCanvas__m_updateMenu2_0(mut j: JS, var this: Int64) -> Int64:
     var l_size: Int64 = jr_alen(j, l_items)
     if True:
         var l_index: Int64 = 0
-        var jfirst_N112075: Bool = True
+        var jfirst_N112531: Bool = True
         while True:
-            if (not jfirst_N112075):
+            if (not jfirst_N112531):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N112075 = False
+            jfirst_N112531 = False
             if (not (l_index < l_size)):
                 break
             _ = jm_append_1(j, l_scrollSelectionForm, jr_strOf(j, jr_aget(j, l_items, l_index)))
@@ -529,7 +529,7 @@ def AllBinaryGameCanvas__m_updateMenu2_0(mut j: JS, var this: Int64) -> Int64:
     var l_rectangle: Int64 = jm_createFormRectangle_0(j, AllBinaryGameCanvas__uget_formUtil(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_init_2__hOO(j, l_scrollSelectionForm, l_rectangle, l_formType)
+    _ = jm_init_2__hOO__xRectangle_FormType(j, l_scrollSelectionForm, l_rectangle, l_formType)
     if (j.jexc != 0):
         return 0
     return 0
@@ -670,7 +670,7 @@ def AllBinaryGameCanvas__m_processorInit_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     return 0
 def AllBinaryGameCanvas__m_setProcessGameProcessorInit_0(mut j: JS, var this: Int64) -> Int64:
-    _ = jm_setProcessGameProcessor_1__hO(j, this, GameProcessor__new_1(j, this))
+    _ = jm_setProcessGameProcessor_1__hO__xGameProcessor(j, this, GameProcessor__new_1(j, this))
     if (j.jexc != 0):
         return 0
     return 0
@@ -688,7 +688,7 @@ def AllBinaryGameCanvas__m_init_2__pOZ(mut j: JS, var this: Int64, var p_gameLay
     _ = jm_setHighScoreSubmitted_1__hZ(j, this, 0)
     if (j.jexc != 0):
         return 0
-    _ = jm_setLayerManager_1__hO(j, this, l_gameLayerManager)
+    _ = jm_setLayerManager_1__hO__xAllBinaryGameLayerManager(j, this, l_gameLayerManager)
     if (j.jexc != 0):
         return 0
     if jt(j, jnot(j, l_buffered)):
@@ -731,7 +731,7 @@ def AllBinaryGameCanvas__m_init_2__pOZ(mut j: JS, var this: Int64, var p_gameLay
     _ = AllBinaryGameCanvas__uset_startIntermissionProcessor(j, this, Processor__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
-    _ = jm_setEndGameStatePaintable_1__hO(j, this, EndGamePaintable__new_1(j, this))
+    _ = jm_setEndGameStatePaintable_1__hO__xEndGamePaintable(j, this, EndGamePaintable__new_1(j, this))
     if (j.jexc != 0):
         return 0
     _ = jm_setEndGamePaintable_1__hU(j, this, NullPaintable__s_getInstance_0(j))
@@ -818,7 +818,7 @@ def AllBinaryGameCanvas__m_initConfigurable_1__pO(mut j: JS, var this: Int64, va
     return 0
 def AllBinaryGameCanvas__m_initApp_1__pO(mut j: JS, var this: Int64, var p_abeClientInformation: Int64) -> Int64:
     var l_abeClientInformation: Int64 = p_abeClientInformation
-    _ = jm_initConfigurable_1__hO(j, this, l_abeClientInformation)
+    _ = jm_initConfigurable_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation)
     if (j.jexc != 0):
         return 0
     _ = jm_processorInit_0(j, this)
@@ -844,7 +844,7 @@ def AllBinaryGameCanvas__m_initTouch_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_setResourceLoadingLevel_1__hU(j, l_gameInitializedEvent, jgetf_LOAD_TOUCH(j, l_resourceLoadingLevelFactory))
     if (j.jexc != 0):
         return 0
-    _ = jm_fireEvent_1__hO(j, GameInitializedEventHandler__s_getInstance_0(j), l_gameInitializedEvent)
+    _ = jm_fireEvent_1__hO__xGameInitializedEvent(j, GameInitializedEventHandler__s_getInstance_0(j), l_gameInitializedEvent)
     if (j.jexc != 0):
         return 0
     _ = jm_defaultList_0(j, AllBinaryGameCanvas__uget_touchButtonFactory(j, this))
@@ -899,7 +899,7 @@ def AllBinaryGameCanvas__m_initCommands_1__pO(mut j: JS, var this: Int64, var p_
     _ = jm_addCommands_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_setCommandListener_1__hO(j, this, l_cmdListener)
+    _ = jm_setCommandListener_1__hO__xCommandListener(j, this, l_cmdListener)
     if (j.jexc != 0):
         return 0
     return 0
@@ -956,11 +956,11 @@ def AllBinaryGameCanvas__m_itemStateChanged_1__pO(mut j: JS, var this: Int64, va
             if (j.jexc != 0):
                 break
             if jt(j, jm_isExclusive_1__hS(j, l_gameFeatureUtil, l_itemLabel)):
-                _ = jm_updateExclusiveForChoiceGroup_1__hO(j, l_gameFeatureUtil, l_item)
+                _ = jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(j, l_gameFeatureUtil, l_item)
                 if (j.jexc != 0):
                     break
             else:
-                _ = jm_updateMultiple_1__hO(j, l_gameFeatureUtil, l_item)
+                _ = jm_updateMultiple_1__hO__xChoiceGroup(j, l_gameFeatureUtil, l_item)
                 if (j.jexc != 0):
                     break
         _ = jm_process_1__hO(j, AllBinaryGameCanvas__uget_sensorGameUpdateProcessor(j, this), AllBinaryGameCanvas__uget_gameLayerManager(j, this))
@@ -1060,7 +1060,7 @@ def AllBinaryGameCanvas__m_getGameState_0(mut j: JS, var this: Int64) -> Int64:
     return AllBinaryGameCanvas__uget_gameState(j, this)
 def AllBinaryGameCanvas__m_setGameState_1__pO(mut j: JS, var this: Int64, var p_gameState: Int64) -> Int64:
     var l_gameState: Int64 = p_gameState
-    _ = jm_putF_3__hSOS(j, AllBinaryGameCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_GAME_STATE(j, AllBinaryGameCanvas__uget_gameStrings(j, this))), jm_toString_1__hO(j, AllBinaryGameCanvas__uget_stringUtil(j, this), l_gameState))), this, jgetf_SET_GAME_STATE(j, AllBinaryGameCanvas__uget_gameStrings(j, this)))
+    _ = jm_putF_3__hSOS(j, AllBinaryGameCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_GAME_STATE(j, AllBinaryGameCanvas__uget_gameStrings(j, this))), jm_toString_1__hO__xGameState(j, AllBinaryGameCanvas__uget_stringUtil(j, this), l_gameState))), this, jgetf_SET_GAME_STATE(j, AllBinaryGameCanvas__uget_gameStrings(j, this)))
     if (j.jexc != 0):
         return 0
     _ = AllBinaryGameCanvas__uset_gameState(j, this, l_gameState)
@@ -1111,17 +1111,17 @@ def AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(mut j: JS, var this
         return 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, AllBinaryGameCanvas__uget_localPlayerGameInputList(j, this)) - 1))
-        var jfirst_N120916: Bool = True
+        var jfirst_N121372: Bool = True
         while True:
-            if (not jfirst_N120916):
+            if (not jfirst_N121372):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N120916 = False
+            jfirst_N121372 = False
             if (not (l_index >= 0)):
                 break
             var l_playerGameInput: Int64 = jm_get_1__hI(j, AllBinaryGameCanvas__uget_localPlayerGameInputList(j, this), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_removeKeyInputListener_1__hO(j, this, l_playerGameInput)
+            _ = jm_removeKeyInputListener_1__hO__xPlayerGameInput(j, this, l_playerGameInput)
             if (j.jexc != 0):
                 break
             _ = jm_removeNonAIInputGameKeyEvents_0(j, l_playerGameInput)
@@ -1132,7 +1132,7 @@ def AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(mut j: JS, var this
     return 0
 def AllBinaryGameCanvas__m_removeKeyInputListener_1__pO(mut j: JS, var this: Int64, var p_playerGameInput: Int64) -> Int64:
     var l_playerGameInput: Int64 = p_playerGameInput
-    _ = jm_removeListener_1__hO(j, AllBinaryGameCanvas__uget_gameKeyEventHandler(j, this), l_playerGameInput)
+    _ = jm_removeListener_1__hO__xPlayerGameInput(j, AllBinaryGameCanvas__uget_gameKeyEventHandler(j, this), l_playerGameInput)
     if (j.jexc != 0):
         return 0
     return 0
@@ -1179,10 +1179,10 @@ def AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(mut j: JS, var this: I
     var l_gameInitializedEvent: Int64 = jgetf_EVENT(j, GameInitializationUtil__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
-    _ = jm_setResourceLoadingLevel_1__hO(j, l_gameInitializedEvent, l_resourceLoadingLevel)
+    _ = jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel(j, l_gameInitializedEvent, l_resourceLoadingLevel)
     if (j.jexc != 0):
         return 0
-    _ = jm_fireEvent_1__hO(j, GameInitializedEventHandler__s_getInstance_0(j), l_gameInitializedEvent)
+    _ = jm_fireEvent_1__hO__xGameInitializedEvent(j, GameInitializedEventHandler__s_getInstance_0(j), l_gameInitializedEvent)
     if (j.jexc != 0):
         return 0
     return 0
@@ -1194,7 +1194,7 @@ def AllBinaryGameCanvas__m_loadResources_1__pI(mut j: JS, var this: Int64, var p
     _ = jm_setLevel_1__hI(j, l_gameInitializedEvent, l_level)
     if (j.jexc != 0):
         return 0
-    _ = jm_fireEvent_1__hO(j, GameInitializedEventHandler__s_getInstance_0(j), l_gameInitializedEvent)
+    _ = jm_fireEvent_1__hO__xGameInitializedEvent(j, GameInitializedEventHandler__s_getInstance_0(j), l_gameInitializedEvent)
     if (j.jexc != 0):
         return 0
     return 0
@@ -1296,11 +1296,11 @@ def AllBinaryGameCanvas__m_buildGame2_0(mut j: JS, var this: Int64) -> Int64:
     var l_playerGameInput: Int64 = 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, AllBinaryGameCanvas__uget_localPlayerGameInputList(j, this)) - 1))
-        var jfirst_N123512: Bool = True
+        var jfirst_N123968: Bool = True
         while True:
-            if (not jfirst_N123512):
+            if (not jfirst_N123968):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N123512 = False
+            jfirst_N123968 = False
             if (not (l_index >= 0)):
                 break
             l_playerGameInput = jm_get_1__hI(j, AllBinaryGameCanvas__uget_localPlayerGameInputList(j, this), l_index)
@@ -1312,7 +1312,7 @@ def AllBinaryGameCanvas__m_buildGame2_0(mut j: JS, var this: Int64) -> Int64:
             _ = jm_removeNonAIInputGameKeyEvents_0(j, l_playerGameInput)
             if (j.jexc != 0):
                 break
-            _ = jm_addKeyInputListener_1__hO(j, this, l_playerGameInput)
+            _ = jm_addKeyInputListener_1__hO__xPlayerGameInput(j, this, l_playerGameInput)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -1320,7 +1320,7 @@ def AllBinaryGameCanvas__m_buildGame2_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def AllBinaryGameCanvas__m_addKeyInputListener_1__pO(mut j: JS, var this: Int64, var p_playerGameInput: Int64) -> Int64:
     var l_playerGameInput: Int64 = p_playerGameInput
-    _ = jm_addListenerForPlayer_2__hOI(j, GameKeyEventHandler__s_getInstance_0(j), l_playerGameInput, jm_getPlayerInputId_0(j, l_playerGameInput))
+    _ = jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(j, GameKeyEventHandler__s_getInstance_0(j), l_playerGameInput, jm_getPlayerInputId_0(j, l_playerGameInput))
     if (j.jexc != 0):
         return 0
     return 0
@@ -1336,7 +1336,7 @@ def AllBinaryGameCanvas__m_loadState_0(mut j: JS, var this: Int64) -> Int64:
     if (j.jexc != 0):
         return 0
     if ((l_hashtable != 0) and (jm_size_0(j, l_hashtable) > 0)):
-        var l_levelAsString: Int64 = jm_get_1__hO(j, l_hashtable, GameInfo__sget_LEVEL_NAME(j))
+        var l_levelAsString: Int64 = jm_get_1__hO__xAny(j, l_hashtable, GameInfo__sget_LEVEL_NAME(j))
         if (j.jexc != 0):
             return 0
         var l_level: Int64 = jm_intValue_0(j, Integer__s_valueOfString_1(j, l_levelAsString))
@@ -1356,7 +1356,7 @@ def AllBinaryGameCanvas__m_getLoadStateHashtable_0(mut j: JS, var this: Int64) -
     return AllBinaryGameCanvas__uget_hashtable(j, this)
 def AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO(mut j: JS, var this: Int64, var p_hashtable: Int64) -> Int64:
     var l_hashtable: Int64 = p_hashtable
-    _ = jm_putF_3__hSOS(j, AllBinaryGameCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_LABEL(j, AllBinaryGameCanvas__uget_commonLabels(j, this))), jm_toString_1__hO(j, AllBinaryGameCanvas__uget_stringUtil(j, this), l_hashtable))), this, jr_str(j, "setLoadStateHashtable"))
+    _ = jm_putF_3__hSOS(j, AllBinaryGameCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_LABEL(j, AllBinaryGameCanvas__uget_commonLabels(j, this))), jm_toString_1__hO__xABHashtable(j, AllBinaryGameCanvas__uget_stringUtil(j, this), l_hashtable))), this, jr_str(j, "setLoadStateHashtable"))
     if (j.jexc != 0):
         return 0
     _ = AllBinaryGameCanvas__uset_hashtable(j, this, l_hashtable)
@@ -1371,7 +1371,7 @@ def AllBinaryGameCanvas__m_getCurrentStateHashtable_0(mut j: JS, var this: Int64
     _ = jm_put_2__hSS(j, l_hashtable, jm_toString_0(j, GameInfo__sget_LEVEL_NAME(j)), jr_strOfLong(j, l_level))
     if (j.jexc != 0):
         return 0
-    _ = jm_putF_3__hSOS(j, AllBinaryGameCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "End: ")), jm_toString_1__hO(j, AllBinaryGameCanvas__uget_stringUtil(j, this), l_hashtable))), this, jr_str(j, "getCurrentStateHashtable"))
+    _ = jm_putF_3__hSOS(j, AllBinaryGameCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "End: ")), jm_toString_1__hO__xABHashtable(j, AllBinaryGameCanvas__uget_stringUtil(j, this), l_hashtable))), this, jr_str(j, "getCurrentStateHashtable"))
     if (j.jexc != 0):
         return 0
     return l_hashtable
@@ -1383,37 +1383,37 @@ def AllBinaryGameCanvas__m_paintGameOver_1__pO(mut j: JS, var this: Int64, var p
     return 0
 def AllBinaryGameCanvas__m_draw_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, AllBinaryGameCanvas__uget_colorFillPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_colorFillPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setBasicColorP_2__hOU(j, AllBinaryGameCanvas__uget_basicSetColorUtil(j, this), l_graphics, jm_getForegroundBasicColor_0(j, AllBinaryGameCanvas__uget_gameLayerManager(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, AllBinaryGameCanvas__uget_gameSpecificPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_gameSpecificPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
 def AllBinaryGameCanvas__m_clear_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, AllBinaryGameCanvas__uget_colorFillPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_colorFillPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
 def AllBinaryGameCanvas__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, AllBinaryGameCanvas__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_nextRefresh_0(j, AllBinaryGameCanvas__uget_baseGameStatistics(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_draw_1__hO(j, this, l_graphics)
+    _ = jm_draw_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, AllBinaryGameCanvas__uget_menuPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_menuPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, AllBinaryGameCanvas__uget_progressPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_progressPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -1424,16 +1424,16 @@ def AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0(mut j: JS, var
     return 0
 def AllBinaryGameCanvas__m_nonBotPaint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, AllBinaryGameCanvas__uget_endGamePaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_endGamePaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, AllBinaryGameCanvas__uget_intermissionPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_intermissionPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintIntermission_1__hO(j, this, l_graphics)
+    _ = jm_paintIntermission_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, AllBinaryGameCanvas__uget_touchPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryGameCanvas__uget_touchPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -1801,7 +1801,7 @@ def AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(mut j: JS, var this: Int64, v
         if (j.jexc != 0):
             return 0
     if jt(j, l_autoSubmit):
-        _ = jm_runTask_1__hO(j, SecondaryThreadPool__s_getInstance_0(j), SaveHighScoreRunnable__new_2(j, l_isLast, l_textBox))
+        _ = jm_runTask_1__hO__xSaveHighScoreRunnable(j, SecondaryThreadPool__s_getInstance_0(j), SaveHighScoreRunnable__new_2(j, l_isLast, l_textBox))
         if (j.jexc != 0):
             return 0
     return 0
@@ -1855,17 +1855,17 @@ def AllBinaryGameCanvas__m_clearPlayerGameInputList_0(mut j: JS, var this: Int64
     var l_playerGameInput: Int64 = 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, AllBinaryGameCanvas__uget_localPlayerGameInputList(j, this)) - 1))
-        var jfirst_N132911: Bool = True
+        var jfirst_N133367: Bool = True
         while True:
-            if (not jfirst_N132911):
+            if (not jfirst_N133367):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N132911 = False
+            jfirst_N133367 = False
             if (not (l_index >= 0)):
                 break
             l_playerGameInput = jm_get_1__hI(j, AllBinaryGameCanvas__uget_localPlayerGameInputList(j, this), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_removeListener_1__hO(j, AllBinaryGameCanvas__uget_gameKeyEventHandler(j, this), l_playerGameInput)
+            _ = jm_removeListener_1__hO__xPlayerGameInput(j, AllBinaryGameCanvas__uget_gameKeyEventHandler(j, this), l_playerGameInput)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -1876,7 +1876,7 @@ def AllBinaryGameCanvas__m_clearPlayerGameInputList_0(mut j: JS, var this: Int64
     return 0
 def AllBinaryGameCanvas__m_addPlayerGameInput_1__pO(mut j: JS, var this: Int64, var p_playerGameInput: Int64) -> Int64:
     var l_playerGameInput: Int64 = p_playerGameInput
-    _ = jm_add_1__hO(j, AllBinaryGameCanvas__uget_localPlayerGameInputList(j, this), l_playerGameInput)
+    _ = jm_add_1__hO__xPlayerGameInput(j, AllBinaryGameCanvas__uget_localPlayerGameInputList(j, this), l_playerGameInput)
     if (j.jexc != 0):
         return 0
     return 0

@@ -91,7 +91,7 @@ def AbFileSystem__m_readAsString_2__pSA(mut j: JS, var this: Int64, var p_fileNa
     if True:
         var jsave_N70261: Int64 = j.jexc
         j.jexc = 0
-        _ = jm_close_1__hO(j, this, l_closeable)
+        _ = jm_close_1__hO__xAny(j, this, l_closeable)
         if (j.jexc != 0):
             return 0
         if (j.jexc == 0):

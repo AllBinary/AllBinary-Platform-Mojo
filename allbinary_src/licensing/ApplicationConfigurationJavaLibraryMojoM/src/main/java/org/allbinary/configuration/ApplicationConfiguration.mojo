@@ -185,13 +185,13 @@ def ApplicationConfiguration__m_write_0(mut j: JS, var this: Int64) -> Int64:
         if (j.jexc != 0):
             return 0
     if True:
-        var jsave_N73076: Int64 = j.jexc
+        var jsave_N73196: Int64 = j.jexc
         j.jexc = 0
-        _ = jm_close_1__hO(j, StreamUtil__s_getInstance_0(j), l_closeable)
+        _ = jm_close_1__hO__xCloseable(j, StreamUtil__s_getInstance_0(j), l_closeable)
         if (j.jexc != 0):
             return 0
         if (j.jexc == 0):
-            j.jexc = jsave_N73076
+            j.jexc = jsave_N73196
     if (j.jexc != 0):
         return 0
     return 0
@@ -201,7 +201,7 @@ def ApplicationConfiguration__m_update_1__pO(mut j: JS, var this: Int64, var p_g
         var l_features: Int64 = Features__s_getInstance_0(j)
         if (j.jexc != 0):
             return 0
-        if jt(j, jm_isFeature_1__hO(j, l_features, l_gameFeature)):
+        if jt(j, jm_isFeature_1__hO__xFeature(j, l_features, l_gameFeature)):
             if jt(j, jnot(j, jm_isFullscreen_0(j, this))):
                 _ = jm_setFullscreen_1__hZ(j, this, 1)
                 if (j.jexc != 0):

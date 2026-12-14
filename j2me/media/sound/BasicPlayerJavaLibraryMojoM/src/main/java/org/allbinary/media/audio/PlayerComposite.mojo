@@ -41,13 +41,13 @@ def PlayerComposite__new_2(mut j: JS, var p_player: Int64, var p_repeatTime: Int
     return this
 def PlayerComposite__m_addPlayerListener_1__pO(mut j: JS, var this: Int64, var p_playerListener: Int64) -> Int64:
     var l_playerListener: Int64 = p_playerListener
-    _ = jm_addPlayerListener_1__hO(j, PlayerComposite__uget_player(j, this), l_playerListener)
+    _ = jm_addPlayerListener_1__hO__xPlayerListener(j, PlayerComposite__uget_player(j, this), l_playerListener)
     if (j.jexc != 0):
         return 0
     return 0
 def PlayerComposite__m_removePlayerListener_1__pO(mut j: JS, var this: Int64, var p_playerListener: Int64) -> Int64:
     var l_playerListener: Int64 = p_playerListener
-    _ = jm_removePlayerListener_1__hO(j, PlayerComposite__uget_player(j, this), l_playerListener)
+    _ = jm_removePlayerListener_1__hO__xPlayerListener(j, PlayerComposite__uget_player(j, this), l_playerListener)
     if (j.jexc != 0):
         return 0
     return 0

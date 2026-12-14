@@ -90,10 +90,10 @@ def CommandForm__m_getSourceId_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def CommandForm__m_addCommand_1__pO(mut j: JS, var this: Int64, var p_command: Int64) -> Int64:
     var l_command: Int64 = p_command
-    _ = jm_push_1__hO(j, CommandForm__uget_commandStack(j, this), l_command)
+    _ = jm_push_1__hO__xCommand(j, CommandForm__uget_commandStack(j, this), l_command)
     if (j.jexc != 0):
         return 0
-    _ = Form__m_addCommand_1__hO(j, this, l_command)
+    _ = Form__m_addCommand_1__hO__xCommand(j, this, l_command)
     if (j.jexc != 0):
         return 0
     return 0
@@ -103,14 +103,14 @@ def CommandForm__m_removeAllCommands_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N77903: Bool = True
+        var jfirst_N78666: Bool = True
         while True:
-            if (not jfirst_N77903):
+            if (not jfirst_N78666):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N77903 = False
+            jfirst_N78666 = False
             if (not (l_index < l_size)):
                 break
-            _ = Form__m_removeCommand_1__hO(j, this, jm_pop_0(j, CommandForm__uget_commandStack(j, this)))
+            _ = Form__m_removeCommand_1__hO__xCommand(j, this, jm_pop_0(j, CommandForm__uget_commandStack(j, this)))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

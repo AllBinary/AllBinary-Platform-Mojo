@@ -42,7 +42,7 @@ def PathGenerator__m_getInstanceNoCache_3__pOOI(mut j: JS, var this: Int64, var 
     var l_geographicMapInterface: Int64 = p_geographicMapInterface
     var l_pathFindingInfo: Int64 = p_pathFindingInfo
     var l_totalPaths: Int64 = p_totalPaths
-    var l_geographicMapCellPositionBasicArrayList: Int64 = jm_create_3__hOOI(j, this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
+    var l_geographicMapCellPositionBasicArrayList: Int64 = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(j, this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
     if (j.jexc != 0):
         return 0
     return l_geographicMapCellPositionBasicArrayList
@@ -68,7 +68,7 @@ def PathGenerator__m_create_3__pOOI(mut j: JS, var this: Int64, var p_geographic
     var l_geographicPathFinderInterface: Int64 = jm_getPathFinder_0(j, l_pathFindingInfo)
     if (j.jexc != 0):
         return 0
-    var l_geographicMapCellPositionBasicArrayList: Int64 = jm_searchTotalPath_3__hOOI(j, l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
+    var l_geographicMapCellPositionBasicArrayList: Int64 = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(j, l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
     if (j.jexc != 0):
         return 0
     return l_geographicMapCellPositionBasicArrayList
@@ -86,7 +86,7 @@ def PathGenerator__m_createN_4__pOOIO(mut j: JS, var this: Int64, var p_geograph
     var l_geographicPathFinderInterface: Int64 = jm_getPathFinder_0(j, l_pathFindingInfo)
     if (j.jexc != 0):
         return 0
-    var l_geographicMapCellPositionBasicArrayList: Int64 = jm_searchTotalPathN_4__hOOIO(j, l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
+    var l_geographicMapCellPositionBasicArrayList: Int64 = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(j, l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
     if (j.jexc != 0):
         return 0
     return l_geographicMapCellPositionBasicArrayList

@@ -36,7 +36,7 @@ def DelayedConstantVelocityMovement__m_init_3__pOII(mut j: JS, var this: Int64, 
 def DelayedConstantVelocityMovement__m_process_1__pO(mut j: JS, var this: Int64, var p_layer: Int64) -> Int64:
     var l_layer: Int64 = p_layer
     if jt(j, jm_isTime_1__hL(j, DelayedConstantVelocityMovement__uget_timeDelayHelper(j, this), jgetf_startTime(j, GameTickTimeDelayHelperFactory__s_getInstance_0(j)))):
-        _ = BasicConstantVelocityMovement__m_process_1__hO(j, this, l_layer)
+        _ = BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(j, this, l_layer)
         if (j.jexc != 0):
             return 0
     return 0

@@ -66,7 +66,7 @@ def UpDownVectorAI__m_processAI_1__pO(mut j: JS, var this: Int64, var p_allBinar
         _ = UpDownVectorAI__uset_index(j, this, ji(j, (UpDownVectorAI__uget_index(j, this) + 1)))
     else:
         _ = UpDownVectorAI__uset_index(j, this, 0)
-        _ = jm_processAI_1__hO(j, this, l_allBinaryLayerManager)
+        _ = jm_processAI_1__hO__xAllBinaryLayerManager(j, this, l_allBinaryLayerManager)
         if (j.jexc != 0):
             return 0
     return 0

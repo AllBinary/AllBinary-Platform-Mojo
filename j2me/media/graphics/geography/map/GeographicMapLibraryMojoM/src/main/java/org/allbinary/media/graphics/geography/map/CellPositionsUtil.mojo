@@ -81,7 +81,7 @@ def CellPositionsUtil__m_getAll_5__pOOIIO(mut j: JS, var this: Int64, var p_geog
                     var l_geographicMapCellPosition: Int64 = jm_getAt_2__hII(j, l_geographicMapCellPositionFactory, ji(j, (jm_getColumn_0(j, l_topRightGeographicMapCellPosition) + l_columnIndex)), ji(j, (jm_getRow_0(j, l_topRightGeographicMapCellPosition) + l_rowIndex)))
                     if (j.jexc != 0):
                         break
-                    _ = jm_add_1__hO(j, l_reusableList, l_geographicMapCellPosition)
+                    _ = jm_add_1__hO__xGeographicMapCellPosition(j, l_reusableList, l_geographicMapCellPosition)
                     if (j.jexc != 0):
                         break
             if (j.jexc != 0):
@@ -123,8 +123,8 @@ def CellPositionsUtil__m_getAllSurrounding_3__pOOO(mut j: JS, var this: Int64, v
                     var l_geographicMapCellPosition: Int64 = jm_get_1__hI(j, l_surroundingGeographicMapCellPositionList, l_index2)
                     if (j.jexc != 0):
                         break
-                    if (jt(j, jnot(j, jm_contains_1__hO(j, l_reusableList, l_geographicMapCellPosition))) and jt(j, jnot(j, jm_contains_1__hO(j, l_occupyList, l_geographicMapCellPosition)))):
-                        _ = jm_add_1__hO(j, l_reusableList, l_geographicMapCellPosition)
+                    if (jt(j, jnot(j, jm_contains_1__hO__xGeographicMapCellPosition(j, l_reusableList, l_geographicMapCellPosition))) and jt(j, jnot(j, jm_contains_1__hO__xGeographicMapCellPosition(j, l_occupyList, l_geographicMapCellPosition)))):
+                        _ = jm_add_1__hO__xGeographicMapCellPosition(j, l_reusableList, l_geographicMapCellPosition)
                         if (j.jexc != 0):
                             break
             if (j.jexc != 0):
@@ -166,7 +166,7 @@ def CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(mut j: JS, var this: Int64,
                 var l_geographicMapCellPosition: Int64 = jm_getAt_2__hII(j, l_geographicMapCellPositionFactory, l_column, l_row)
                 if (j.jexc != 0):
                     break
-                _ = jm_add_1__hO(j, l_reusableSurroundingList, l_geographicMapCellPosition)
+                _ = jm_add_1__hO__xGeographicMapCellPosition(j, l_reusableSurroundingList, l_geographicMapCellPosition)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):

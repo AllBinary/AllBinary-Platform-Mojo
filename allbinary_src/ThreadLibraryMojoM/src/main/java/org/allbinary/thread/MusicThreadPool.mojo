@@ -39,22 +39,22 @@ def MusicThreadPool__new_3(mut j: JS, var p_poolName: Int64, var p_numThreads: I
     return this
 def MusicThreadPool__m_runTask_1__pO(mut j: JS, var this: Int64, var p_task: Int64) -> Int64:
     var l_task: Int64 = p_task
-    _ = jm_putF_3__hSOS(j, MusicThreadPool__uget_logUtil(j, this), jm_toString_0(j, jm_appendlong_1__hL(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_task)), System__s_currentTimeMillis_0(j))), this, jgetf_ADD_TASK(j, MusicThreadPool__uget_threadPoolStrings(j, this)))
+    _ = jm_putF_3__hSOS(j, MusicThreadPool__uget_logUtil(j, this), jm_toString_0(j, jm_appendlong_1__hL(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_toString_1__hO__xRunnable(j, StringUtil__s_getInstance_0(j), l_task)), System__s_currentTimeMillis_0(j))), this, jgetf_ADD_TASK(j, MusicThreadPool__uget_threadPoolStrings(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = ThreadPool__m_runTask_1__hO(j, this, l_task)
+    _ = ThreadPool__m_runTask_1__hO__xRunnable(j, this, l_task)
     if (j.jexc != 0):
         return 0
     return 0
 def MusicThreadPool__m_startTask_1__pO(mut j: JS, var this: Int64, var p_task: Int64) -> Int64:
     var l_task: Int64 = p_task
-    _ = jm_putF_3__hSOS(j, MusicThreadPool__uget_logUtil(j, this), jm_toString_0(j, jm_appendlong_1__hL(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_TASK(j, MusicThreadPool__uget_threadPoolStrings(j, this))), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_task)), System__s_currentTimeMillis_0(j))), this, jgetf_RUN(j, MusicThreadPool__uget_commonStrings(j, this)))
+    _ = jm_putF_3__hSOS(j, MusicThreadPool__uget_logUtil(j, this), jm_toString_0(j, jm_appendlong_1__hL(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_TASK(j, MusicThreadPool__uget_threadPoolStrings(j, this))), jm_toString_1__hO__xRunnable(j, StringUtil__s_getInstance_0(j), l_task)), System__s_currentTimeMillis_0(j))), this, jgetf_RUN(j, MusicThreadPool__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
     return 0
 def MusicThreadPool__m_completedTask_1__pO(mut j: JS, var this: Int64, var p_task: Int64) -> Int64:
     var l_task: Int64 = p_task
-    _ = jm_putF_3__hSOS(j, MusicThreadPool__uget_logUtil(j, this), jm_toString_0(j, jm_appendlong_1__hL(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_COMPLETE_TASK(j, MusicThreadPool__uget_threadPoolStrings(j, this))), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_task)), System__s_currentTimeMillis_0(j))), this, jgetf_RUN(j, MusicThreadPool__uget_commonStrings(j, this)))
+    _ = jm_putF_3__hSOS(j, MusicThreadPool__uget_logUtil(j, this), jm_toString_0(j, jm_appendlong_1__hL(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_COMPLETE_TASK(j, MusicThreadPool__uget_threadPoolStrings(j, this))), jm_toString_1__hO__xRunnable(j, StringUtil__s_getInstance_0(j), l_task)), System__s_currentTimeMillis_0(j))), this, jgetf_RUN(j, MusicThreadPool__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
     return 0

@@ -109,11 +109,11 @@ def Tokenizer__m_getTokens_1__pO(mut j: JS, var this: Int64, var p_stringVector:
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N69647: Bool = True
+        var jfirst_N70873: Bool = True
         while True:
-            if (not jfirst_N69647):
+            if (not jfirst_N70873):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N69647 = False
+            jfirst_N70873 = False
             if (not (l_index < l_size)):
                 break
             l_string = jr_aget(j, jgetf_objectArray(j, l_stringVector), l_index)

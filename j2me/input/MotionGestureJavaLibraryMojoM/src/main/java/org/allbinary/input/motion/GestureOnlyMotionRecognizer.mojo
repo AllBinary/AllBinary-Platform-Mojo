@@ -59,7 +59,7 @@ def GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII(mut j: JS, v
     _ = jm_setY_1__hI(j, l_point, l_y)
     if (j.jexc != 0):
         return 0
-    _ = jm_processPressedMotionEvent_3__hOII(j, GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
+    _ = jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(j, GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
     if (j.jexc != 0):
         return 0
     return 0
@@ -77,7 +77,7 @@ def GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII(mut j: JS, var
     _ = jm_setY_1__hI(j, l_point, l_y)
     if (j.jexc != 0):
         return 0
-    _ = jm_processReleasedMotionEvent_3__hOII(j, GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
+    _ = jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(j, GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
     if (j.jexc != 0):
         return 0
     return 0
@@ -95,7 +95,7 @@ def GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(mut j: JS,
     _ = jm_setY_1__hI(j, l_point, l_y)
     if (j.jexc != 0):
         return 0
-    _ = jm_processDraggedMotionEvent_3__hOII(j, GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
+    _ = jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(j, GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
     if (j.jexc != 0):
         return 0
     return 0

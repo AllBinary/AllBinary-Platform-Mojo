@@ -35,7 +35,7 @@ def AdvancedRTSLayerUtil__s_getInstance_0(mut j: JS) -> Int64:
     return AdvancedRTSLayerUtil__sget_instance(j)
 def AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(mut j: JS, var this: Int64, var p_baseRaceTrackGeographicMap: Int64) -> Int64:
     var l_baseRaceTrackGeographicMap: Int64 = p_baseRaceTrackGeographicMap
-    var l_hashtable: Int64 = jm_createFakeRTSLayerHashtable_1__hO(j, RTSLayerUtil__s_getInstance_0(j), l_baseRaceTrackGeographicMap)
+    var l_hashtable: Int64 = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(j, RTSLayerUtil__s_getInstance_0(j), l_baseRaceTrackGeographicMap)
     if (j.jexc != 0):
         return 0
     _ = jm_put_2__hUU(j, l_hashtable, WorkWaypoint__sget_ID(j), jm_getAt_1__hI(j, SmallIntegerSingletonFactory__s_getInstance_0(j), 50))

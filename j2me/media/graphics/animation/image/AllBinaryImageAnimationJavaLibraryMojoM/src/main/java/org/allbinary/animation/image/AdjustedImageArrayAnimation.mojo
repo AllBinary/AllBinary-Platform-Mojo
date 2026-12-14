@@ -44,7 +44,7 @@ def AdjustedImageArrayAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, v
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = ImageArrayAnimation__m_paintXY_3__hOII(j, this, l_graphics, ji(j, (l_x + AdjustedImageArrayAnimation__uget_dx(j, this))), ji(j, (l_y + AdjustedImageArrayAnimation__uget_dy(j, this))))
+    _ = ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, ji(j, (l_x + AdjustedImageArrayAnimation__uget_dx(j, this))), ji(j, (l_y + AdjustedImageArrayAnimation__uget_dy(j, this))))
     if (j.jexc != 0):
         return 0
     return 0

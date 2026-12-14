@@ -97,7 +97,7 @@ def BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(mut j: JS,
     return BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(j, this, l_cellTypeId)
 def BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(mut j: JS, var this: Int64, var p_cellPosition: Int64) -> Int64:
     var l_cellPosition: Int64 = p_cellPosition
-    return BasicGeographicMap__m_getCellTypeAt_1__hO(j, this, l_cellPosition)
+    return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(j, this, l_cellPosition)
 def BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(mut j: JS, var this: Int64) -> Int64:
     return BasicGeographicMap__m_getForegroundBasicColor_0(j, this)
 def BaseRaceTrackGeographicMap__m_getBackgroundBasicColor_0(mut j: JS, var this: Int64) -> Int64:

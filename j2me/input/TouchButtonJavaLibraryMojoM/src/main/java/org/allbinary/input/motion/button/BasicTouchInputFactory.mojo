@@ -162,7 +162,7 @@ def BasicTouchInputFactory__m_updateAllFromList_2__pOO(mut j: JS, var this: Int6
             l_touchButtonInput = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_update_1__hO(j, l_touchButtonInput, l_inputToGameKeyMapping)
+            _ = jm_update_1__hO__xInputToGameKeyMapping(j, l_touchButtonInput, l_inputToGameKeyMapping)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

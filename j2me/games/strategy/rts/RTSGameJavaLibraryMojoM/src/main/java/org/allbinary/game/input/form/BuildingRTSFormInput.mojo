@@ -64,7 +64,7 @@ def BuildingRTSFormInput__new_2(mut j: JS, var p_groupInterface: Int64, var p_is
     return this
 def BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, var p_allBinaryGameLayerManager: Int64) -> Int64:
     var l_allBinaryGameLayerManager: Int64 = p_allBinaryGameLayerManager
-    _ = RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(j, this, l_allBinaryGameLayerManager)
+    _ = RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, this, l_allBinaryGameLayerManager)
     if (j.jexc != 0):
         return 0
     var l_geographicMapCompositeInterface: Int64 = l_allBinaryGameLayerManager
@@ -105,10 +105,10 @@ def BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI(mut j: JS, var this: I
     var l_layerManager: Int64 = p_layerManager
     var l_item: Int64 = p_item
     var l_itemIndex: Int64 = p_itemIndex
-    _ = RTSFormInput__m_process_1__hO(j, this, l_layerManager)
+    _ = RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(j, this, l_layerManager)
     if (j.jexc != 0):
         return 0
-    _ = jm_buildFromMotionInput_4__hOOOI(j, this, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex)
+    _ = jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(j, this, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex)
     if (j.jexc != 0):
         return 0
     return 0
@@ -144,7 +144,7 @@ def BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(mut j: JS, var this: I
     var l_geographicMapInterface: Int64 = jr_aget(j, jm_getGeographicMapInterface_0(j, l_geographicMapCompositeInterface), 0)
     if (j.jexc != 0):
         return 0
-    if jt(j, jm_isDemoLocked_1__hO(j, this, l_item)):
+    if jt(j, jm_isDemoLocked_1__hO__xABCustomItem(j, this, l_item)):
         _ = jm_add_1__hU(j, l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0(j))
         if (j.jexc != 0):
             return 0
@@ -157,15 +157,15 @@ def BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(mut j: JS, var this: I
         return 0
     if (l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(j)):
         if jt(j, jnot(j, jm_isPositionBlocked_0(j, this))):
-            var l_geographicMapCellType: Int64 = jm_getCellTypeAt_1__hO(j, l_geographicMapInterface, l_geographicMapCellPosition)
+            var l_geographicMapCellType: Int64 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(j, l_geographicMapInterface, l_geographicMapCellPosition)
             if (j.jexc != 0):
                 return 0
             var l_raceTrackGeographicMapCellTypeFactory: Int64 = jm_getGeographicMapCellTypeFactory_0(j, l_geographicMapInterface)
             if (j.jexc != 0):
                 return 0
-            if jt(j, jnot(j, jm_isPath_1__hO(j, l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType))):
+            if jt(j, jnot(j, jm_isPath_1__hO__xGeographicMapCellType(j, l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType))):
                 if (jr_aget(j, BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_itemIndex) == CollidableDestroyableDamageableLayer__s_getNullInstance_0(j)):
-                    _ = jr_aset(j, BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_itemIndex, jm_getInstance_3__hOOO(j, this, l_layerManager, l_item, l_geographicMapCellPosition))
+                    _ = jr_aset(j, BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_itemIndex, jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(j, this, l_layerManager, l_item, l_geographicMapCellPosition))
                     if (j.jexc != 0):
                         return 0
                 else:
@@ -178,13 +178,13 @@ def BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(mut j: JS, var this: I
                     _ = jm_setPosition_3__hIII(j, l_positionedLayer, jm_getX_0(j, l_cellPoint), jm_getY_0(j, l_cellPoint), jm_getZ_0(j, l_cellPoint))
                     if (j.jexc != 0):
                         return 0
-                    _ = jm_update_1__hO(j, jgetf_geographicMapCellPositionAreaBase(j, l_positionedLayer), l_geographicMapInterface)
+                    _ = jm_update_1__hO__xBasicGeographicMap(j, jgetf_geographicMapCellPositionAreaBase(j, l_positionedLayer), l_geographicMapInterface)
                     if (j.jexc != 0):
                         return 0
                 var l_rtsLayer: Int64 = jr_aget(j, BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_itemIndex)
                 if (j.jexc != 0):
                     return 0
-                _ = jm_attemptBuild_4__hOOOI(j, this, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
+                _ = jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(j, this, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
                 if (j.jexc != 0):
                     return 0
             else:
@@ -217,36 +217,36 @@ def BuildingRTSFormInput__m_attemptBuild_4__pOOOI(mut j: JS, var this: Int64, va
     var l_layerManager: Int64 = p_layerManager
     var l_layerInterface: Int64 = p_layerInterface
     var l_itemIndex: Int64 = p_itemIndex
-    _ = jm_putF_3__hSOS(j, BuildingRTSFormInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Layer: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_layerInterface))), this, jr_str(j, "attemptBuild"))
+    _ = jm_putF_3__hSOS(j, BuildingRTSFormInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Layer: ")), jm_toString_1__hO__xRTSLayer(j, StringUtil__s_getInstance_0(j), l_layerInterface))), this, jr_str(j, "attemptBuild"))
     if (j.jexc != 0):
         return 0
     var l_geographicMapCellPositionArea: Int64 = jgetf_geographicMapCellPositionAreaBase(j, l_layerInterface)
     var l_occupyList: Int64 = jm_getOccupyingGeographicMapCellPositionList_0(j, l_geographicMapCellPositionArea)
     if (j.jexc != 0):
         return 0
-    if jt(j, jnot(j, jm_isBuildAttemptValid_2__hOO(j, this, l_rtsPlayerLayerInterface, l_layerInterface))):
+    if jt(j, jnot(j, jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(j, this, l_rtsPlayerLayerInterface, l_layerInterface))):
         return 0
     var l_geographicMapCellType: Int64 = 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, l_occupyList) - 1))
-        var jfirst_N92558: Bool = True
+        var jfirst_N93322: Bool = True
         while True:
-            if (not jfirst_N92558):
+            if (not jfirst_N93322):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N92558 = False
+            jfirst_N93322 = False
             if (not (l_index >= 0)):
                 break
             var l_geographicMapCompositeInterface: Int64 = l_layerManager
             var l_geographicMapInterface: Int64 = jr_aget(j, jm_getGeographicMapInterface_0(j, l_geographicMapCompositeInterface), 0)
             if (j.jexc != 0):
                 break
-            l_geographicMapCellType = jm_getCellTypeAt_1__hO(j, l_geographicMapInterface, jm_get_1__hI(j, l_occupyList, l_index))
+            l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(j, l_geographicMapInterface, jm_get_1__hI(j, l_occupyList, l_index))
             if (j.jexc != 0):
                 break
             var l_raceTrackGeographicMapCellTypeFactory: Int64 = jm_getGeographicMapCellTypeFactory_0(j, l_geographicMapInterface)
             if (j.jexc != 0):
                 break
-            if jt(j, jm_isPath_1__hO(j, l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)):
+            if jt(j, jm_isPath_1__hO__xGeographicMapCellType(j, l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)):
                 _ = jm_add_1__hU(j, l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0(j))
                 if (j.jexc != 0):
                     break
@@ -288,7 +288,7 @@ def BuildingRTSFormInput__m_attemptBuild_4__pOOOI(mut j: JS, var this: Int64, va
     if (j.jexc != 0):
         return 0
     if (l_cost <= jm_getTotalMoney_0(j, l_capital)):
-        _ = jm_construct_1__hO(j, l_layerInterface, l_rtsPlayerLayerInterface)
+        _ = jm_construct_1__hO__xRTSPlayerLayerInterface(j, l_layerInterface, l_rtsPlayerLayerInterface)
         if (j.jexc != 0):
             return 0
         _ = jr_aset(j, BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_itemIndex, CollidableDestroyableDamageableLayer__s_getNullInstance_0(j))
@@ -297,7 +297,7 @@ def BuildingRTSFormInput__m_attemptBuild_4__pOOOI(mut j: JS, var this: Int64, va
         _ = jm_removeMoney_1__hI(j, l_capital, l_cost)
         if (j.jexc != 0):
             return 0
-        _ = jm_add_3__hOOO(j, this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+        _ = jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(j, this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
         if (j.jexc != 0):
             return 0
         return 1
@@ -318,7 +318,7 @@ def BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(mut j: JS, var this: Int6
     var l_occupyList: Int64 = jm_getOccupyingGeographicMapCellPositionList_0(j, l_geographicMapCellPositionArea)
     if (j.jexc != 0):
         return 0
-    if jt(j, jm_anyCellPositionWithDrop_1__hO(j, BuildingRTSFormInput__uget_dropCellPositionHistory(j, this), l_occupyList)):
+    if jt(j, jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(j, BuildingRTSFormInput__uget_dropCellPositionHistory(j, this), l_occupyList)):
         _ = jm_add_1__hU(j, l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0(j))
         if (j.jexc != 0):
             return 0
@@ -337,7 +337,7 @@ def BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(mut j: JS, var this: Int6
                 return 0
         return 0
     else:
-        if jt(j, jm_isSurroundingCellsOffMap_1__hO(j, this, l_layerInterface)):
+        if jt(j, jm_isSurroundingCellsOffMap_1__hO__xRTSLayer(j, this, l_layerInterface)):
             _ = jm_add_1__hU(j, l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0(j))
             if (j.jexc != 0):
                 return 0
@@ -355,7 +355,7 @@ def BuildingRTSFormInput__m_add_3__pOOO(mut j: JS, var this: Int64, var p_rtsPla
     var l_occupyList: Int64 = jm_getOccupyingGeographicMapCellPositionList_0(j, l_geographicMapCellPositionArea)
     if (j.jexc != 0):
         return 0
-    _ = jm_addAll_2__hOO(j, BuildingRTSFormInput__uget_dropCellPositionHistory(j, this), l_occupyList, l_layerInterface)
+    _ = jm_addAll_2__hOO__xBasicArrayList_RTSLayer(j, BuildingRTSFormInput__uget_dropCellPositionHistory(j, this), l_occupyList, l_layerInterface)
     if (j.jexc != 0):
         return 0
     var l_rtsPlayerGameInput: Int64 = jm_getPlayerGameInput_0(j, l_rtsPlayerLayerInterface)
@@ -408,7 +408,7 @@ def BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO(mut j: JS, var this: 
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " surroundList: "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_surroundList))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xBasicArrayList(j, StringUtil__s_getInstance_0(j), l_surroundList))
     if (j.jexc != 0):
         return 0
     _ = jm_putF_3__hSOS(j, BuildingRTSFormInput__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jr_str(j, "isSurroundingCellsOffMap"))

@@ -29,7 +29,7 @@ def KeyValuePersistance__new_1(mut j: JS, var p_recordId: Int64) -> Int64:
     return this
 def KeyValuePersistance__m_loadAll_1__pO(mut j: JS, var this: Int64, var p_abeClientInformation: Int64) -> Int64:
     var l_abeClientInformation: Int64 = p_abeClientInformation
-    _ = jm_loadAllSize_2__hOI(j, this, l_abeClientInformation, 1)
+    _ = jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(j, this, l_abeClientInformation, 1)
     if (j.jexc != 0):
         return 0
     return 0
@@ -38,7 +38,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(mut j: JS, var this: Int64, var p_
     var l_size: Int64 = p_size
     var l_recordStore: Int64 = NullRecordStore__sget_NULL_RECORD_STORE(j)
     while True:
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(j, jm_getRecordId_1__hO(j, this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(j, jm_getRecordId_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation), 1)
         if (j.jexc != 0):
             break
         var l_recordEnum: Int64 = jm_enumerateRecords_3__hUUZ(j, l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(j), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(j), 1)
@@ -66,7 +66,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(mut j: JS, var this: Int64, var p_
             _ = jm_putF_3__hSOS(j, KeyValuePersistance__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, l_stringBuffer, jgetf_LOADING_ID(j, KeyValuePersistance__uget_persistanceStrings(j, this))), l_id)), this, jgetf_LOAD_ALL(j, KeyValuePersistance__uget_persistanceStrings(j, this)))
             if (j.jexc != 0):
                 break
-            l_recordAsBytes = jm_getRecord_2__hOI(j, KeyValuePersistance__uget_tsUtil(j, this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(j, KeyValuePersistance__uget_tsUtil(j, this), l_recordStore, l_id)
             if (j.jexc != 0):
                 break
             if (l_recordAsBytes != 0):
@@ -81,11 +81,11 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(mut j: JS, var this: Int64, var p_
                     break
                 if True:
                     var l_index: Int64 = 0
-                    var jfirst_N72829: Bool = True
+                    var jfirst_N72872: Bool = True
                     while True:
-                        if (not jfirst_N72829):
+                        if (not jfirst_N72872):
                             l_index = ji(j, (l_index + 1))
-                        jfirst_N72829 = False
+                        jfirst_N72872 = False
                         if (not (l_index < l_size)):
                             break
                         l_name = jm_readUTF_0(j, l_inputStream)
@@ -102,7 +102,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(mut j: JS, var this: Int64, var p_
                             break
                 if (j.jexc != 0):
                     break
-                _ = jm_add_1__hO(j, KeyValuePersistance__uget_valueList(j, this), l_hashtable)
+                _ = jm_add_1__hO__xABHashtable(j, KeyValuePersistance__uget_valueList(j, this), l_hashtable)
                 if (j.jexc != 0):
                     break
                 _ = jm_add_1__hU(j, KeyValuePersistance__uget_idList(j, this), jm_getAt_1__hI(j, l_smallIntegerSingletonFactory, l_id))
@@ -118,7 +118,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(mut j: JS, var this: Int64, var p_
         if (j.jexc != 0):
             return 0
     if True:
-        var jsave_N71857: Int64 = j.jexc
+        var jsave_N71900: Int64 = j.jexc
         j.jexc = 0
         if (l_recordStore != 0):
             _ = PreLogUtil__s_put_3__hSOS(j, jgetf_CLOSING_RECORDSTORE(j, KeyValuePersistance__uget_persistanceStrings(j, this)), this, jgetf_LOAD_ALL(j, KeyValuePersistance__uget_persistanceStrings(j, this)))
@@ -128,7 +128,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(mut j: JS, var this: Int64, var p_
             if (j.jexc != 0):
                 return 0
         if (j.jexc == 0):
-            j.jexc = jsave_N71857
+            j.jexc = jsave_N71900
     if (j.jexc != 0):
         return 0
     return 0
@@ -137,10 +137,10 @@ def KeyValuePersistance__m_save_2__pOO(mut j: JS, var this: Int64, var p_abeClie
     var l_hashtable: Int64 = p_hashtable
     var l_recordStore: Int64 = NullRecordStore__sget_NULL_RECORD_STORE(j)
     while True:
-        _ = jm_putF_3__hSOS(j, KeyValuePersistance__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_SAVING(j, KeyValuePersistance__uget_persistanceStrings(j, this))), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_hashtable))), this, jgetf_SAVE(j, KeyValuePersistance__uget_commonStrings(j, this)))
+        _ = jm_putF_3__hSOS(j, KeyValuePersistance__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_SAVING(j, KeyValuePersistance__uget_persistanceStrings(j, this))), jm_toString_1__hO__xABHashtable(j, StringUtil__s_getInstance_0(j), l_hashtable))), this, jgetf_SAVE(j, KeyValuePersistance__uget_commonStrings(j, this)))
         if (j.jexc != 0):
             break
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(j, jm_getRecordId_1__hO(j, this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(j, jm_getRecordId_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation), 1)
         if (j.jexc != 0):
             break
         var l_byteArrayOutputStream: Int64 = ByteArrayOutputStream__new_0(j)
@@ -153,21 +153,21 @@ def KeyValuePersistance__m_save_2__pOO(mut j: JS, var this: Int64, var p_abeClie
         var l_commonSeps: Int64 = CommonSeps__s_getInstance_0(j)
         if (j.jexc != 0):
             break
-        var l_objectArray: Int64 = jm_getKeysAsArray_1__hO(j, HashtableUtil__s_getInstance_0(j), l_hashtable)
+        var l_objectArray: Int64 = jm_getKeysAsArray_1__hO__xABHashtable(j, HashtableUtil__s_getInstance_0(j), l_hashtable)
         if (j.jexc != 0):
             break
         var l_anyType: Int64 = 0
         var l_size: Int64 = jr_alen(j, l_objectArray)
         if True:
             var l_index: Int64 = 0
-            var jfirst_N73961: Bool = True
+            var jfirst_N74004: Bool = True
             while True:
-                if (not jfirst_N73961):
+                if (not jfirst_N74004):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N73961 = False
+                jfirst_N74004 = False
                 if (not (l_index < l_size)):
                     break
-                _ = jm_writeUTF_1__hO(j, l_outputStream, jr_aget(j, l_objectArray, l_index))
+                _ = jm_writeUTF_1__hO__xString(j, l_outputStream, jr_aget(j, l_objectArray, l_index))
                 if (j.jexc != 0):
                     break
                 _ = jm_writeUTF_1__hS(j, l_outputStream, jgetf_EQUALS(j, l_commonSeps))
@@ -176,7 +176,7 @@ def KeyValuePersistance__m_save_2__pOO(mut j: JS, var this: Int64, var p_abeClie
                 l_anyType = jr_aget(j, l_objectArray, l_index)
                 if (j.jexc != 0):
                     break
-                l_value = jm_get_1__hO(j, l_hashtable, l_anyType)
+                l_value = jm_get_1__hO__xAny(j, l_hashtable, l_anyType)
                 if (j.jexc != 0):
                     break
                 _ = jm_writeUTF_1__hS(j, l_outputStream, l_value)
@@ -201,7 +201,7 @@ def KeyValuePersistance__m_save_2__pOO(mut j: JS, var this: Int64, var p_abeClie
         if (j.jexc != 0):
             return 0
     if True:
-        var jsave_N73302: Int64 = j.jexc
+        var jsave_N73345: Int64 = j.jexc
         j.jexc = 0
         if (l_recordStore != 0):
             _ = PreLogUtil__s_put_3__hSOS(j, jgetf_CLOSING_RECORDSTORE(j, KeyValuePersistance__uget_persistanceStrings(j, this)), this, jgetf_SAVE(j, KeyValuePersistance__uget_commonStrings(j, this)))
@@ -211,7 +211,7 @@ def KeyValuePersistance__m_save_2__pOO(mut j: JS, var this: Int64, var p_abeClie
             if (j.jexc != 0):
                 return 0
         if (j.jexc == 0):
-            j.jexc = jsave_N73302
+            j.jexc = jsave_N73345
     if (j.jexc != 0):
         return 0
     return 0

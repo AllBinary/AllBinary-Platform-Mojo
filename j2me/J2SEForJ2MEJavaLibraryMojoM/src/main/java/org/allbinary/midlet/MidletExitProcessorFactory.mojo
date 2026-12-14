@@ -35,7 +35,7 @@ def MidletExitProcessorFactory__s_getInstance_0(mut j: JS) -> Int64:
     return MidletExitProcessorFactory__sget_instance(j)
 def MidletExitProcessorFactory__m_getExitInstance_1__pO(mut j: JS, var this: Int64, var p_midlet: Int64) -> Int64:
     var l_midlet: Int64 = p_midlet
-    if (jt(j, AppletUtil__s_isAppletLoader_1__hO(j, l_midlet)) or jt(j, J2MEUtil__s_isJ2ME_0(j))):
+    if (jt(j, AppletUtil__s_isAppletLoader_1__hO__xMIDlet(j, l_midlet)) or jt(j, J2MEUtil__s_isJ2ME_0(j))):
         return Processor__s_getInstance_0(j)
     else:
         return MidletExitProcessor__new_1(j, l_midlet)

@@ -92,7 +92,7 @@ def AllBinaryGameLayer__m_onChangeEvent_1__pO(mut j: JS, var this: Int64, var p_
     return 0
 def AllBinaryGameLayer__m_paintFirst_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, AllBinaryGameLayer__uget_paintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryGameLayer__uget_paintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

@@ -50,7 +50,7 @@ def MotionGestureConfiguration__new_0(mut j: JS) -> Int64:
 def MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(mut j: JS, var this: Int64, var p_list: Int64, var p_commandAction: Int64) -> Int64:
     var l_list: Int64 = p_list
     var l_commandAction: Int64 = p_commandAction
-    _ = jm_add_1__hO(j, MotionGestureConfiguration__uget_activeCommands(j, this), MotionGestureToMotionGestureActionAssociation__new_2(j, l_list, l_commandAction))
+    _ = jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(j, MotionGestureConfiguration__uget_activeCommands(j, this), MotionGestureToMotionGestureActionAssociation__new_2(j, l_list, l_commandAction))
     if (j.jexc != 0):
         return 0
     return 0

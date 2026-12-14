@@ -335,7 +335,7 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
         var l_gameCanvasRunnableInterface: Int64 = l_allbinaryGameCanvasRunnableInterface
         if (l_command == jgetf_SHOW_GAME_CANVAS(j, l_gameCommandsFactory)):
             if ((jm_getCurrent_0(j, jm_getDisplay_0(j, this)) != l_gameCanvasRunnableInterface) and (jm_getType_0(j, l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(j, NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE(j)))):
-                _ = jm_setDisplay_1__hO(j, this, l_gameCanvasRunnableInterface)
+                _ = jm_setDisplay_1__hO__xDisplayable(j, this, l_gameCanvasRunnableInterface)
                 if (j.jexc != 0):
                     break
             _ = jm_unPauseAppBackground_1__hZ(j, this, 0)
@@ -346,7 +346,7 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
             _ = jm_close_0(j, l_menuListener)
             if (j.jexc != 0):
                 break
-            _ = jm_setDisplay_1__hO(j, this, l_gameCanvasRunnableInterface)
+            _ = jm_setDisplay_1__hO__xDisplayable(j, this, l_gameCanvasRunnableInterface)
             if (j.jexc != 0):
                 break
             _ = jm_unPauseAppBackground_1__hZ(j, this, 0)
@@ -357,7 +357,7 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
                 _ = jm_exitProgress_1__hZ(j, this, 1)
                 if (j.jexc != 0):
                     break
-            _ = jm_fireEvent_1__hO(j, GameMidletEventHandler__s_getInstance_0(j), DemoGameMidletEvent__new_2(j, this, jgetf_NONE(j, DemoGameMidletStateFactory__s_getInstance_0(j))))
+            _ = jm_fireEvent_1__hO__xDemoGameMidletEvent(j, GameMidletEventHandler__s_getInstance_0(j), DemoGameMidletEvent__new_2(j, this, jgetf_NONE(j, DemoGameMidletStateFactory__s_getInstance_0(j))))
             if (j.jexc != 0):
                 break
         elif (l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(j, l_gameCommandsFactory)):
@@ -397,8 +397,8 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
             var l_lockableFeature: Int64 = jm_get_1__hI(j, l_list, 0)
             if (j.jexc != 0):
                 break
-            if ((jm_size_0(j, l_list) > 0) and jt(j, jnot(j, jm_isPurchased_1__hO(j, l_inApplicationPurchaseFactory, l_lockableFeature)))):
-                _ = jm_purchase_1__hO(j, l_inApplicationPurchaseFactory, l_lockableFeature)
+            if ((jm_size_0(j, l_list) > 0) and jt(j, jnot(j, jm_isPurchased_1__hO__xLockableFeature(j, l_inApplicationPurchaseFactory, l_lockableFeature)))):
+                _ = jm_purchase_1__hO__xLockableFeature(j, l_inApplicationPurchaseFactory, l_lockableFeature)
                 if (j.jexc != 0):
                     break
             else:
@@ -433,7 +433,7 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
             _ = jm_pauseAppBackground_1__hZ(j, this, 0)
             if (j.jexc != 0):
                 break
-            _ = jm_setDisplay_1__hO(j, this, l_displayable)
+            _ = jm_setDisplay_1__hO__xDisplayable(j, this, l_displayable)
             if (j.jexc != 0):
                 break
         elif (l_command == jgetf_SET_MENU_DISPLAYABLE(j, l_gameCommandsFactory)):
@@ -444,7 +444,7 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
             _ = jm_open_0(j, l_menuListener_d2)
             if (j.jexc != 0):
                 break
-            _ = jm_setDisplay_1__hO(j, this, l_displayable)
+            _ = jm_setDisplay_1__hO__xDisplayable(j, this, l_displayable)
             if (j.jexc != 0):
                 break
         elif (l_command == jgetf_START_TRACE(j, l_gameCommandsFactory)):
@@ -478,7 +478,7 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
         elif (l_command == jgetf_DEFAULT_OPTIONS(j, l_gameCommandsFactory)):
             var l_tempDisplayable: Int64 = l_displayable
             if jisa(j, jclass(j, l_tempDisplayable), jcid_GameOptionsForm):
-                _ = jm_setDefault_1__hO(j, GameFeatureFormUtil__s_getInstance_0(j), l_tempDisplayable)
+                _ = jm_setDefault_1__hO__xCommandForm(j, GameFeatureFormUtil__s_getInstance_0(j), l_tempDisplayable)
                 if (j.jexc != 0):
                     break
         elif (l_command == GameInputMappingInstructionsCanvas__sget_DISPLAY(j)):
@@ -491,11 +491,11 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
             _ = jm_commandAction_2__hUO(j, this, jgetf_SET_MENU_DISPLAYABLE(j, l_gameCommandsFactory), jm_getInputMappingInstructionsCanvas_0(j, this))
             if (j.jexc != 0):
                 break
-        elif jt(j, jm_isHighScoreCommand_1__hO(j, HighScoreCommandsFactory__s_getInstance_0(j), l_command)):
+        elif jt(j, jm_isHighScoreCommand_1__hO__xCommand(j, HighScoreCommandsFactory__s_getInstance_0(j), l_command)):
             var l_tempDisplayable_d2: Int64 = l_displayable
             if jisa(j, jclass(j, l_tempDisplayable_d2), jcid_HighScoresCanvas):
                 var l_highScoresCanvas: Int64 = l_tempDisplayable_d2
-                _ = jm_updateCommand_1__hO(j, l_highScoresCanvas, l_command)
+                _ = jm_updateCommand_1__hO__xCommand(j, l_highScoresCanvas, l_command)
                 if (j.jexc != 0):
                     break
         elif (l_command == jgetf_DISPLAY(j, HighScoreCommands__s_getInstance_0(j))):
@@ -547,7 +547,7 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
             var l_inGameOptionsForm: Int64 = jm_get_0(j, l_inGameOptionsFormFactory)
             if (j.jexc != 0):
                 break
-            _ = jm_setItemStateListener_1__hO(j, l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
+            _ = jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(j, l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
             if (j.jexc != 0):
                 break
             _ = jm_commandAction_2__hUO(j, this, jgetf_SET_MENU_DISPLAYABLE(j, l_gameCommandsFactory), l_inGameOptionsForm)
@@ -557,7 +557,7 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
             var l_inGameOptionsForm_d1: Int64 = jm_get_0(j, InGameOptionsFormFactory__s_getInstance_0(j))
             if (j.jexc != 0):
                 break
-            _ = jm_setDefault_1__hO(j, GameFeatureFormUtil__s_getInstance_0(j), l_inGameOptionsForm_d1)
+            _ = jm_setDefault_1__hO__xInGameOptionsForm(j, GameFeatureFormUtil__s_getInstance_0(j), l_inGameOptionsForm_d1)
             if (j.jexc != 0):
                 break
         elif (l_command == jgetf_DISPLAY_OPTIONS(j, l_gameCommandsFactory)):
@@ -634,7 +634,7 @@ def GameMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command
                 var l_layerManager_d1: Int64 = jm_createGameLayerManager_0(j, this)
                 if (j.jexc != 0):
                     break
-                _ = jm_setLoadGameForm_1__hO(j, this, LoadGameForm__new_4(j, this, jr_str(j, "Load Game"), jm_getBackgroundBasicColor_0(j, l_layerManager_d1), jm_getForegroundBasicColor_0(j, l_layerManager_d1)))
+                _ = jm_setLoadGameForm_1__hO__xLoadGameForm(j, this, LoadGameForm__new_4(j, this, jr_str(j, "Load Game"), jm_getBackgroundBasicColor_0(j, l_layerManager_d1), jm_getForegroundBasicColor_0(j, l_layerManager_d1)))
                 if (j.jexc != 0):
                     break
             else:
@@ -909,11 +909,11 @@ def GameMidlet__m_getCurrentStateHashtable_0(mut j: JS, var this: Int64) -> Int6
         if (j.jexc != 0):
             return 0
         var l_key: Int64 = 0
-        while jt(j, jm_hasMoreElements_1__hO(j, GameMidlet__uget_enumerationUtil(j, this), l_enumeration)):
-            l_key = jm_nextElement_1__hO(j, GameMidlet__uget_enumerationUtil(j, this), l_enumeration)
+        while jt(j, jm_hasMoreElements_1__hO__xEnumeration(j, GameMidlet__uget_enumerationUtil(j, this), l_enumeration)):
+            l_key = jm_nextElement_1__hO__xEnumeration(j, GameMidlet__uget_enumerationUtil(j, this), l_enumeration)
             if (j.jexc != 0):
                 break
-            _ = jm_put_2__hOU(j, l_hashtable, l_key, jm_get_1__hO(j, l_currentHashtable, l_key))
+            _ = jm_put_2__hOU(j, l_hashtable, l_key, jm_get_1__hO__xAny(j, l_currentHashtable, l_key))
             if (j.jexc != 0):
                 break
         if (j.jexc != 0):

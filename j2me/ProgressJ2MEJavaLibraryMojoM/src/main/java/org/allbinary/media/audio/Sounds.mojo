@@ -60,11 +60,11 @@ def Sounds__m_init_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_i: Int64 = 0
-        var jfirst_N82500: Bool = True
+        var jfirst_N82586: Bool = True
         while True:
-            if (not jfirst_N82500):
+            if (not jfirst_N82586):
                 l_i = ji(j, (l_i + 1))
-            jfirst_N82500 = False
+            jfirst_N82586 = False
             if (not (l_i < jr_alen(j, l_soundInterfaceArray))):
                 break
             var l_soundInterface: Int64 = jr_aget(j, l_soundInterfaceArray, l_i)
@@ -123,11 +123,11 @@ def Sounds__m_stopAll_0(mut j: JS, var this: Int64) -> Int64:
     var l_player: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N83457: Bool = True
+        var jfirst_N83543: Bool = True
         while True:
-            if (not jfirst_N83457):
+            if (not jfirst_N83543):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N83457 = False
+            jfirst_N83543 = False
             if (not (l_index < jr_alen(j, l_soundInterfaceArray))):
                 break
             if (jr_aget(j, l_soundInterfaceArray, l_index) != 0):
@@ -157,11 +157,11 @@ def Sounds__m_closeAll_0(mut j: JS, var this: Int64) -> Int64:
     var l_player: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N83962: Bool = True
+        var jfirst_N84048: Bool = True
         while True:
-            if (not jfirst_N83962):
+            if (not jfirst_N84048):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N83962 = False
+            jfirst_N84048 = False
             if (not (l_index < jr_alen(j, l_soundInterfaceArray))):
                 break
             if (jr_aget(j, l_soundInterfaceArray, l_index) != 0):

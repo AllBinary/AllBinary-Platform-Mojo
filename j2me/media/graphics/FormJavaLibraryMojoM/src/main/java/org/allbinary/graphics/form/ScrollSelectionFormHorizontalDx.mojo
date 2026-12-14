@@ -30,5 +30,5 @@ def ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII(mut j: JS, var this: Int64
     var l_item: Int64 = p_item
     var l_dx: Int64 = p_dx
     var l_dy: Int64 = p_dy
-    return jm_getSelectedIndexForPointHorizontalDx_4__hIOII(j, ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm(j, this), l_index, l_item, l_dx, l_dy)
+    return jm_getSelectedIndexForPointHorizontalDx_4__hIOII__xint_ABCustomItem_int_int(j, ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm(j, this), l_index, l_item, l_dx, l_dy)
 

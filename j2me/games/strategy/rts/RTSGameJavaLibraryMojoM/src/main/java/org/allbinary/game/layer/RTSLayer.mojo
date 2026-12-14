@@ -177,7 +177,7 @@ def RTSLayer__new_16(mut j: JS, var p_remoteInfo: Int64, var p_groupInterface: I
     return this
 def RTSLayer__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, var p_allBinaryGameLayerManager: Int64) -> Int64:
     var l_allBinaryGameLayerManager: Int64 = p_allBinaryGameLayerManager
-    _ = MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(j, this, l_allBinaryGameLayerManager)
+    _ = MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, this, l_allBinaryGameLayerManager)
     if (j.jexc != 0):
         return 0
     var l_geographicMapCompositeInterface: Int64 = RTSLayer__uget_allBinaryGameLayerManagerP(j, this)
@@ -190,22 +190,22 @@ def RTSLayer__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, v
     var l_viewPosition2: Int64 = jm_getViewPosition_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_setTiledLayer_1__hO(j, l_viewPosition2, l_tiledLayer)
+    _ = jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(j, l_viewPosition2, l_tiledLayer)
     if (j.jexc != 0):
         return 0
-    _ = jm_updateWaypointBehavior_1__hO(j, this, l_geographicMapInterface)
+    _ = jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(j, this, l_geographicMapInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def RTSLayer__m_updateWaypointBehavior_1__pO(mut j: JS, var this: Int64, var p_geographicMapInterface: Int64) -> Int64:
     var l_geographicMapInterface: Int64 = p_geographicMapInterface
-    _ = jm_update_1__hO(j, RTSLayer__uget_geographicMapCellPositionAreaBase(j, this), l_geographicMapInterface)
+    _ = jm_update_1__hO__xBasicGeographicMap(j, RTSLayer__uget_geographicMapCellPositionAreaBase(j, this), l_geographicMapInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def RTSLayer__m_construct_1__pO(mut j: JS, var this: Int64, var p_rtsPlayerLayerInterface: Int64) -> Int64:
     var l_rtsPlayerLayerInterface: Int64 = p_rtsPlayerLayerInterface
-    _ = jm_addListener_1__hO(j, ViewPositionEventHandler__s_getInstance_0(j), this)
+    _ = jm_addListener_1__hO__xAllBinaryLayer(j, ViewPositionEventHandler__s_getInstance_0(j), this)
     if (j.jexc != 0):
         return 0
     _ = RTSLayer__uset_animationInterface(j, this, RTSLayer__uget_buildAnimationInterface(j, this))
@@ -251,7 +251,7 @@ def RTSLayer__m_processTick_1__pO(mut j: JS, var this: Int64, var p_allBinaryLay
     var l_allBinaryLayerManager: Int64 = p_allBinaryLayerManager
     while True:
         if jt(j, jm_isCompleted_0(j, this)):
-            _ = jm_processBuiltTick_1__hO(j, this, l_allBinaryLayerManager)
+            _ = jm_processBuiltTick_1__hO__xAllBinaryLayerManager(j, this, l_allBinaryLayerManager)
             if (j.jexc != 0):
                 break
         else:
@@ -281,7 +281,7 @@ def RTSLayer__m_onMovementFound_1__pO(mut j: JS, var this: Int64, var p_tracking
     return 0
 def RTSLayer__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = MultiPlayerGameLayer__m_paintFirst_1__hO(j, this, l_graphics)
+    _ = MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     var l_viewPosition: Int64 = jm_getViewPosition_0(j, this)
@@ -293,7 +293,7 @@ def RTSLayer__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -
     var l_viewY: Int64 = jm_getY_0(j, l_viewPosition)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, jm_getAnimationInterface_0(j, this), l_graphics, l_viewX, l_viewY)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, jm_getAnimationInterface_0(j, this), l_graphics, l_viewX, l_viewY)
     if (j.jexc != 0):
         return 0
     return 0
@@ -367,13 +367,13 @@ def RTSLayer__m_setAnimationInterface_1__pO(mut j: JS, var this: Int64, var p_an
     return 0
 def RTSLayer__m_setTarget_1__pO(mut j: JS, var this: Int64, var p_targetGameLayer: Int64) -> Int64:
     var l_targetGameLayer: Int64 = p_targetGameLayer
-    var l_anotherTargetDistance: Int64 = jm_getDistance_2__hOO(j, RTSLayer__uget_layerDistanceUtil(j, this), this, l_targetGameLayer)
+    var l_anotherTargetDistance: Int64 = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(j, RTSLayer__uget_layerDistanceUtil(j, this), this, l_targetGameLayer)
     if (j.jexc != 0):
         return 0
     var l_waypointBehaviorBase: Int64 = jm_getWaypointBehavior_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_setTargetWithDistance_2__hOI(j, l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
+    _ = jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(j, l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
     if (j.jexc != 0):
         return 0
     return 0

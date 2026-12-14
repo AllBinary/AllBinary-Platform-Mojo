@@ -41,7 +41,7 @@ def WaypointPathRunnable__m_run_0(mut j: JS, var this: Int64) -> Int64:
             _ = jthrow(j, Exception__new_1(j, jr_str(j, "Should never be running here")))
             if (j.jexc != 0):
                 break
-        _ = jm_setWaypointPathsList_1__hU(j, l_waypointBehavior, jm_getPathsListRunnable_1__hO(j, jm_getWaypoint_0(j, jm_getWaypointBehavior_0(j, WaypointPathRunnable__uget_targetPathFindingLayer(j, this))), l_geographicMapCellPosition))
+        _ = jm_setWaypointPathsList_1__hU(j, l_waypointBehavior, jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(j, jm_getWaypoint_0(j, jm_getWaypointBehavior_0(j, WaypointPathRunnable__uget_targetPathFindingLayer(j, this))), l_geographicMapCellPosition))
         if (j.jexc != 0):
             break
         _ = jm_end_1__hU(j, jm_getWaypointRunnableLogHelper_0(j, WaypointPathRunnable__uget_pathFindingLayer(j, this)), WaypointPathRunnable__uget_pathFindingLayer(j, this))

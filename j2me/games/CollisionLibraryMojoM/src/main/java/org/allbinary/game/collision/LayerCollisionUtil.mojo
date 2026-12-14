@@ -52,5 +52,5 @@ def LayerCollisionUtil__new_0(mut j: JS) -> Int64:
 def LayerCollisionUtil__m_isCollision_2__pOO(mut j: JS, var this: Int64, var p_myLayer: Int64, var p_myLayer2: Int64) -> Int64:
     var l_myLayer: Int64 = p_myLayer
     var l_myLayer2: Int64 = p_myLayer2
-    return jm_isCollision_2__hOO(j, LayerCollisionUtil__uget_collisionProcessor(j, this), l_myLayer, l_myLayer2)
+    return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(j, LayerCollisionUtil__uget_collisionProcessor(j, this), l_myLayer, l_myLayer2)
 

@@ -44,11 +44,11 @@ def ImageFactory__m_createImage_3__pSII(mut j: JS, var this: Int64, var p_caller
 def ImageFactory__m_createImageFromInputStream_2__pOO(mut j: JS, var this: Int64, var p_key: Int64, var p_inputStream: Int64) -> Int64:
     var l_key: Int64 = p_key
     var l_inputStream: Int64 = p_inputStream
-    var l_image: Int64 = jm_createImageFromInputStream_1__hO(j, MIDPUtil__s_getInstance_0(j), l_inputStream)
+    var l_image: Int64 = jm_createImageFromInputStream_1__hO__xInputStream(j, MIDPUtil__s_getInstance_0(j), l_inputStream)
     if (j.jexc != 0):
         return 0
     return l_image
 def ImageFactory__m_createImageFromInputStream_1__pO(mut j: JS, var this: Int64, var p_inputStream: Int64) -> Int64:
     var l_inputStream: Int64 = p_inputStream
-    return jm_createImageFromInputStream_1__hO(j, MIDPUtil__s_getInstance_0(j), l_inputStream)
+    return jm_createImageFromInputStream_1__hO__xInputStream(j, MIDPUtil__s_getInstance_0(j), l_inputStream)
 

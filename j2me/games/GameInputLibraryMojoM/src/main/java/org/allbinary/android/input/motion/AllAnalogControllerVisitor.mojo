@@ -40,7 +40,7 @@ def AllAnalogControllerVisitor__m_process_2__pOO(mut j: JS, var this: Int64, var
             l_analogLocationInput = jm_get_1__hI(j, l_analogLocationInputList, l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_process_2__hOO(j, l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+            _ = jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(j, l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

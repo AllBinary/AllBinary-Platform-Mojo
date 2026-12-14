@@ -45,30 +45,30 @@ def TouchButtonsPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graph
     var l_touchButton: Int64 = 0
     if True:
         var l_index: Int64 = jm_size_0(j, l_list)
-        var jfirst_N68955: Bool = True
+        var jfirst_N68982: Bool = True
         while True:
-            jfirst_N68955 = False
+            jfirst_N68982 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             l_touchButton = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_paint_1__hO(j, l_touchButton, l_graphics)
+            _ = jm_paint_1__hO__xGraphics(j, l_touchButton, l_graphics)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
         return 0
     if True:
         var l_index_d1: Int64 = jm_size_0(j, l_list)
-        var jfirst_N69114: Bool = True
+        var jfirst_N69141: Bool = True
         while True:
-            jfirst_N69114 = False
+            jfirst_N69141 = False
             if (not (jr_predec(l_index_d1) >= 0)):
                 break
             l_touchButton = jr_aget(j, jgetf_objectArray(j, l_list), l_index_d1)
             if (j.jexc != 0):
                 break
-            _ = jm_paintHint_1__hO(j, l_touchButton, l_graphics)
+            _ = jm_paintHint_1__hO__xGraphics(j, l_touchButton, l_graphics)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

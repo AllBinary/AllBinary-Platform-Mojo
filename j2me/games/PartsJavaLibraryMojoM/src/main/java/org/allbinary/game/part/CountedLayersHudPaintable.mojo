@@ -69,7 +69,7 @@ def CountedLayersHudPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: In
     return 0
 def CountedLayersHudPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, CountedLayersHudPaintable__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, CountedLayersHudPaintable__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     var l_lastWidth: Int64 = jm_getLastWidth_0(j, CountedLayersHudPaintable__uget_displayInfoSingleton(j, this))
@@ -85,11 +85,11 @@ def CountedLayersHudPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_g
     var l_charArray: Int64 = 0
     if True:
         var l_index: Int64 = CountedLayersHudPaintable__uget_startIndex(j, this)
-        var jfirst_N73070: Bool = True
+        var jfirst_N73085: Bool = True
         while True:
-            if (not jfirst_N73070):
+            if (not jfirst_N73085):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N73070 = False
+            jfirst_N73085 = False
             if (not (l_index < l_size)):
                 break
             l_countedLayerInterfaceFactory = jr_aget(j, CountedLayersHudPaintable__uget_partInterfaceArray(j, this), l_index)
@@ -106,13 +106,13 @@ def CountedLayersHudPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_g
                 _ = jm_setPosition_3__hIII(j, l_layerInterface, l_widthEdge, l_y, jm_getZP_0(j, l_layerInterface))
                 if (j.jexc != 0):
                     break
-                _ = jm_paint_1__hO(j, l_layerInterface, l_graphics)
+                _ = jm_paint_1__hO__xGraphics(j, l_layerInterface, l_graphics)
                 if (j.jexc != 0):
                     break
                 _ = jm_setColor_1__hI(j, l_graphics, CountedLayersHudPaintable__uget_countedTotalStringColor(j, this))
                 if (j.jexc != 0):
                     break
-                _ = jm_paint_1__hO(j, l_countedLayerInterfaceFactory, l_graphics)
+                _ = jm_paint_1__hO__xGraphics(j, l_countedLayerInterfaceFactory, l_graphics)
                 if (j.jexc != 0):
                     break
                 l_charArray = jm_getTotalString_0(j, l_countedLayerInterfaceFactory)

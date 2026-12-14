@@ -18,7 +18,7 @@ def RaceTrackGeographicMap__init_7(mut j: JS, var this: Int64, var p_raceTrackIn
     var l_geographicMapCellPositionBaseFactory: Int64 = p_geographicMapCellPositionBaseFactory
     var l_geographicMapCellTypeFactory: Int64 = p_geographicMapCellTypeFactory
     var l_customMapGeneratorBaseFactory: Int64 = p_customMapGeneratorBaseFactory
-    _ = BaseRaceTrackGeographicMap__init_7(j, this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO(j, l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO(j, BasicGeographicMapFactory__new_0(j), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
+    _ = BaseRaceTrackGeographicMap__init_7(j, this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(j, l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(j, BasicGeographicMapFactory__new_0(j), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
     if (j.jexc != 0):
         return 0
     _ = RaceTrackGeographicMap__initFields(j, this)

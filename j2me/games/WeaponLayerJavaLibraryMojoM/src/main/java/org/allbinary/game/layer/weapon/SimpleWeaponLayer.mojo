@@ -25,7 +25,7 @@ def SimpleWeaponLayer__init_8(mut j: JS, var this: Int64, var p_name: Int64, var
     if (j.jexc != 0):
         return 0
     _ = SimpleWeaponLayer__initFields(j, this)
-    _ = jm_setCollidableInferface_1__hO(j, this, CollidableWeaponBehavior__new_1(j, 1))
+    _ = jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(j, this, CollidableWeaponBehavior__new_1(j, 1))
     if (j.jexc != 0):
         return 0
     return 0

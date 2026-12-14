@@ -47,7 +47,7 @@ def ABTextItem__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_graphics: In
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = CustomCustomItem__m_paintXY_3__hOII(j, this, l_graphics, l_x, l_y)
+    _ = CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     return 0

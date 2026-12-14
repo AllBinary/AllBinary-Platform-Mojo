@@ -87,7 +87,7 @@ def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(mut j: JS, var this: I
             l_index_d1 = ji(j, (l_index_d1 + l_angleIncrement))
         if (j.jexc != 0):
             break
-        var l_newPoints: Int64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(j, VectorRotationGenerator__uget_vectorAnimationUtil(j, this), l_pointsBasicArrayList, jm_size_0(j, l_pointBasicArrayList))
+        var l_newPoints: Int64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(j, VectorRotationGenerator__uget_vectorAnimationUtil(j, this), l_pointsBasicArrayList, jm_size_0(j, l_pointBasicArrayList))
         if (j.jexc != 0):
             break
         return l_newPoints
@@ -118,7 +118,7 @@ def VectorRotationGenerator__m_getListAtAngle_4__pIIOO(mut j: JS, var this: Int6
     _ = jm_translate_2__hII(j, l_graphicsPipe, ji(j, (0 - (jishr(j, l_width, 1)))), ji(j, (0 - (jishr(j, l_height, 1)))))
     if (j.jexc != 0):
         return 0
-    _ = jm_rotateToAngle_1__hO(j, l_graphicsPipe, l_angle)
+    _ = jm_rotateToAngle_1__hO__xAngle(j, l_graphicsPipe, l_angle)
     if (j.jexc != 0):
         return 0
     _ = jm_translate_2__hII(j, l_graphicsPipe, (jishr(j, l_width, 1)), (jishr(j, l_height, 1)))

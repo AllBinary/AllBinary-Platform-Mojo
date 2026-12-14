@@ -26,7 +26,7 @@ def WaypointEventHandler__m_process_2__pOO(mut j: JS, var this: Int64, var p_eve
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_waypointEventListenerInterface: Int64 = (l_eventListenerInterface)
-    _ = jm_onWaypointEvent_1__hO(j, l_waypointEventListenerInterface, l_eventObject)
+    _ = jm_onWaypointEvent_1__hO__xRTSLayerEvent(j, l_waypointEventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

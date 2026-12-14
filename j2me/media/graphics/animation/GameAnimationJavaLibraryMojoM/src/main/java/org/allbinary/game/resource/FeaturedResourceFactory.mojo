@@ -154,10 +154,10 @@ def FeaturedResourceFactory__m_clear_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def FeaturedResourceFactory__m_add_1__pO(mut j: JS, var this: Int64, var p_featureInterface: Int64) -> Int64:
     var l_featureInterface: Int64 = p_featureInterface
-    _ = jm_putF_3__hSOS(j, FeaturedResourceFactory__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_LABEL(j, CommonLabels__s_getInstance_0(j))), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_featureInterface))), this, jgetf_ADD(j, FeaturedResourceFactory__uget_commonStrings(j, this)))
+    _ = jm_putF_3__hSOS(j, FeaturedResourceFactory__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_LABEL(j, CommonLabels__s_getInstance_0(j))), jm_toString_1__hO__xGameFeatureControlledInterface(j, StringUtil__s_getInstance_0(j), l_featureInterface))), this, jgetf_ADD(j, FeaturedResourceFactory__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_add_1__hO(j, FeaturedResourceFactory__uget_list(j, this), l_featureInterface)
+    _ = jm_add_1__hO__xGameFeatureControlledInterface(j, FeaturedResourceFactory__uget_list(j, this), l_featureInterface)
     if (j.jexc != 0):
         return 0
     return 0

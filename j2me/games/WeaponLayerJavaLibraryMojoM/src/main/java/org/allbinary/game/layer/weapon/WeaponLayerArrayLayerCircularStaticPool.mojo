@@ -52,11 +52,11 @@ def WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0(mut j: JS) -> Int64
 def WeaponLayerArrayLayerCircularStaticPool__m_init_0(mut j: JS, var this: Int64) -> Int64:
     if True:
         var l_index: Int64 = 0
-        var jfirst_N72117: Bool = True
+        var jfirst_N72132: Bool = True
         while True:
-            if (not jfirst_N72117):
+            if (not jfirst_N72132):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N72117 = False
+            jfirst_N72132 = False
             if (not (l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(j, this))):
                 break
             _ = jr_aset(j, WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(j, this), l_index, jr_newArray(j, 1))

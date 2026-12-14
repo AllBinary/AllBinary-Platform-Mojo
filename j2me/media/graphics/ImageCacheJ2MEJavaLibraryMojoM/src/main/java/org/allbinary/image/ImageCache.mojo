@@ -50,18 +50,18 @@ def ImageCache__m_getIndex_1__pO(mut j: JS, var this: Int64, var p_key: Int64) -
     var l_size: Int64 = jr_alen(j, l_resourceStringArray)
     if True:
         var l_index: Int64 = 0
-        var jfirst_N75331: Bool = True
+        var jfirst_N75556: Bool = True
         while True:
-            if (not jfirst_N75331):
+            if (not jfirst_N75556):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N75331 = False
+            jfirst_N75556 = False
             if (not (l_index < l_size)):
                 break
             if (jr_aget(j, l_resourceStringArray, l_index) == l_key):
                 return l_index
     if (j.jexc != 0):
         return 0
-    _ = jm_putF_3__hSOS(j, ImageCache__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "unable to find key: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_key))), this, jgetf_RUN(j, ImageCache__uget_commonStrings(j, this)))
+    _ = jm_putF_3__hSOS(j, ImageCache__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "unable to find key: ")), jm_toString_1__hO__xAny(j, StringUtil__s_getInstance_0(j), l_key))), this, jgetf_RUN(j, ImageCache__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
     _ = jthrow(j, RuntimeException__new_0(j))
@@ -99,28 +99,28 @@ def ImageCache__m_get_3__pSII(mut j: JS, var this: Int64, var p_caller: Int64, v
                 if (j.jexc != 0):
                     return 0
                 _ = ImageCache__uset_nextIndex(j, this, ji(j, (ImageCache__uget_nextIndex(j, this) + 1)))
-            _ = jm_add_1__hO(j, jr_aget(j, ImageCache__uget_listOfList(j, this), l_foundIndex), l_image)
+            _ = jm_add_1__hO__xImage(j, jr_aget(j, ImageCache__uget_listOfList(j, this), l_foundIndex), l_image)
             if (j.jexc != 0):
                 return 0
     return l_image
 def ImageCache__m_getWithKey_1__pO(mut j: JS, var this: Int64, var p_key: Int64) -> Int64:
     var l_key: Int64 = p_key
-    var l_image: Int64 = jm_getImage_1__hO(j, this, l_key)
+    var l_image: Int64 = jm_getImage_1__hO__xAny(j, this, l_key)
     if (j.jexc != 0):
         return 0
     if (l_image == NullImage__sget_NULL_IMAGE(j)):
         var l_resourceUtil: Int64 = ResourceUtil__s_getInstance_0(j)
         if (j.jexc != 0):
             return 0
-        var l_resourceInputStream: Int64 = jm_getResourceAsStream_1__hO(j, l_resourceUtil, l_key)
+        var l_resourceInputStream: Int64 = jm_getResourceAsStream_1__hO__xString(j, l_resourceUtil, l_key)
         if (j.jexc != 0):
             return 0
         if (l_resourceInputStream == 0):
-            _ = jthrow(j, RuntimeException__new_1(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Image resource is not available for key: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_key)))))
+            _ = jthrow(j, RuntimeException__new_1(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Image resource is not available for key: ")), jm_toString_1__hO__xAny(j, StringUtil__s_getInstance_0(j), l_key)))))
             if (j.jexc != 0):
                 return 0
         while True:
-            l_image = jm_createImageFromInputStream_2__hOO(j, this, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(j, this, l_key, l_resourceInputStream)
             if (j.jexc != 0):
                 break
             break
@@ -130,7 +130,7 @@ def ImageCache__m_getWithKey_1__pO(mut j: JS, var this: Int64, var p_key: Int64)
             _ = jm_put_4__hSOSU(j, ImageCache__uget_logUtil(j, this), jr_str(j, "Exception: Trying Again After GC"), this, jgetf_GET(j, ImageCache__uget_commonStrings(j, this)), l_e)
             if (j.jexc != 0):
                 return 0
-            _ = jm_putF_3__hSOS(j, ImageCache__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "InputStream: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_resourceInputStream))), this, jgetf_GET(j, ImageCache__uget_commonStrings(j, this)))
+            _ = jm_putF_3__hSOS(j, ImageCache__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "InputStream: ")), jm_toString_1__hO__xInputStream(j, StringUtil__s_getInstance_0(j), l_resourceInputStream))), this, jgetf_GET(j, ImageCache__uget_commonStrings(j, this)))
             if (j.jexc != 0):
                 return 0
             _ = jm_gc_0(j, ImageCache__uget_tsUtil(j, this))
@@ -145,7 +145,7 @@ def ImageCache__m_getWithKey_1__pO(mut j: JS, var this: Int64, var p_key: Int64)
             _ = Thread__s_sleep_1__hI(j, 100)
             if (j.jexc != 0):
                 return 0
-            l_image = jm_createImageFromInputStream_2__hOO(j, this, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(j, this, l_key, l_resourceInputStream)
             if (j.jexc != 0):
                 return 0
         if (j.jexc != 0):
@@ -156,7 +156,7 @@ def ImageCache__m_getWithKey_1__pO(mut j: JS, var this: Int64, var p_key: Int64)
             _ = jm_close_0(j, l_resourceInputStream)
             if (j.jexc != 0):
                 return 0
-        _ = jm_put_2__hOO(j, ImageCache__uget_hashtable(j, this), l_key, l_image)
+        _ = jm_put_2__hOO__xAny_Image(j, ImageCache__uget_hashtable(j, this), l_key, l_image)
         if (j.jexc != 0):
             return 0
     return l_image

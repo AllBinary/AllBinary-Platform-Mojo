@@ -53,20 +53,20 @@ def CustomMapGenerator__m_copyMapIntoCustomMap_0(mut j: JS, var this: Int64) -> 
         return 0
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, l_mapArray) - 1))
-        var jfirst_N77438: Bool = True
+        var jfirst_N77453: Bool = True
         while True:
-            if (not jfirst_N77438):
+            if (not jfirst_N77453):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N77438 = False
+            jfirst_N77453 = False
             if (not (l_index >= 0)):
                 break
             if True:
                 var l_index2: Int64 = l_startIndex2
-                var jfirst_N77446: Bool = True
+                var jfirst_N77461: Bool = True
                 while True:
-                    if (not jfirst_N77446):
+                    if (not jfirst_N77461):
                         l_index2 = ji(j, (l_index2 - 1))
-                    jfirst_N77446 = False
+                    jfirst_N77461 = False
                     if (not (l_index2 >= 0)):
                         break
                     _ = jr_aset(j, jr_aget(j, CustomMapGenerator__uget_customMapArray(j, this), l_index), l_index2, jm_getCustomType_3__hIIU(j, this, l_index2, l_index, jr_aget(j, jr_aget(j, l_mapArray, l_index), l_index2)))
@@ -90,8 +90,8 @@ def CustomMapGenerator__m_getCustomType_3__pIII(mut j: JS, var this: Int64, var 
     var l_cellPosition: Int64 = jm_getAt_2__hII(j, l_geographicMapCellPositionFactory, l_column, l_row)
     if (j.jexc != 0):
         return 0
-    if jt(j, jm_isCellPositionWithDrop_1__hO(j, CustomMapGenerator__uget_dropCellPositionHistory(j, this), l_cellPosition)):
-        var l_layer: Int64 = jm_getLayerInterface_1__hO(j, CustomMapGenerator__uget_dropCellPositionHistory(j, this), l_cellPosition)
+    if jt(j, jm_isCellPositionWithDrop_1__hO__xCellPosition(j, CustomMapGenerator__uget_dropCellPositionHistory(j, this), l_cellPosition)):
+        var l_layer: Int64 = jm_getLayerInterface_1__hO__xCellPosition(j, CustomMapGenerator__uget_dropCellPositionHistory(j, this), l_cellPosition)
         if (j.jexc != 0):
             return 0
         if (l_layer == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(j)):

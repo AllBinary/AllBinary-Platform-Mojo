@@ -48,9 +48,9 @@ def WorkWaypoint__m_visit_1__pO(mut j: JS, var this: Int64, var p_unitLayer: Int
         var l_geologicalResource: Int64 = 0
         if True:
             var l_index: Int64 = jm_size_0(j, l_occupyList)
-            var jfirst_N79331: Bool = True
+            var jfirst_N79346: Bool = True
             while True:
-                jfirst_N79331 = False
+                jfirst_N79346 = False
                 if (not (jr_predec(l_index) >= 0)):
                     break
                 l_geologicalGeographicMapCellPosition = jm_get_1__hI(j, l_occupyList, l_index)
@@ -89,11 +89,11 @@ def WorkWaypoint__m_visit_1__pO(mut j: JS, var this: Int64, var p_unitLayer: Int
                 if (j.jexc != 0):
                     break
                 if jt(j, jm_isDestroyed_0(j, l_rtsLayer)):
-                    _ = jm_remove_1__hO(j, jm_getConnectedWaypointList_0(j, this), l_rtsLayer)
+                    _ = jm_remove_1__hO__xRTSLayer(j, jm_getConnectedWaypointList_0(j, this), l_rtsLayer)
                     if (j.jexc != 0):
                         break
                 else:
-                    _ = jm_insertWaypoint_2__hIO(j, l_unitWaypointBehavior, 0, l_rtsLayer)
+                    _ = jm_insertWaypoint_2__hIO__xint_RTSLayer(j, l_unitWaypointBehavior, 0, l_rtsLayer)
                     if (j.jexc != 0):
                         break
                     break

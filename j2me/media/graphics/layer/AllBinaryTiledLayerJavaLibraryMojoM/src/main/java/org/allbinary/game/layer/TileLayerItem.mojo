@@ -54,7 +54,7 @@ def TileLayerItem__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_graphics:
     _ = jm_setPosition_3__hIII(j, TileLayerItem__uget_tiledLayer(j, this), l_x, l_y, jm_getZP_0(j, TileLayerItem__uget_tiledLayer(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, TileLayerItem__uget_tiledLayer(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, TileLayerItem__uget_tiledLayer(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

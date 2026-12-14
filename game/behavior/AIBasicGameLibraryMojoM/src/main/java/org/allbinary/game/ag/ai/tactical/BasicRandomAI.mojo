@@ -61,11 +61,11 @@ def BasicRandomAI__m_processAI_1__pO(mut j: JS, var this: Int64, var p_allBinary
             var l_likelyhoodIntegerKeyArray: Int64 = 0
             if True:
                 var l_index: Int64 = 0
-                var jfirst_N78216: Bool = True
+                var jfirst_N78309: Bool = True
                 while True:
-                    if (not jfirst_N78216):
+                    if (not jfirst_N78309):
                         l_index = ji(j, (l_index + 1))
-                    jfirst_N78216 = False
+                    jfirst_N78309 = False
                     if (not (l_index < l_size)):
                         break
                     var l_key: Int64 = jr_aget(j, BasicRandomAI__uget_keyArray(j, this), l_index)

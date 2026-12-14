@@ -29,7 +29,7 @@ def UpgradableWideRTSLayerPaintable__new_1(mut j: JS, var p_upgradableRTSLayerHu
     return this
 def UpgradableWideRTSLayerPaintable__m_update_1__pO(mut j: JS, var this: Int64, var p_rtsLayer: Int64) -> Int64:
     var l_rtsLayer: Int64 = p_rtsLayer
-    _ = RTSLayerCompositePaintable__m_update_1__hO(j, this, l_rtsLayer)
+    _ = RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(j, this, l_rtsLayer)
     if (j.jexc != 0):
         return 0
     _ = jm_setCost_1__hS(j, this, jm_toString_0(j, jm_append_1__hU(j, jm_append_1__hS(j, jm_append_1__hU(j, StringMaker__new_0(j), jm_getUpgradeCost_0(j, this)), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jm_getDownGradeCost_0(j, this))))

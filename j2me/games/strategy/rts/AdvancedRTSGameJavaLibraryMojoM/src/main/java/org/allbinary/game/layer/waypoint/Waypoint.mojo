@@ -40,7 +40,7 @@ def Waypoint__new_2(mut j: JS, var p_ownerLayer: Int64, var p_sound: Int64) -> I
     return this
 def Waypoint__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, var p_allBinaryGameLayerManager: Int64) -> Int64:
     var l_allBinaryGameLayerManager: Int64 = p_allBinaryGameLayerManager
-    _ = WaypointBase__m_setAllBinaryGameLayerManager_1__hO(j, this, l_allBinaryGameLayerManager)
+    _ = WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, this, l_allBinaryGameLayerManager)
     if (j.jexc != 0):
         return 0
     var l_geographicMapCompositeInterface: Int64 = l_allBinaryGameLayerManager
@@ -67,23 +67,23 @@ def Waypoint__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, v
 def Waypoint__m_releaseCachedPaths_0(mut j: JS, var this: Int64) -> Int64:
     if True:
         var l_columnIndex: Int64 = jr_alen(j, Waypoint__uget_paths(j, this))
-        var jfirst_N80662: Bool = True
+        var jfirst_N80677: Bool = True
         while True:
-            jfirst_N80662 = False
+            jfirst_N80677 = False
             if (not (jr_predec(l_columnIndex) >= 0)):
                 break
             if True:
                 var l_rowIndex: Int64 = jr_alen(j, Waypoint__uget_paths(j, this))
-                var jfirst_N80670: Bool = True
+                var jfirst_N80685: Bool = True
                 while True:
-                    jfirst_N80670 = False
+                    jfirst_N80685 = False
                     if (not (jr_predec(l_rowIndex) >= 0)):
                         break
                     var l_pathsList: Int64 = jr_aget(j, jr_aget(j, Waypoint__uget_paths(j, this), l_columnIndex), l_rowIndex)
                     if (j.jexc != 0):
                         break
                     if (l_pathsList != jm_getImmutableInstance_0(j, Waypoint__uget_basicArrayListUtil(j, this))):
-                        _ = jm_release_1__hO(j, BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(j), l_pathsList)
+                        _ = jm_release_1__hO__xBasicArrayList(j, BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(j), l_pathsList)
                         if (j.jexc != 0):
                             break
             if (j.jexc != 0):
@@ -100,7 +100,7 @@ def Waypoint__m_getPathsListRunnable_1__pO(mut j: JS, var this: Int64, var p_geo
     if (j.jexc != 0):
         return 0
     if (l_pathsList == jm_getImmutableInstance_0(j, Waypoint__uget_basicArrayListUtil(j, this))):
-        l_pathsList = jm_createPaths_1__hO(j, this, l_geographicMapCellPosition)
+        l_pathsList = jm_createPaths_1__hO__xGeographicMapCellPosition(j, this, l_geographicMapCellPosition)
         if (j.jexc != 0):
             return 0
         _ = jr_aset(j, jr_aget(j, Waypoint__uget_paths(j, this), jm_getColumn_0(j, l_geographicMapCellPosition)), jm_getRow_0(j, l_geographicMapCellPosition), l_pathsList)
@@ -115,11 +115,11 @@ def Waypoint__m_getEndGeographicMapCellPosition_1__pO(mut j: JS, var this: Int64
     if (l_startGeographicMapCellPosition == l_endGeographicMapCellPosition):
         if True:
             var l_index: Int64 = ji(j, (jm_size_0(j, Waypoint__uget_endList(j, this)) - 1))
-            var jfirst_N81540: Bool = True
+            var jfirst_N81555: Bool = True
             while True:
-                if (not jfirst_N81540):
+                if (not jfirst_N81555):
                     l_index = ji(j, (l_index - 1))
-                jfirst_N81540 = False
+                jfirst_N81555 = False
                 if (not (l_index >= 0)):
                     break
                 l_endGeographicMapCellPosition = jm_get_1__hI(j, Waypoint__uget_endList(j, this), l_index)
@@ -134,7 +134,7 @@ def Waypoint__m_createPaths_1__pO(mut j: JS, var this: Int64, var p_startGeograp
     var l_startGeographicMapCellPosition: Int64 = p_startGeographicMapCellPosition
     if (jm_size_0(j, Waypoint__uget_endList(j, this)) == 0):
         return jm_getImmutableInstance_0(j, Waypoint__uget_basicArrayListUtil(j, this))
-    var l_endGeographicMapCellPosition: Int64 = jm_getEndGeographicMapCellPosition_1__hO(j, this, l_startGeographicMapCellPosition)
+    var l_endGeographicMapCellPosition: Int64 = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(j, this, l_startGeographicMapCellPosition)
     if (j.jexc != 0):
         return 0
     if (l_endGeographicMapCellPosition == 0):
@@ -172,7 +172,7 @@ def Waypoint__m_createPaths_1__pO(mut j: JS, var this: Int64, var p_startGeograp
     var l_pathFindingInfo: Int64 = jm_getInstancePathFindingInfo_2__hOA(j, PathFindingInfoFactory__s_getInstance_0(j), l_raceTrackGeographicMap, l_customMapArray)
     if (j.jexc != 0):
         return 0
-    var l_list: Int64 = jm_getInstanceNoCache_3__hOOI(j, PathGenerator__s_getInstance_0(j), l_geographicMapInterface, l_pathFindingInfo, 2)
+    var l_list: Int64 = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(j, PathGenerator__s_getInstance_0(j), l_geographicMapInterface, l_pathFindingInfo, 2)
     if (j.jexc != 0):
         return 0
     if (jm_size_0(j, l_list) < 1):
@@ -195,16 +195,16 @@ def Waypoint__m_onBuildingEvent_1__pO(mut j: JS, var this: Int64, var p_event: I
 def Waypoint__m_clearPaths_0(mut j: JS, var this: Int64) -> Int64:
     if True:
         var l_columnIndex: Int64 = jr_alen(j, Waypoint__uget_paths(j, this))
-        var jfirst_N83161: Bool = True
+        var jfirst_N83176: Bool = True
         while True:
-            jfirst_N83161 = False
+            jfirst_N83176 = False
             if (not (jr_predec(l_columnIndex) >= 0)):
                 break
             if True:
                 var l_rowIndex: Int64 = jr_alen(j, Waypoint__uget_paths(j, this))
-                var jfirst_N83169: Bool = True
+                var jfirst_N83184: Bool = True
                 while True:
-                    jfirst_N83169 = False
+                    jfirst_N83184 = False
                     if (not (jr_predec(l_rowIndex) >= 0)):
                         break
                     _ = jr_aset(j, jr_aget(j, Waypoint__uget_paths(j, this), l_columnIndex), l_rowIndex, jm_getImmutableInstance_0(j, Waypoint__uget_basicArrayListUtil(j, this)))
@@ -239,14 +239,14 @@ def Waypoint__m_visit_1__pO(mut j: JS, var this: Int64, var p_unitLayer: Int64) 
             if (j.jexc != 0):
                 break
             if jt(j, jm_isDestroyed_0(j, l_rtsLayer)):
-                _ = jm_remove_1__hO(j, jm_getConnectedWaypointList_0(j, this), l_rtsLayer)
+                _ = jm_remove_1__hO__xCollidableDestroyableDamageableLayer(j, jm_getConnectedWaypointList_0(j, this), l_rtsLayer)
                 if (j.jexc != 0):
                     break
             else:
                 _ = jm_handleCost_1__hO(j, l_unitLayer, Waypoint__uget_ownerLayer(j, this))
                 if (j.jexc != 0):
                     break
-                _ = jm_insertWaypoint_2__hIO(j, l_unitWaypointBehavior, 0, l_rtsLayer)
+                _ = jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(j, l_unitWaypointBehavior, 0, l_rtsLayer)
                 if (j.jexc != 0):
                     break
                 break

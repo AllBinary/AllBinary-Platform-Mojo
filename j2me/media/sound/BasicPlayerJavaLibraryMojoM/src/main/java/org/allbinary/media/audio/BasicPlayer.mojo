@@ -55,14 +55,14 @@ def BasicPlayer__m_close_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def BasicPlayer__m_addPlayerListener_1__pO(mut j: JS, var this: Int64, var p_playerListener: Int64) -> Int64:
     var l_playerListener: Int64 = p_playerListener
-    if jt(j, jnot(j, jm_contains_1__hO(j, BasicPlayer__uget_listenersList(j, this), l_playerListener))):
-        _ = jm_add_1__hO(j, BasicPlayer__uget_listenersList(j, this), l_playerListener)
+    if jt(j, jnot(j, jm_contains_1__hO__xPlayerListener(j, BasicPlayer__uget_listenersList(j, this), l_playerListener))):
+        _ = jm_add_1__hO__xPlayerListener(j, BasicPlayer__uget_listenersList(j, this), l_playerListener)
         if (j.jexc != 0):
             return 0
     return 0
 def BasicPlayer__m_removePlayerListener_1__pO(mut j: JS, var this: Int64, var p_playerListener: Int64) -> Int64:
     var l_playerListener: Int64 = p_playerListener
-    _ = jm_remove_1__hO(j, BasicPlayer__uget_listenersList(j, this), l_playerListener)
+    _ = jm_remove_1__hO__xPlayerListener(j, BasicPlayer__uget_listenersList(j, this), l_playerListener)
     if (j.jexc != 0):
         return 0
     return 0

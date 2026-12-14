@@ -58,7 +58,7 @@ def BasicEventHandler__m_addListeners_1__pO(mut j: JS, var this: Int64, var p_ve
             l_eventListenerInterface = jm_get_1__hI(j, l_vector, l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_addListenerInterface_1__hO(j, this, l_eventListenerInterface)
+            _ = jm_addListenerInterface_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -82,7 +82,7 @@ def BasicEventHandler__m_removeListeners_1__pO(mut j: JS, var this: Int64, var p
             l_eventListenerInterface = jm_get_1__hI(j, l_vector, l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_removeListener_1__hO(j, this, l_eventListenerInterface)
+            _ = jm_removeListener_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -90,27 +90,27 @@ def BasicEventHandler__m_removeListeners_1__pO(mut j: JS, var this: Int64, var p
     return 0
 def BasicEventHandler__m_addListenerSingleThreaded_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    if jt(j, jnot(j, jm_contains_1__hO(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface))):
-        _ = jm_add_1__hO(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xEventListenerInterface(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface))):
+        _ = jm_add_1__hO__xEventListenerInterface(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
         if (j.jexc != 0):
             return 0
     return 0
 def BasicEventHandler__m_addListenerInterface_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    if jt(j, jnot(j, jm_contains_1__hO(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface))):
-        _ = jm_add_1__hO(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xEventListenerInterface(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface))):
+        _ = jm_add_1__hO__xEventListenerInterface(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
         if (j.jexc != 0):
             return 0
     return 0
 def BasicEventHandler__m_removeListenerSingleThreaded_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def BasicEventHandler__m_removeListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -123,7 +123,7 @@ def BasicEventHandler__m_fireEvent_1__pO(mut j: JS, var this: Int64, var p_event
             l_eventListenerInterface = jm_get_1__hI(j, BasicEventHandler__uget_eventListenerInterfaceList(j, this), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_process_2__hOO(j, this, l_eventObject, l_eventListenerInterface)
+            _ = jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(j, this, l_eventObject, l_eventListenerInterface)
             if (j.jexc != 0):
                 break
             break
@@ -142,7 +142,7 @@ def BasicEventHandler__m_fireEvent_1__pO(mut j: JS, var this: Int64, var p_event
 def BasicEventHandler__m_process_2__pOO(mut j: JS, var this: Int64, var p_eventObject: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_onEvent_1__hO(j, l_eventListenerInterface, l_eventObject)
+    _ = jm_onEvent_1__hO__xAllBinaryEventObject(j, l_eventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

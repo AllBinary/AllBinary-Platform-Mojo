@@ -25,7 +25,7 @@ def DamageWeaponLayer__init_11(mut j: JS, var this: Int64, var p_name: Int64, va
     if (j.jexc != 0):
         return 0
     _ = DamageWeaponLayer__initFields(j, this)
-    _ = jm_setCollidableInferface_1__hO(j, this, CollidableDamageWeaponBehavior__new_1(j, 1))
+    _ = jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(j, this, CollidableDamageWeaponBehavior__new_1(j, 1))
     if (j.jexc != 0):
         return 0
     return 0

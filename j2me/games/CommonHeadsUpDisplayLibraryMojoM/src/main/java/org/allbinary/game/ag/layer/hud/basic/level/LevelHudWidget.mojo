@@ -59,7 +59,7 @@ def LevelHudWidget__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_
     _ = LevelHudWidget__uset_offset(j, this, ji(j, (jm_charsWidth_3__hAII(j, l_font, LevelHudWidget__uget_levelString(j, this), 0, jr_alen(j, LevelHudWidget__uget_levelString(j, this))) + jm_getSize_0(j, l_font))))
     if (j.jexc != 0):
         return 0
-    _ = BasicHud__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = BasicHud__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

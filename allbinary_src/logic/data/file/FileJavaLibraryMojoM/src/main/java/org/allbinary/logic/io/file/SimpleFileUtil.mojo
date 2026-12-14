@@ -84,14 +84,14 @@ def SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(mut j: JS, var this: Int
         l_byteArray = jm_getByteArray_3__hOOA(j, SimpleFileUtil__uget_streamUtil(j, this), l_inputStream, l_outputStream2, l_byteArray1)
         if (j.jexc != 0):
             break
-        _ = jm_close_1__hO(j, SimpleFileUtil__uget_streamUtil(j, this), l_inputStream)
+        _ = jm_close_1__hO__xInputStream(j, SimpleFileUtil__uget_streamUtil(j, this), l_inputStream)
         if (j.jexc != 0):
             break
         break
     if ((j.jexc != 0) and (jr_catch(j, jcid_Exception))):
         var l_e: Int64 = j.jexc
         j.jexc = 0
-        _ = jm_close_1__hO(j, SimpleFileUtil__uget_streamUtil(j, this), l_inputStream)
+        _ = jm_close_1__hO__xInputStream(j, SimpleFileUtil__uget_streamUtil(j, this), l_inputStream)
         if (j.jexc != 0):
             return 0
         _ = jm_put_4__hSOSU(j, SimpleFileUtil__uget_logUtil(j, this), jgetf_EXCEPTION(j, SimpleFileUtil__uget_commonStrings(j, this)), this, jgetf_ADD(j, SimpleFileUtil__uget_commonStrings(j, this)), l_e)
@@ -134,11 +134,11 @@ def SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(mut j: JS, var this: 
     var l_size: Int64 = jr_alen(j, l_stringArray)
     if True:
         var l_index: Int64 = 0
-        var jfirst_N71858: Bool = True
+        var jfirst_N73413: Bool = True
         while True:
-            if (not jfirst_N71858):
+            if (not jfirst_N73413):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N71858 = False
+            jfirst_N73413 = False
             if (not (l_index < l_size)):
                 break
             _ = jm_append_1__hS(j, l_stringMaker, jr_aget(j, l_stringArray, l_index))

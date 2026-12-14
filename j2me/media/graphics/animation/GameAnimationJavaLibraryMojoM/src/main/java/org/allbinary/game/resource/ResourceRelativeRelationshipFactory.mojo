@@ -52,10 +52,10 @@ def ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pS
         l_list = BasicArrayListD__new_0(j)
         if (j.jexc != 0):
             return 0
-    _ = jm_add_1__hO(j, l_list, l_hardPoint)
+    _ = jm_add_1__hO__xRelativeRelationship(j, l_list, l_hardPoint)
     if (j.jexc != 0):
         return 0
-    _ = jm_put_2__hSO(j, ResourceRelativeRelationshipFactory__uget_hashtable(j, this), l_resource, l_list)
+    _ = jm_put_2__hSO__xString_BasicArrayList(j, ResourceRelativeRelationshipFactory__uget_hashtable(j, this), l_resource, l_list)
     if (j.jexc != 0):
         return 0
     return 0

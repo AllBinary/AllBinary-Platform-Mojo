@@ -24,7 +24,7 @@ def PathFindingNode__init_2(mut j: JS, var this: Int64, var p_parent: Int64, var
         return 0
     _ = PathFindingNode__initFields(j, this)
     _ = PathFindingNode__uset_parent(j, this, l_parent)
-    _ = jm_setGeographicMapCellPositionP_1__hO(j, this, l_geographicMapCellPosition)
+    _ = jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(j, this, l_geographicMapCellPosition)
     if (j.jexc != 0):
         return 0
     if (PathFindingNode__uget_geographicMapCellPosition(j, this) == SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(j)):

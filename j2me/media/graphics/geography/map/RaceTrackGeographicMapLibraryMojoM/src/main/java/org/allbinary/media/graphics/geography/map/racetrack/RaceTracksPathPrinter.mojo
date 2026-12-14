@@ -61,7 +61,7 @@ def RaceTracksPathPrinter__m_printPaths_1__pO(mut j: JS, var this: Int64, var p_
             _ = jr_println(j, jm_toString_0(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, " Path ")), l_index), jgetf_COLON_SEP(j, CommonLabels__s_getInstance_0(j)))))
             if (j.jexc != 0):
                 break
-            _ = jm_printPath_1__hO(j, this, jm_get_1__hI(j, l_list, l_index))
+            _ = jm_printPath_1__hO__xBasicArrayList(j, this, jm_get_1__hI(j, l_list, l_index))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

@@ -59,7 +59,7 @@ def FormInputProcessor__m_keyPressedByDevice_2__pII(mut j: JS, var this: Int64, 
         var l_gameKeyEvent: Int64 = jm_getInstanceForInput_2__hOO(j, FormInputProcessor__uget_gameKeyEventFactory(j, this), FormInputProcessor__uget_allBinaryGameCanvas(j, this), l_input)
         if (j.jexc != 0):
             break
-        _ = jm_fireEventForGameKeyEvent_1__hO(j, FormInputProcessor__uget_downKeyEventHandler(j, this), l_gameKeyEvent)
+        _ = jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent(j, FormInputProcessor__uget_downKeyEventHandler(j, this), l_gameKeyEvent)
         if (j.jexc != 0):
             break
         break
@@ -80,7 +80,7 @@ def FormInputProcessor__m_keyReleasedByDevice_3__pOII(mut j: JS, var this: Int64
         var l_input: Int64 = jm_getInstanceById_1__hI(j, FormInputProcessor__uget_inputFactory(j, this), l_keyCode)
         if (j.jexc != 0):
             break
-        if jt(j, jm_isEnter_1__hO(j, FormInputProcessor__uget_platformKeyFactory(j, this), l_input)):
+        if jt(j, jm_isEnter_1__hO__xInput(j, FormInputProcessor__uget_platformKeyFactory(j, this), l_input)):
             _ = PreLogUtil__s_put_3__hSOU(j, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_KEY_CODE_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_keyCode), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jgetf_DEVICE_ID_LABEL(j, FormInputProcessor__uget_inputFactory(j, this))), l_deviceId)), this, jgetf_KEY_RELEASED(j, FormInputProcessor__uget_gameInputStrings(j, this)))
             if (j.jexc != 0):
                 break
@@ -88,13 +88,13 @@ def FormInputProcessor__m_keyReleasedByDevice_3__pOII(mut j: JS, var this: Int64
             if (j.jexc != 0):
                 break
             var l_gameKeyEventSourceInterface: Int64 = l_canvas
-            var l_gameKeyEvent: Int64 = jm_getInstanceForInput_2__hOO(j, FormInputProcessor__uget_gameKeyEventFactory(j, this), l_gameKeyEventSourceInterface, l_gameKey)
+            var l_gameKeyEvent: Int64 = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(j, FormInputProcessor__uget_gameKeyEventFactory(j, this), l_gameKeyEventSourceInterface, l_gameKey)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, FormInputProcessor__uget_upGameKeyEventHandler(j, this), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, FormInputProcessor__uget_upGameKeyEventHandler(j, this), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, jm_getInstanceForDevice_1__hI(j, FormInputProcessor__uget_upGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, jm_getInstanceForDevice_1__hI(j, FormInputProcessor__uget_upGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
         break

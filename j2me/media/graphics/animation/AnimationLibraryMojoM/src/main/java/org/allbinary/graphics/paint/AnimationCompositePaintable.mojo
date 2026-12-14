@@ -27,13 +27,13 @@ def AnimationCompositePaintable__new_1(mut j: JS, var p_animationInterface: Int6
     return this
 def AnimationCompositePaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paintXY_3__hOII(j, AnimationCompositePaintable__uget_animationInterface(j, this), l_graphics, 0, 0)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, AnimationCompositePaintable__uget_animationInterface(j, this), l_graphics, 0, 0)
     if (j.jexc != 0):
         return 0
     return 0
 def AnimationCompositePaintable__m_paintThreed_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paintThreedXYZ_4__hOIII(j, AnimationCompositePaintable__uget_animationInterface(j, this), l_graphics, 0, 0, 0)
+    _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, AnimationCompositePaintable__uget_animationInterface(j, this), l_graphics, 0, 0, 0)
     if (j.jexc != 0):
         return 0
     return 0

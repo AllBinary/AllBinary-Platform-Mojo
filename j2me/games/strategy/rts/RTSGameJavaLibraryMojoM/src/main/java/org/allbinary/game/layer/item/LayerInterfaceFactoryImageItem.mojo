@@ -38,17 +38,17 @@ def LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(mut j: JS, var this: Int64
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = ABCustomImageItem__m_paintXY_3__hOII(j, this, l_graphics, l_x, l_y)
+    _ = ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     if True:
         var l_index: Int64 = jr_alen(j, LayerInterfaceFactoryImageItem__uget_animationArray(j, this))
-        var jfirst_N75991: Bool = True
+        var jfirst_N76026: Bool = True
         while True:
-            jfirst_N75991 = False
+            jfirst_N76026 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_paintXY_3__hOII(j, jr_aget(j, LayerInterfaceFactoryImageItem__uget_animationArray(j, this), l_index), l_graphics, l_x, l_y)
+            _ = jm_paintXY_3__hOII__xGraphics_int_int(j, jr_aget(j, LayerInterfaceFactoryImageItem__uget_animationArray(j, this), l_index), l_graphics, l_x, l_y)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

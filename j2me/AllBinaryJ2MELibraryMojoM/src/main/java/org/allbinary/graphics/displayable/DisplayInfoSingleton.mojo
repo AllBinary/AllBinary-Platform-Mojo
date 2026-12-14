@@ -306,7 +306,7 @@ def DisplayInfoSingleton__m_add_1__pS(mut j: JS, var this: Int64, var p_reason: 
     _ = jm_delete_2__hII(j, l_stringMaker, 0, jm_length_0(j, l_stringMaker))
     if (j.jexc != 0):
         return 0
-    _ = jm_putF_3__hOOS(j, DisplayInfoSingleton__uget_logUtil(j, this), jm_toStringAppend_1__hO(j, this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(j, this))
+    _ = jm_putF_3__hOOS(j, DisplayInfoSingleton__uget_logUtil(j, this), jm_toStringAppend_1__hO__xStringMaker(j, this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(j, this))
     if (j.jexc != 0):
         return 0
     _ = jm_add_1__hS(j, DisplayInfoSingleton__uget_list(j, this), l_reason)
@@ -484,7 +484,7 @@ def DisplayInfoSingleton__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     var l_stringBuffer: Int64 = StringMaker__new_0(j)
     if (j.jexc != 0):
         return 0
-    return jm_toStringAppend_1__hO(j, this, l_stringBuffer)
+    return jm_toStringAppend_1__hO__xStringMaker(j, this, l_stringBuffer)
 def DisplayInfoSingleton__m_toStringAppend_1__pO(mut j: JS, var this: Int64, var p_stringBuffer: Int64) -> Int64:
     var l_stringBuffer: Int64 = p_stringBuffer
     _ = jm_append_1__hS(j, l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(j, this))

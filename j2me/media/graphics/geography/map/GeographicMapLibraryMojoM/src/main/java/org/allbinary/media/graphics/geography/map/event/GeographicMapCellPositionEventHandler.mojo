@@ -40,8 +40,8 @@ def GeographicMapCellPositionEventHandler__new_0(mut j: JS) -> Int64:
     return this
 def GeographicMapCellPositionEventHandler__m_addListener_1__pO(mut j: JS, var this: Int64, var p_miniMapLayer: Int64) -> Int64:
     var l_miniMapLayer: Int64 = p_miniMapLayer
-    if jt(j, jnot(j, jm_contains_1__hO(j, GeographicMapCellPositionEventHandler__uget_list(j, this), l_miniMapLayer))):
-        _ = jm_add_1__hO(j, GeographicMapCellPositionEventHandler__uget_list(j, this), l_miniMapLayer)
+    if jt(j, jnot(j, jm_contains_1__hO__xMiniMapLayer(j, GeographicMapCellPositionEventHandler__uget_list(j, this), l_miniMapLayer))):
+        _ = jm_add_1__hO__xMiniMapLayer(j, GeographicMapCellPositionEventHandler__uget_list(j, this), l_miniMapLayer)
         if (j.jexc != 0):
             return 0
     return 0
@@ -55,10 +55,10 @@ def GeographicMapCellPositionEventHandler__m_removeAllListeners_0(mut j: JS, var
     return 0
 def GeographicMapCellPositionEventHandler__m_removeListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, GeographicMapCellPositionEventHandler__uget_list(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, GeographicMapCellPositionEventHandler__uget_list(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_removeListener_1__hO(j, this, l_eventListenerInterface)
+    _ = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -66,16 +66,16 @@ def GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(mut j: JS, var this
     var l_eventObject: Int64 = p_eventObject
     if True:
         var l_index: Int64 = jm_size_0(j, GeographicMapCellPositionEventHandler__uget_list(j, this))
-        var jfirst_N70512: Bool = True
+        var jfirst_N70527: Bool = True
         while True:
-            jfirst_N70512 = False
+            jfirst_N70527 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             while True:
                 var l_miniMapLayer: Int64 = jm_get_1__hI(j, GeographicMapCellPositionEventHandler__uget_list(j, this), l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_onGeographicMapCellPositionEvent_1__hO(j, l_miniMapLayer, l_eventObject)
+                _ = jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(j, l_miniMapLayer, l_eventObject)
                 if (j.jexc != 0):
                     break
                 break
@@ -89,7 +89,7 @@ def GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(mut j: JS, var this
                 break
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_fireEvent_1__hO(j, this, l_eventObject)
+    _ = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(j, this, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0
@@ -98,16 +98,16 @@ def GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(mut j: JS, va
     var l_list: Int64 = GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(j, this)
     if True:
         var l_index: Int64 = jm_size_0(j, GeographicMapCellPositionEventHandler__uget_list(j, this))
-        var jfirst_N70951: Bool = True
+        var jfirst_N70966: Bool = True
         while True:
-            jfirst_N70951 = False
+            jfirst_N70966 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             while True:
                 var l_miniMapLayer: Int64 = jm_get_1__hI(j, GeographicMapCellPositionEventHandler__uget_list(j, this), l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_onRemoveGeographicMapCellPositionEvent_1__hO(j, l_miniMapLayer, l_eventObject)
+                _ = jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(j, l_miniMapLayer, l_eventObject)
                 if (j.jexc != 0):
                     break
                 break
@@ -128,11 +128,11 @@ def GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(mut j: JS, va
         return 0
     if True:
         var l_index_d1: Int64 = 0
-        var jfirst_N71359: Bool = True
+        var jfirst_N71374: Bool = True
         while True:
-            if (not jfirst_N71359):
+            if (not jfirst_N71374):
                 l_index_d1 = ji(j, (l_index_d1 + 1))
-            jfirst_N71359 = False
+            jfirst_N71374 = False
             if (not (l_index_d1 < l_size)):
                 break
             while True:
@@ -140,7 +140,7 @@ def GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(mut j: JS, va
                 if (j.jexc != 0):
                     break
                 l_geographicMapCellPositionEventListenerInterface = (l_eventListenerInterface)
-                _ = jm_onRemoveGeographicMapCellPositionEvent_1__hO(j, l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+                _ = jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(j, l_geographicMapCellPositionEventListenerInterface, l_eventObject)
                 if (j.jexc != 0):
                     break
                 break
@@ -159,7 +159,7 @@ def GeographicMapCellPositionEventHandler__m_process_2__pOO(mut j: JS, var this:
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_geographicMapCellPositionEventListenerInterface: Int64 = (l_eventListenerInterface)
-    _ = jm_onGeographicMapCellPositionEvent_1__hO(j, l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+    _ = jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(j, l_geographicMapCellPositionEventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

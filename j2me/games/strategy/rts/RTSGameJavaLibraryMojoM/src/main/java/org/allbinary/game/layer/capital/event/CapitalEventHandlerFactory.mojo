@@ -17,11 +17,11 @@ def CapitalEventHandlerFactory__clinit(mut j: JS) -> Int64:
     j.CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(j, 10)
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, CapitalEventHandlerFactory__sget_capitalEventHandlerArray(j)) - 1))
-        var jfirst_N67645: Bool = True
+        var jfirst_N68855: Bool = True
         while True:
-            if (not jfirst_N67645):
+            if (not jfirst_N68855):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N67645 = False
+            jfirst_N68855 = False
             if (not (l_index >= 0)):
                 break
             _ = jr_aset(j, CapitalEventHandlerFactory__sget_capitalEventHandlerArray(j), l_index, CapitalEventHandler__new_0(j))
@@ -55,11 +55,11 @@ def CapitalEventHandlerFactory__s_removeAll_0(mut j: JS) -> Int64:
     _ = CapitalEventHandlerFactory__clinit(j)
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, CapitalEventHandlerFactory__sget_capitalEventHandlerArray(j)) - 1))
-        var jfirst_N67944: Bool = True
+        var jfirst_N69154: Bool = True
         while True:
-            if (not jfirst_N67944):
+            if (not jfirst_N69154):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N67944 = False
+            jfirst_N69154 = False
             if (not (l_index >= 0)):
                 break
             _ = jm_removeAllListeners_0(j, jr_aget(j, CapitalEventHandlerFactory__sget_capitalEventHandlerArray(j), l_index))

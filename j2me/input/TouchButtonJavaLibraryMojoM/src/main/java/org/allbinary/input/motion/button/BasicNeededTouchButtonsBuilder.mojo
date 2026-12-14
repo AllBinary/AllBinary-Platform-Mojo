@@ -57,16 +57,16 @@ def BasicNeededTouchButtonsBuilder__m_getList_0(mut j: JS, var this: Int64) -> I
         var l_RIGHT: Int64 = TouchButton__new_7(j, jgetf_RIGHT(j, BasicTouchInputFactory__s_getInstance_0(j)), l_animationInterface, l_animationInterface, jgetf_NORMAL_BUTTON(j, l_commonButtons), jgetf_BOTTOM_RIGHT(j, l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(j, l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(j, l_touchButtonLocationHelper))
         if (j.jexc != 0):
             break
-        _ = jm_add_1__hO(j, l_list, l_UP)
+        _ = jm_add_1__hO__xTouchButton(j, l_list, l_UP)
         if (j.jexc != 0):
             break
-        _ = jm_add_1__hO(j, l_list, l_DOWN)
+        _ = jm_add_1__hO__xTouchButton(j, l_list, l_DOWN)
         if (j.jexc != 0):
             break
-        _ = jm_add_1__hO(j, l_list, l_LEFT)
+        _ = jm_add_1__hO__xTouchButton(j, l_list, l_LEFT)
         if (j.jexc != 0):
             break
-        _ = jm_add_1__hO(j, l_list, l_RIGHT)
+        _ = jm_add_1__hO__xTouchButton(j, l_list, l_RIGHT)
         if (j.jexc != 0):
             break
         return l_list

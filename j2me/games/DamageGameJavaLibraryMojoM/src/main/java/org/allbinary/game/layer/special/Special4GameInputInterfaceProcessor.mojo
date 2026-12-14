@@ -26,7 +26,7 @@ def Special4GameInputInterfaceProcessor__new_1(mut j: JS, var p_collidableDestro
 def Special4GameInputInterfaceProcessor__m_processEvent_2__pOO(mut j: JS, var this: Int64, var p_allbinaryLayerManager: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_allbinaryLayerManager: Int64 = p_allbinaryLayerManager
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = jm_special4_2__hOO(j, Special4GameInputInterfaceProcessor__uget_specialGameInputInterface(j, this), l_allbinaryLayerManager, l_gameKeyEvent)
+    _ = jm_special4_2__hOO__xAllBinaryLayerManager_GameKeyEvent(j, Special4GameInputInterfaceProcessor__uget_specialGameInputInterface(j, this), l_allbinaryLayerManager, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     return 0

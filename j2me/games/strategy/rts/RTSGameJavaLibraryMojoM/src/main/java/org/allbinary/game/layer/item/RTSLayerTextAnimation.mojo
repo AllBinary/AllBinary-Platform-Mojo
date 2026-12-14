@@ -49,10 +49,10 @@ def RTSLayerTextAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_g
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = jm_process_1__hO(j, RTSLayerTextAnimation__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, RTSLayerTextAnimation__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = Animation__m_paintXY_3__hOII(j, this, l_graphics, l_x, l_y)
+    _ = Animation__m_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     var l_adjustedCostY: Int64 = ji(j, (jm_getHeight_0(j, RTSLayerTextAnimation__uget_image(j, this)) - RTSLayerTextAnimation__uget_fontHeight(j, this)))

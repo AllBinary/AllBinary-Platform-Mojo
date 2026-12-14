@@ -38,7 +38,7 @@ def LastDisplayChangeEventHandler__m_process_2__pOO(mut j: JS, var this: Int64, 
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_displayChangeEventListener: Int64 = (l_eventListenerInterface)
-    _ = jm_onDisplayChangeEvent_1__hO(j, l_displayChangeEventListener, l_eventObject)
+    _ = jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(j, l_displayChangeEventListener, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

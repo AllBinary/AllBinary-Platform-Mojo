@@ -81,7 +81,7 @@ def PlayerGameNotificationHud__new_4(mut j: JS, var p_location: Int64, var p_dir
 def PlayerGameNotificationHud__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     while True:
-        _ = GameNotificationHud__m_updateMeasurement_1__hO(j, this, l_graphics)
+        _ = GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
         if (j.jexc != 0):
             break
         var l_font: Int64 = jm_getFont_0(j, l_graphics)
@@ -136,14 +136,14 @@ def PlayerGameNotificationHud__m_add_4__pSOOO(mut j: JS, var this: Int64, var p_
             _ = jm_putF_3__hSOS(j, PlayerGameNotificationHud__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION(j, this)), l_string)), this, jgetf_ADD(j, PlayerGameNotificationHud__uget_commonStrings(j, this)))
             if (j.jexc != 0):
                 return 0
-        _ = jm_add_3__hSOO(j, PlayerGameNotificationHud__uget_permanentGameNotification(j, this), l_string, l_seconds, l_basicColor)
+        _ = jm_add_3__hSOO__xString_Integer_BasicColor(j, PlayerGameNotificationHud__uget_permanentGameNotification(j, this), l_string, l_seconds, l_basicColor)
         if (j.jexc != 0):
             return 0
         _ = jm_setSize_1__hI(j, PlayerGameNotificationHud__uget_circularIndexUtil(j, this), jm_getSize_0(j, PlayerGameNotificationHud__uget_permanentGameNotification(j, this)))
         if (j.jexc != 0):
             return 0
     else:
-        _ = jm_add_3__hSOO(j, PlayerGameNotificationHud__uget_gameNotification(j, this), l_string, l_seconds, l_basicColor)
+        _ = jm_add_3__hSOO__xString_Integer_BasicColor(j, PlayerGameNotificationHud__uget_gameNotification(j, this), l_string, l_seconds, l_basicColor)
         if (j.jexc != 0):
             return 0
     return 0
@@ -192,7 +192,7 @@ def PlayerGameNotificationHud__m_setAndRemoveProcess_0(mut j: JS, var this: Int6
     if (l_iTime == 0):
         l_iTime = 500
     _ = jsetf_delay(j, PlayerGameNotificationHud__uget_timeDelayHelper(j, this), l_iTime)
-    _ = jm_setBasicColorP_1__hO(j, this, jm_removeAt_1__hI(j, jgetf_colorList(j, PlayerGameNotificationHud__uget_gameNotification(j, this)), 0))
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, jm_removeAt_1__hI(j, jgetf_colorList(j, PlayerGameNotificationHud__uget_gameNotification(j, this)), 0))
     if (j.jexc != 0):
         return 0
     return 0
@@ -224,7 +224,7 @@ def PlayerGameNotificationHud__m_setNextUnremoveableProcess_0(mut j: JS, var thi
     _ = jsetf_delay(j, PlayerGameNotificationHud__uget_timeDelayHelper(j, this), ji(j, (jm_intValue_0(j, l_time) * 1000)))
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, this, jr_aget(j, jgetf_objectArray(j, jgetf_colorList(j, PlayerGameNotificationHud__uget_permanentGameNotification(j, this))), l_index))
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, jr_aget(j, jgetf_objectArray(j, jgetf_colorList(j, PlayerGameNotificationHud__uget_permanentGameNotification(j, this))), l_index))
     if (j.jexc != 0):
         return 0
     _ = jm_next_0(j, PlayerGameNotificationHud__uget_circularIndexUtil(j, this))
@@ -241,10 +241,10 @@ def PlayerGameNotificationHud__m_clear_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def PlayerGameNotificationHud__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, PlayerGameNotificationHud__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, PlayerGameNotificationHud__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = GameNotificationHud__m_paintString_2__hOS(j, this, l_graphics, PlayerGameNotificationHud__uget_string(j, this))
+    _ = GameNotificationHud__m_paintString_2__hOS__xGraphics_String(j, this, l_graphics, PlayerGameNotificationHud__uget_string(j, this))
     if (j.jexc != 0):
         return 0
     return 0

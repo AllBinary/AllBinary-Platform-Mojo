@@ -52,7 +52,7 @@ def ThreadObjectUtil__m_waitObject_1__pO(mut j: JS, var this: Int64, var p_anyTy
 def ThreadObjectUtil__m_waitObjectFor_2__pOL(mut j: JS, var this: Int64, var p_anyType: Int64, var p_delay: Int64) -> Int64:
     var l_anyType: Int64 = p_anyType
     var l_delay: Int64 = p_delay
-    _ = jm_waitFor_2__hOL(j, TsUtil__s_getInstance_0(j), l_anyType, l_delay)
+    _ = jm_waitFor_2__hOL__xAny_long(j, TsUtil__s_getInstance_0(j), l_anyType, l_delay)
     if (j.jexc != 0):
         return 0
     return 0

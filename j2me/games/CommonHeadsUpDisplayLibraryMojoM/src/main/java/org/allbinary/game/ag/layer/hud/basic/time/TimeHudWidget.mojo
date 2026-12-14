@@ -60,10 +60,10 @@ def TimeHudWidget__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_g
     _ = TimeHudWidget__uset_updateMaxWidth(j, this, ji(j, (jm_getSize_0(j, l_font) * 5)))
     if (j.jexc != 0):
         return 0
-    _ = TimeHudWidget__uset_offset(j, this, ji(j, (jm_stringWidth_1__hS(j, l_font, TimeHudWidget__uget_TIME_STRING(j, this)) + MyFontProcessor__s_defaultStringWidth_2__hOI(j, l_font, 3))))
+    _ = TimeHudWidget__uset_offset(j, this, ji(j, (jm_stringWidth_1__hS(j, l_font, TimeHudWidget__uget_TIME_STRING(j, this)) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(j, l_font, 3))))
     if (j.jexc != 0):
         return 0
-    _ = BasicHud__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = BasicHud__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

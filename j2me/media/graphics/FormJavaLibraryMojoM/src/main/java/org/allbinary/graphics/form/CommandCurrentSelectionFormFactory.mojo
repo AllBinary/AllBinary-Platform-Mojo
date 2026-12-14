@@ -35,7 +35,7 @@ def CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(mut j: JS, va
         var l_scrollSelectionForm: Int64 = CommandCurrentSelectionForm__new_6(j, l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor)
         if (j.jexc != 0):
             return 0
-        _ = jm_init_2__hOO(j, l_scrollSelectionForm, l_rectangle, l_formType)
+        _ = jm_init_2__hOO__xRectangle_FormType(j, l_scrollSelectionForm, l_rectangle, l_formType)
         if (j.jexc != 0):
             return 0
         return l_scrollSelectionForm

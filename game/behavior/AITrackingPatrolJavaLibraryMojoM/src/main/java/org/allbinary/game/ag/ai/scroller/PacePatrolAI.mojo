@@ -89,11 +89,11 @@ def PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(mut j: JS, var this: 
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N79276: Bool = True
+        var jfirst_N79412: Bool = True
         while True:
-            if (not jfirst_N79276):
+            if (not jfirst_N79412):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N79276 = False
+            jfirst_N79412 = False
             if (not (l_index < l_size)):
                 break
             l_lastTrackingEvent = jm_get_1__hI(j, PacePatrolAI__uget_trackingList(j, this), 0)
@@ -145,7 +145,7 @@ def PacePatrolAI__m_onMovement_1__pO(mut j: JS, var this: Int64, var p_trackingE
     _ = jm_clear_0(j, PacePatrolAI__uget_trackingList(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_add_1__hO(j, PacePatrolAI__uget_trackingList(j, this), l_trackingEvent)
+    _ = jm_add_1__hO__xTrackingEvent(j, PacePatrolAI__uget_trackingList(j, this), l_trackingEvent)
     if (j.jexc != 0):
         return 0
     return 0

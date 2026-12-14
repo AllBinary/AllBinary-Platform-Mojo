@@ -50,7 +50,7 @@ def UnitRTSFormInput__new_1(mut j: JS, var p_groupInterface: Int64) -> Int64:
     return this
 def UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, var p_allBinaryGameLayerManager: Int64) -> Int64:
     var l_allBinaryGameLayerManager: Int64 = p_allBinaryGameLayerManager
-    _ = RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(j, this, l_allBinaryGameLayerManager)
+    _ = RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, this, l_allBinaryGameLayerManager)
     if (j.jexc != 0):
         return 0
     var l_geographicMapCompositeInterface: Int64 = l_allBinaryGameLayerManager
@@ -70,7 +70,7 @@ def UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(mut j: JS, var this: Int64
     var l_layerManager: Int64 = p_layerManager
     var l_item: Int64 = p_item
     var l_itemIndex: Int64 = p_itemIndex
-    _ = RTSFormInput__m_process_1__hO(j, this, l_layerManager)
+    _ = RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(j, this, l_layerManager)
     if (j.jexc != 0):
         return 0
     var l_associatedRtsLayer2: Int64 = l_associatedRtsLayer
@@ -85,7 +85,7 @@ def UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(mut j: JS, var this: Int64
     if (j.jexc != 0):
         return 0
     if (jr_aget(j, UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_itemIndex) == CollidableDestroyableDamageableLayer__s_getNullInstance_0(j)):
-        _ = jr_aset(j, UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_itemIndex, jm_getInstance_3__hOOO(j, this, l_layerManager, l_item, l_geographicMapCellPosition))
+        _ = jr_aset(j, UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_itemIndex, jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(j, this, l_layerManager, l_item, l_geographicMapCellPosition))
         if (j.jexc != 0):
             return 0
     else:
@@ -102,7 +102,7 @@ def UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(mut j: JS, var this: Int64
         var l_geographicMapInterface: Int64 = jr_aget(j, jm_getGeographicMapInterface_0(j, l_geographicMapCompositeInterface), 0)
         if (j.jexc != 0):
             return 0
-        _ = jm_update_1__hO(j, jgetf_geographicMapCellPositionAreaBase(j, l_positionedLayer), l_geographicMapInterface)
+        _ = jm_update_1__hO__xBasicGeographicMap(j, jgetf_geographicMapCellPositionAreaBase(j, l_positionedLayer), l_geographicMapInterface)
         if (j.jexc != 0):
             return 0
     var l_cellPoint: Int64 = jm_getMidPoint_0(j, l_geographicMapCellPosition)
@@ -114,7 +114,7 @@ def UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(mut j: JS, var this: Int64
     _ = jm_setPosition_3__hIII(j, l_rtsLayer, ji(j, (jm_getX_0(j, l_cellPoint) - jm_getHalfWidth_0(j, l_rtsLayer))), ji(j, (jm_getY_0(j, l_cellPoint) - jm_getHalfHeight_0(j, l_rtsLayer))), jm_getZP_0(j, l_rtsLayer))
     if (j.jexc != 0):
         return 0
-    _ = jm_attemptBuild_5__hOOOOI(j, this, l_associatedRtsLayer2, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
+    _ = jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(j, this, l_associatedRtsLayer2, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
     if (j.jexc != 0):
         return 0
     return 0
@@ -155,7 +155,7 @@ def UnitRTSFormInput__m_attemptBuild_5__pOOOOI(mut j: JS, var this: Int64, var p
     if (j.jexc != 0):
         return 0
     if (l_cost <= jm_getTotalMoney_0(j, l_capital)):
-        _ = jm_construct_1__hO(j, l_layerInterface, l_rtsPlayerLayerInterface)
+        _ = jm_construct_1__hO__xRTSPlayerLayerInterface(j, l_layerInterface, l_rtsPlayerLayerInterface)
         if (j.jexc != 0):
             return 0
         _ = jr_aset(j, UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_itemIndex, CollidableDestroyableDamageableLayer__s_getNullInstance_0(j))
@@ -167,17 +167,17 @@ def UnitRTSFormInput__m_attemptBuild_5__pOOOOI(mut j: JS, var this: Int64, var p
         _ = jm_removeMoney_1__hI(j, l_capital, l_cost)
         if (j.jexc != 0):
             return 0
-        _ = jm_set_2__hOO(j, AssignWaypointsUtil__s_getInstance_0(j), l_layerInterface, l_associatedRtsLayer)
+        _ = jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(j, AssignWaypointsUtil__s_getInstance_0(j), l_layerInterface, l_associatedRtsLayer)
         if (j.jexc != 0):
             return 0
-        _ = jm_appendAt_2__hOI(j, l_layerManager, l_layerInterface, PlayersSingletonFactory__sget_total(j))
+        _ = jm_appendAt_2__hOI__xRTSLayer_int(j, l_layerManager, l_layerInterface, PlayersSingletonFactory__sget_total(j))
         if (j.jexc != 0):
             return 0
         var l_advancedRTSPlayerLayerInterface: Int64 = l_rtsPlayerLayerInterface
         var l_advancedPlayerOwnedRTSLayers: Int64 = jm_getAdvancedPlayerOwnedRTSLayers_0(j, l_advancedRTSPlayerLayerInterface)
         if (j.jexc != 0):
             return 0
-        _ = jm_addUnit_1__hO(j, l_advancedPlayerOwnedRTSLayers, l_layerInterface)
+        _ = jm_addUnit_1__hO__xRTSLayer(j, l_advancedPlayerOwnedRTSLayers, l_layerInterface)
         if (j.jexc != 0):
             return 0
         if jt(j, jnot(j, jm_implmentsArtificialIntelligenceCompositeInterface_0(j, l_rtsPlayerLayerInterface))):

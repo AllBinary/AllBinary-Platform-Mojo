@@ -49,11 +49,11 @@ def FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N69844: Bool = True
+        var jfirst_N69859: Bool = True
         while True:
-            if (not jfirst_N69844):
+            if (not jfirst_N69859):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N69844 = False
+            jfirst_N69859 = False
             if (not (l_index < l_size)):
                 break
             var l_featureInterface: Int64 = jr_aget(j, jgetf_objectArray(j, l_featureReleaseList), l_index)
@@ -64,7 +64,7 @@ def FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2
                 if (j.jexc != 0):
                     break
                 if (l_list != jm_getImmutableInstance_0(j, FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(j, this))):
-                    return jm_duplicate_2__hOO(j, this, l_list, l_layer)
+                    return jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(j, this, l_list, l_layer)
     if (j.jexc != 0):
         return 0
     _ = jthrow(j, Exception__new_1(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Not available for current feature selection or Resource: ")), l_resource))))
@@ -85,17 +85,17 @@ def FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(mut j: JS, v
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70436: Bool = True
+        var jfirst_N70451: Bool = True
         while True:
-            if (not jfirst_N70436):
+            if (not jfirst_N70451):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70436 = False
+            jfirst_N70451 = False
             if (not (l_index < l_size)):
                 break
             var l_relativeRelationship: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_add_1__hO(j, l_newList, RelativeLayerRelationship__new_3(j, l_layer, jm_createXY_2__hII(j, l_pointFactory, jm_getX_0(j, l_relativeRelationship), jm_getY_0(j, l_relativeRelationship)), jm_getImmutableInstance_0(j, BasicArrayListUtil__s_getInstance_0(j))))
+            _ = jm_add_1__hO__xRelativeLayerRelationship(j, l_newList, RelativeLayerRelationship__new_3(j, l_layer, jm_createXY_2__hII(j, l_pointFactory, jm_getX_0(j, l_relativeRelationship), jm_getY_0(j, l_relativeRelationship)), jm_getImmutableInstance_0(j, BasicArrayListUtil__s_getInstance_0(j))))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

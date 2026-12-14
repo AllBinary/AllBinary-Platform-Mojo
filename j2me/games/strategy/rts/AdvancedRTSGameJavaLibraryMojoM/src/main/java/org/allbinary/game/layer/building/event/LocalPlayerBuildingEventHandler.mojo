@@ -38,7 +38,7 @@ def LocalPlayerBuildingEventHandler__m_process_2__pOO(mut j: JS, var this: Int64
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_buildingEventListenerInterface: Int64 = (l_eventListenerInterface)
-    _ = jm_onBuildingEvent_1__hO(j, l_buildingEventListenerInterface, l_eventObject)
+    _ = jm_onBuildingEvent_1__hO__xRTSLayerEvent(j, l_buildingEventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

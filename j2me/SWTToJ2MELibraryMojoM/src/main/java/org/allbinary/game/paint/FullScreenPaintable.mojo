@@ -55,7 +55,7 @@ def FullScreenPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, v
     return 0
 def FullScreenPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, FullScreenPaintable__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, FullScreenPaintable__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     var l_halfWidth: Int64 = jm_getLastHalfWidth_0(j, FullScreenPaintable__uget_displayInfo(j, this))

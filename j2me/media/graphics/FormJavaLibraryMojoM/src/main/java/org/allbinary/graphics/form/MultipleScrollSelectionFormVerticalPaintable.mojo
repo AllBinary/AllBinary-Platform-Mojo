@@ -31,5 +31,5 @@ def MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(mut j: JS, v
     var l_item: Int64 = p_item
     var l_dx: Int64 = p_dx
     var l_dy: Int64 = p_dy
-    return jm_paintVertical_5__hOIOII(j, MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(j, this), l_graphics, l_index, l_item, l_dx, l_dy)
+    return jm_paintVertical_5__hOIOII__xGraphics_int_ABCustomItem_int_int(j, MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(j, this), l_graphics, l_index, l_item, l_dx, l_dy)
 

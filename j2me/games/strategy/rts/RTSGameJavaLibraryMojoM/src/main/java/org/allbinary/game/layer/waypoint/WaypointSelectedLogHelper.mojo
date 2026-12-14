@@ -108,7 +108,7 @@ def WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO(mut j: JS, 
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " Waypoints: "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_list))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xBasicArrayList(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_list))
     if (j.jexc != 0):
         return 0
     _ = jm_putF_3__hSOS(j, WaypointSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jr_str(j, "selected: onWaypointEvent"))
@@ -172,7 +172,7 @@ def WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO(mut j: JS, var thi
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " Waypoints: "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_list))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xBasicArrayList(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_list))
     if (j.jexc != 0):
         return 0
     _ = jm_putF_3__hSOS(j, WaypointSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jr_str(j, "selected: insertWaypoint"))
@@ -203,7 +203,7 @@ def WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO(mu
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " -> "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_pathsList))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xBasicArrayList(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_pathsList))
     if (j.jexc != 0):
         return 0
     _ = jm_putF_3__hSOS(j, WaypointSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jr_str(j, "selected: setRandomGeographicMapCellHistory"))
@@ -234,7 +234,7 @@ def WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO
     var l_existingCurrentPathGeographicMapCellPosition: Int64 = p_existingCurrentPathGeographicMapCellPosition
     var l_currentPathGeographicMapCellPosition: Int64 = p_currentPathGeographicMapCellPosition
     if (l_existingCurrentPathGeographicMapCellPosition == 0):
-        _ = jm_putF_3__hSOS(j, WaypointSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_getName_0(j, l_associatedAdvancedRTSGameLayer)), jr_str(j, " currentPathGeographicMapCellPosition: ")), jm_toString_1__hO(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_currentPathGeographicMapCellPosition))), this, jr_str(j, "setCurrentPathGeographicMapCellPosition"))
+        _ = jm_putF_3__hSOS(j, WaypointSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_getName_0(j, l_associatedAdvancedRTSGameLayer)), jr_str(j, " currentPathGeographicMapCellPosition: ")), jm_toString_1__hO__xGeographicMapCellPosition(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_currentPathGeographicMapCellPosition))), this, jr_str(j, "setCurrentPathGeographicMapCellPosition"))
         if (j.jexc != 0):
             return 0
     return 0
@@ -243,7 +243,7 @@ def WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3
     var l_existingNextUnvisitedPathGeographicMapCellPosition: Int64 = p_existingNextUnvisitedPathGeographicMapCellPosition
     var l_nextUnvisitedPathGeographicMapCellPosition: Int64 = p_nextUnvisitedPathGeographicMapCellPosition
     if (l_existingNextUnvisitedPathGeographicMapCellPosition != l_nextUnvisitedPathGeographicMapCellPosition):
-        _ = jm_putF_3__hSOS(j, WaypointSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_getName_0(j, l_associatedAdvancedRTSGameLayer)), jr_str(j, " nextUnvisitedPathGeographicMapCellPosition: ")), jm_toString_1__hO(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_str(j, "setNextUnvisitedPathGeographicMapCellPosition"))
+        _ = jm_putF_3__hSOS(j, WaypointSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_getName_0(j, l_associatedAdvancedRTSGameLayer)), jr_str(j, " nextUnvisitedPathGeographicMapCellPosition: ")), jm_toString_1__hO__xGeographicMapCellPosition(j, WaypointSelectedLogHelper__uget_stringUtil(j, this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_str(j, "setNextUnvisitedPathGeographicMapCellPosition"))
         if (j.jexc != 0):
             return 0
     return 0

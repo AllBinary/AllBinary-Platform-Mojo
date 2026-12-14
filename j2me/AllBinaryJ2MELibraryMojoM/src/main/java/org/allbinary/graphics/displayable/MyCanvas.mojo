@@ -81,23 +81,23 @@ def MyCanvas__m_getCommandStack_0(mut j: JS, var this: Int64) -> Int64:
     return MyCanvas__uget_commandStack(j, this)
 def MyCanvas__m_isCommand_1__pO(mut j: JS, var this: Int64, var p_command: Int64) -> Int64:
     var l_command: Int64 = p_command
-    return jm_contains_1__hO(j, MyCanvas__uget_commandStack(j, this), l_command)
+    return jm_contains_1__hO__xCommand(j, MyCanvas__uget_commandStack(j, this), l_command)
 def MyCanvas__m_addCommand_1__pO(mut j: JS, var this: Int64, var p_command: Int64) -> Int64:
     var l_command: Int64 = p_command
-    if jt(j, jnot(j, jm_contains_1__hO(j, MyCanvas__uget_commandStack(j, this), l_command))):
-        _ = jm_push_1__hO(j, MyCanvas__uget_commandStack(j, this), l_command)
+    if jt(j, jnot(j, jm_contains_1__hO__xCommand(j, MyCanvas__uget_commandStack(j, this), l_command))):
+        _ = jm_push_1__hO__xCommand(j, MyCanvas__uget_commandStack(j, this), l_command)
         if (j.jexc != 0):
             return 0
-        _ = Canvas__m_addCommand_1__hO(j, this, l_command)
+        _ = Canvas__m_addCommand_1__hO__xCommand(j, this, l_command)
         if (j.jexc != 0):
             return 0
     return 0
 def MyCanvas__m_removeCommand_1__pO(mut j: JS, var this: Int64, var p_command: Int64) -> Int64:
     var l_command: Int64 = p_command
-    _ = jm_removeElement_1__hO(j, MyCanvas__uget_commandStack(j, this), l_command)
+    _ = jm_removeElement_1__hO__xCommand(j, MyCanvas__uget_commandStack(j, this), l_command)
     if (j.jexc != 0):
         return 0
-    _ = Canvas__m_removeCommand_1__hO(j, this, l_command)
+    _ = Canvas__m_removeCommand_1__hO__xCommand(j, this, l_command)
     if (j.jexc != 0):
         return 0
     return 0
@@ -107,14 +107,14 @@ def MyCanvas__m_removeAllCommands_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N80596: Bool = True
+        var jfirst_N80708: Bool = True
         while True:
-            if (not jfirst_N80596):
+            if (not jfirst_N80708):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N80596 = False
+            jfirst_N80708 = False
             if (not (l_index < l_size)):
                 break
-            _ = Canvas__m_removeCommand_1__hO(j, this, jm_pop_0(j, MyCanvas__uget_commandStack(j, this)))
+            _ = Canvas__m_removeCommand_1__hO__xCommand(j, this, jm_pop_0(j, MyCanvas__uget_commandStack(j, this)))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -122,7 +122,7 @@ def MyCanvas__m_removeAllCommands_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def MyCanvas__m_setCommandListener_1__pO(mut j: JS, var this: Int64, var p_l: Int64) -> Int64:
     var l_l: Int64 = p_l
-    _ = Canvas__m_setCommandListener_1__hO(j, this, l_l)
+    _ = Canvas__m_setCommandListener_1__hO__xCommandListener(j, this, l_l)
     if (j.jexc != 0):
         return 0
     _ = MyCanvas__uset_commandListener(j, this, l_l)

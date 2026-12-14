@@ -84,7 +84,7 @@ def SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(mut j
     return 0
 def SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(mut j: JS, var this: Int64, var p_rtsLayer: Int64) -> Int64:
     var l_rtsLayer: Int64 = p_rtsLayer
-    if jt(j, jm_contains_1__hO(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_rtsLayer)):
+    if jt(j, jm_contains_1__hO__xRTSLayer(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_rtsLayer)):
         return 1
     else:
         return 0
@@ -93,11 +93,11 @@ def SelectedRTSLayersPlayerGameInput__m_upgrade_0(mut j: JS, var this: Int64) ->
     var l_anyChanged: Int64 = 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this)) - 1))
-        var jfirst_N90781: Bool = True
+        var jfirst_N90874: Bool = True
         while True:
-            if (not jfirst_N90781):
+            if (not jfirst_N90874):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N90781 = False
+            jfirst_N90874 = False
             if (not (l_index >= 0)):
                 break
             var l_rtsLayer: Int64 = jm_get_1__hI(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_index)
@@ -147,9 +147,9 @@ def SelectedRTSLayersPlayerGameInput__m_downgrade_0(mut j: JS, var this: Int64) 
     var l_anyChanged: Int64 = 0
     if True:
         var l_index: Int64 = jm_size_0(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this))
-        var jfirst_N91596: Bool = True
+        var jfirst_N91689: Bool = True
         while True:
-            jfirst_N91596 = False
+            jfirst_N91689 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             var l_rtsLayer: Int64 = jm_get_1__hI(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_index)
@@ -213,11 +213,11 @@ def SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(mut j: JS, var this: 
         var l_key: Int64 = 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N92598: Bool = True
+            var jfirst_N92691: Bool = True
             while True:
-                if (not jfirst_N92598):
+                if (not jfirst_N92691):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N92598 = False
+                jfirst_N92691 = False
                 if (not (l_index < l_size)):
                     break
                 var l_gameKeyEvent: Int64 = jm_get_1__hI(j, SelectedRTSLayersPlayerGameInput__uget_list(j, this), l_index)
@@ -264,8 +264,8 @@ def SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(mut j: JS, var
         if (j.jexc != 0):
             return 0
     else:
-        if jt(j, jnot(j, jm_contains_1__hO(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_selectedLayer))):
-            _ = jm_add_1__hO(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_selectedLayer)
+        if jt(j, jnot(j, jm_contains_1__hO__xRTSLayer(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_selectedLayer))):
+            _ = jm_add_1__hO__xRTSLayer(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_selectedLayer)
             if (j.jexc != 0):
                 return 0
     _ = SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(j, this, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this))
@@ -288,7 +288,7 @@ def SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(mut j: JS, var
     _ = SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(j, this, jm_getImmutableInstance_0(j, BasicArrayListUtil__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_visit_1__hO(j, SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(j, this), l_selectedLayer)
+    _ = jm_visit_1__hO__xCollidableDestroyableDamageableLayer(j, SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(j, this), l_selectedLayer)
     if (j.jexc != 0):
         return 0
     _ = jm_deselectAll_0(j, this)
@@ -307,7 +307,7 @@ def SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(mut j: JS, var
         if (j.jexc != 0):
             return 0
     if (l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0(j)):
-        _ = jm_add_1__hO(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_selectedLayer)
+        _ = jm_add_1__hO__xCollidableDestroyableDamageableLayer(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_selectedLayer)
         if (j.jexc != 0):
             return 0
     _ = SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(j, this, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this))
@@ -333,11 +333,11 @@ def SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(mut j: JS, var th
         return 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(j, this)) - 1))
-        var jfirst_N94374: Bool = True
+        var jfirst_N94467: Bool = True
         while True:
-            if (not jfirst_N94374):
+            if (not jfirst_N94467):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N94374 = False
+            jfirst_N94467 = False
             if (not (l_index >= 0)):
                 break
             var l_rtsLayer: Int64 = jm_get_1__hI(j, SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(j, this), l_index)
@@ -364,11 +364,11 @@ def SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(mut j: JS, var 
         return 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(j, this)) - 1))
-        var jfirst_N94746: Bool = True
+        var jfirst_N94839: Bool = True
         while True:
-            if (not jfirst_N94746):
+            if (not jfirst_N94839):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N94746 = False
+            jfirst_N94839 = False
             if (not (l_index >= 0)):
                 break
             var l_rtsLayer: Int64 = jm_get_1__hI(j, SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(j, this), l_index)
@@ -386,11 +386,11 @@ def SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(mut j: JS, var 
 def SelectedRTSLayersPlayerGameInput__m_deselectAll_0(mut j: JS, var this: Int64) -> Int64:
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this)) - 1))
-        var jfirst_N94977: Bool = True
+        var jfirst_N95070: Bool = True
         while True:
-            if (not jfirst_N94977):
+            if (not jfirst_N95070):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N94977 = False
+            jfirst_N95070 = False
             if (not (l_index >= 0)):
                 break
             var l_rtsLayer: Int64 = jm_get_1__hI(j, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(j, this), l_index)

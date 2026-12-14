@@ -62,7 +62,7 @@ def NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(mut j: JS, var
             var l_terrainEvent: Int64 = jm_getNext_1__hO(j, TerrainEventCircularStaticPool__s_getInstance_0(j), NonPlayerTopViewCharacterBehavior__uget_CLIFF(j, this))
             if (j.jexc != 0):
                 return 0
-            _ = jm_fireEvent_1__hO(j, TerrainEventHandler__s_getInstance_1__hO(j, l_layer), l_terrainEvent)
+            _ = jm_fireEvent_1__hO__xTerrainEvent(j, TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(j, l_layer), l_terrainEvent)
             if (j.jexc != 0):
                 return 0
     return 0

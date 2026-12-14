@@ -66,13 +66,13 @@ def GameKeyEventHandler__m_addListenerForPlayer_2__pOI(mut j: JS, var this: Int6
     _ = jm_putF_3__hSOS(j, GameKeyEventHandler__uget_logUtil(j, this), jm_toString_0(j, l_eventListenerInterface), this, jgetf_ADD_LISTENER(j, GameKeyEventHandler__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_addListenerSingleThreaded_1__hO(j, GameKeyEventHandler__uget_pressGameKeyEventHandler(j, this), l_eventListenerInterface)
+    _ = jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(j, GameKeyEventHandler__uget_pressGameKeyEventHandler(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_addListenerSingleThreaded_1__hO(j, jm_getInstanceForPlayer_1__hI(j, GameKeyEventHandler__uget_upGameKeyEventHandler(j, this), l_playerInputId), l_eventListenerInterface)
+    _ = jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(j, jm_getInstanceForPlayer_1__hI(j, GameKeyEventHandler__uget_upGameKeyEventHandler(j, this), l_playerInputId), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_addListenerSingleThreaded_1__hO(j, jm_getInstanceForPlayer_1__hI(j, GameKeyEventHandler__uget_downGameKeyEventHandler(j, this), l_playerInputId), l_eventListenerInterface)
+    _ = jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(j, jm_getInstanceForPlayer_1__hI(j, GameKeyEventHandler__uget_downGameKeyEventHandler(j, this), l_playerInputId), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -81,13 +81,13 @@ def GameKeyEventHandler__m_addListener_1__pO(mut j: JS, var this: Int64, var p_e
     _ = jm_putF_3__hSOS(j, GameKeyEventHandler__uget_logUtil(j, this), jm_toString_0(j, l_eventListenerInterface), this, jgetf_ADD_LISTENER(j, GameKeyEventHandler__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_addListenerSingleThreaded_1__hO(j, GameKeyEventHandler__uget_pressGameKeyEventHandler(j, this), l_eventListenerInterface)
+    _ = jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(j, GameKeyEventHandler__uget_pressGameKeyEventHandler(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_addListenerSingleThreaded_1__hO(j, GameKeyEventHandler__uget_upGameKeyEventHandler(j, this), l_eventListenerInterface)
+    _ = jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(j, GameKeyEventHandler__uget_upGameKeyEventHandler(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_addListenerSingleThreaded_1__hO(j, GameKeyEventHandler__uget_downGameKeyEventHandler(j, this), l_eventListenerInterface)
+    _ = jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(j, GameKeyEventHandler__uget_downGameKeyEventHandler(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -96,13 +96,13 @@ def GameKeyEventHandler__m_removeListener_1__pO(mut j: JS, var this: Int64, var 
     _ = jm_putF_3__hSOS(j, GameKeyEventHandler__uget_logUtil(j, this), jm_toString_0(j, l_eventListenerInterface), this, jgetf_REMOVE_LISTENER(j, GameKeyEventHandler__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_removeListenerSingleThreaded_1__hO(j, GameKeyEventHandler__uget_pressGameKeyEventHandler(j, this), l_eventListenerInterface)
+    _ = jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(j, GameKeyEventHandler__uget_pressGameKeyEventHandler(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_removeListenerSingleThreaded_1__hO(j, GameKeyEventHandler__uget_upGameKeyEventHandler(j, this), l_eventListenerInterface)
+    _ = jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(j, GameKeyEventHandler__uget_upGameKeyEventHandler(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_removeListenerSingleThreaded_1__hO(j, GameKeyEventHandler__uget_downGameKeyEventHandler(j, this), l_eventListenerInterface)
+    _ = jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(j, GameKeyEventHandler__uget_downGameKeyEventHandler(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0

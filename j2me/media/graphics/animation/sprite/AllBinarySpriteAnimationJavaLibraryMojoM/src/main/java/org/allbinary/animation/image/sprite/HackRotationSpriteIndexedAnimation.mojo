@@ -39,7 +39,7 @@ def HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(mut j: JS, var thi
     _ = jm_setFrame_1__hI(j, this, l_frame)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, this, l_g, l_x, l_y)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, this, l_g, l_x, l_y)
     if (j.jexc != 0):
         return 0
     return 0
@@ -50,13 +50,13 @@ def HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(mut j: JS, var this: I
     _ = jm_setPosition_2__hII(j, HackRotationSpriteIndexedAnimation__uget_sprite(j, this), l_x, l_y)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, this, l_g)
+    _ = jm_paint_1__hO__xGraphics(j, this, l_g)
     if (j.jexc != 0):
         return 0
     return 0
 def HackRotationSpriteIndexedAnimation__m_paint_1__pO(mut j: JS, var this: Int64, var p_g: Int64) -> Int64:
     var l_g: Int64 = p_g
-    _ = jm_paint_1__hO(j, HackRotationSpriteIndexedAnimation__uget_sprite(j, this), l_g)
+    _ = jm_paint_1__hO__xGraphics(j, HackRotationSpriteIndexedAnimation__uget_sprite(j, this), l_g)
     if (j.jexc != 0):
         return 0
     return 0

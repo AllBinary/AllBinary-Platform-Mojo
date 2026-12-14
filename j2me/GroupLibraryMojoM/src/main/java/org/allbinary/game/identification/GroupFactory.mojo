@@ -92,7 +92,7 @@ def GroupFactory__m_init_2__pIA(mut j: JS, var this: Int64, var p_groups: Int64,
             l_name = jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, l_stringMaker, l_TEAM), l_size))
             if (j.jexc != 0):
                 break
-        _ = jm_add_1__hO(j, GroupFactory__uget_list(j, this), Group__new_2(j, l_name, jr_i16(j, (ji(j, (l_size + 3))))))
+        _ = jm_add_1__hO__xGroup(j, GroupFactory__uget_list(j, this), Group__new_2(j, l_name, jr_i16(j, (ji(j, (l_size + 3))))))
         if (j.jexc != 0):
             break
         l_size = ji(j, (l_size + 1))

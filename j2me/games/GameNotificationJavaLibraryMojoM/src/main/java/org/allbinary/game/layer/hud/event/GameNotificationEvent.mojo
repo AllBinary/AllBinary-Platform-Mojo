@@ -30,7 +30,7 @@ def GameNotificationEvent__init_5(mut j: JS, var this: Int64, var p_anyType: Int
     if (j.jexc != 0):
         return 0
     _ = GameNotificationEvent__uset_seconds(j, this, l_seconds)
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     _ = GameNotificationEvent__uset_removeable(j, this, l_permanent)

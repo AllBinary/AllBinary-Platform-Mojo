@@ -81,20 +81,20 @@ def ImageModifierUtil__m_setColor_4__pOOIO(mut j: JS, var this: Int64, var p_unu
         var l_index3: Int64 = 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N74799: Bool = True
+            var jfirst_N75051: Bool = True
             while True:
-                if (not jfirst_N74799):
+                if (not jfirst_N75051):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N74799 = False
+                jfirst_N75051 = False
                 if (not (l_index < l_width)):
                     break
                 if True:
                     var l_index2: Int64 = 0
-                    var jfirst_N74807: Bool = True
+                    var jfirst_N75059: Bool = True
                     while True:
-                        if (not jfirst_N74807):
+                        if (not jfirst_N75059):
                             l_index2 = ji(j, (l_index2 + 1))
-                        jfirst_N74807 = False
+                        jfirst_N75059 = False
                         if (not (l_index2 < l_height)):
                             break
                         l_index3 = ji(j, ((ji(j, (l_index2 * jgetf_bytesPerLine(j, l_imageData)))) + (ji(j, (l_index * 4)))))
@@ -129,7 +129,7 @@ def ImageModifierUtil__m_changeColor_4__pOOIO(mut j: JS, var this: Int64, var p_
     var l_basicColor: Int64 = p_basicColor
     if jt(j, jm_isFeature_1__hU(j, ImageModifierUtil__uget_features(j, this), jgetf_OPENGL(j, OpenGLFeatureFactory__s_getInstance_0(j)))):
         if (jm_getType_0(j, l_image) >= OpenGLESImage__sget_TYPE(j)):
-            var l_openGLESImage: Int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(j, l_image)
+            var l_openGLESImage: Int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(j, l_image)
             if (j.jexc != 0):
                 return 0
             _ = jsetf_imageProcessor(j, l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0(j))
@@ -170,11 +170,11 @@ def ImageModifierUtil__m_changeColor_4__pOOIO(mut j: JS, var this: Int64, var p_
         var l_size: Int64 = jr_alen(j, jgetf_data(j, l_imageData))
         if True:
             var l_index: Int64 = 0
-            var jfirst_N76794: Bool = True
+            var jfirst_N77046: Bool = True
             while True:
-                if (not jfirst_N76794):
+                if (not jfirst_N77046):
                     l_index = ji(j, (l_index + 4))
-                jfirst_N76794 = False
+                jfirst_N77046 = False
                 if (not (l_index < l_size)):
                     break
                 l_rx = jishl(j, (jr_aget(j, jgetf_data(j, l_imageData), l_index) & 255), 16)
@@ -208,7 +208,7 @@ def ImageModifierUtil__m_setAlpha_4__pOOII(mut j: JS, var this: Int64, var p_unu
     var l_alphaInt: Int64 = p_alphaInt
     if jt(j, jm_isFeature_1__hU(j, ImageModifierUtil__uget_features(j, this), jgetf_OPENGL(j, OpenGLFeatureFactory__s_getInstance_0(j)))):
         if (jm_getType_0(j, l_image) >= OpenGLESImage__sget_TYPE(j)):
-            var l_openGLESImage: Int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(j, l_image)
+            var l_openGLESImage: Int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(j, l_image)
             if (j.jexc != 0):
                 return 0
             _ = jsetf_imageProcessor(j, l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0(j))
@@ -216,7 +216,7 @@ def ImageModifierUtil__m_setAlpha_4__pOOII(mut j: JS, var this: Int64, var p_unu
                 return 0
             _ = jsetf_alphaf(j, jgetf_openGLESImageProperties(j, l_openGLESImage), jd2f(j, jd(j, (jf(j, (jd2f(j, jl2d(j, l_alphaInt)))) / jf(j, jd(j, 255.0))))))
             return 0
-    _ = jm_setAlphaSWT_2__hOI(j, this, l_image, l_alphaInt)
+    _ = jm_setAlphaSWT_2__hOI__xImage_int(j, this, l_image, l_alphaInt)
     if (j.jexc != 0):
         return 0
     return 0
@@ -249,17 +249,17 @@ def ImageModifierUtil__m_getImageArray_1__pA(mut j: JS, var this: Int64, var p_o
         var l_originalImage: Int64 = 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N78557: Bool = True
+            var jfirst_N78809: Bool = True
             while True:
-                if (not jfirst_N78557):
+                if (not jfirst_N78809):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N78557 = False
+                jfirst_N78809 = False
                 if (not (l_index < l_size)):
                     break
                 l_originalImage = jr_aget(j, l_originalImageArray, l_index)
                 if (j.jexc != 0):
                     break
-                var l_image: Int64 = jm_createImage_1__hO(j, ImageModifierUtil__uget_imageCopyUtil(j, this), l_originalImage)
+                var l_image: Int64 = jm_createImage_1__hO__xImage(j, ImageModifierUtil__uget_imageCopyUtil(j, this), l_originalImage)
                 if (j.jexc != 0):
                     break
                 _ = jr_aset(j, l_newImageArray, l_index, l_image)

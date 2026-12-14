@@ -36,7 +36,7 @@ def FontDebugFactory__s_getInstance_0(mut j: JS) -> Int64:
 def FontDebugFactory__m_setFont_2__pOO(mut j: JS, var this: Int64, var p_font: Int64, var p_graphics: Int64) -> Int64:
     var l_font: Int64 = p_font
     var l_graphics: Int64 = p_graphics
-    _ = jm_setFont_1__hO(j, l_graphics, l_font)
+    _ = jm_setFont_1__hO__xFont(j, l_graphics, l_font)
     if (j.jexc != 0):
         return 0
     return 0

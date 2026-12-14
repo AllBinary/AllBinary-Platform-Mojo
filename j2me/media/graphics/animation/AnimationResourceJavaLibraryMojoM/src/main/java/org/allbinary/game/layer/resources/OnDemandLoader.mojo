@@ -39,14 +39,14 @@ def OnDemandLoader__m_init_3__pOIS(mut j: JS, var this: Int64, var p_imageCache:
     if jt(j, jm_isFeature_1__hU(j, Features__s_getInstance_0(j), jgetf_LOAD_ALL(j, MainFeatureFactory__s_getInstance_0(j)))):
         if jt(j, jm_isInitialized_0(j, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(j, this))):
             return 0
-        _ = jm_initAll_2__hOS(j, this, l_imageCache, l_loadingString)
+        _ = jm_initAll_2__hOS__xImageCache_String(j, this, l_imageCache, l_loadingString)
         if (j.jexc != 0):
             return 0
     elif (l_level != jm_getLevel_0(j, jgetf_LOAD_ALL(j, l_resourceLoadingLevelFactory))):
         var l_layerPlacementInterfaceBasicArrayListFactoryInterface: Int64 = jm_getInstance_1__hI(j, OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(j, this), l_level)
         if (j.jexc != 0):
             return 0
-        _ = jm_initLevel_4__hOOIS(j, this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
+        _ = jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(j, this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
         if (j.jexc != 0):
             return 0
     return 0
@@ -58,9 +58,9 @@ def OnDemandLoader__m_initAll_2__pOS(mut j: JS, var this: Int64, var p_imageCach
     var l_onDemandResources: Int64 = 0
     if True:
         var l_onDemandIndex: Int64 = jm_size_0(j, OnDemandLoader__uget_onDemandResourcesFactory(j, this))
-        var jfirst_N70714: Bool = True
+        var jfirst_N70819: Bool = True
         while True:
-            jfirst_N70714 = False
+            jfirst_N70819 = False
             if (not (jr_predec(l_onDemandIndex) >= 0)):
                 break
             l_onDemandResources = jm_removeAt_1(j, OnDemandLoader__uget_onDemandResourcesFactory(j, this), l_onDemandIndex)
@@ -92,9 +92,9 @@ def OnDemandLoader__m_initLevel_4__pOOIS(mut j: JS, var this: Int64, var p_layer
     var l_onDemandResources: Int64 = 0
     if True:
         var l_onDemandIndex: Int64 = jr_alen(j, l_onDemandArray)
-        var jfirst_N71338: Bool = True
+        var jfirst_N71443: Bool = True
         while True:
-            jfirst_N71338 = False
+            jfirst_N71443 = False
             if (not (jr_predec(l_onDemandIndex) >= 0)):
                 break
             l_onDemandResources = jm_removeAt_1(j, OnDemandLoader__uget_onDemandResourcesFactory(j, this), jr_aget(j, l_onDemandArray, l_onDemandIndex))

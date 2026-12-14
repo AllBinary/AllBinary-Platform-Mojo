@@ -31,7 +31,7 @@ def WaypointInfoHudPaintable__new_0(mut j: JS) -> Int64:
     return this
 def WaypointInfoHudPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = SelectionHudPaintable__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     var l_font: Int64 = jm_getFont_0(j, l_graphics)
@@ -61,10 +61,10 @@ def WaypointInfoHudPaintable__m_getRtsLayer_0(mut j: JS, var this: Int64) -> Int
     return WaypointInfoHudPaintable__uget_rtsLayerP(j, this)
 def WaypointInfoHudPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = SelectionHudPaintable__m_paint_1__hO(j, this, l_graphics)
+    _ = SelectionHudPaintable__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_2__hOI(j, WaypointInfoHudPaintable__uget_keyvalueDrawString(j, this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(j, this))
+    _ = jm_paint_2__hOI__xGraphics_int(j, WaypointInfoHudPaintable__uget_keyvalueDrawString(j, this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(j, this))
     if (j.jexc != 0):
         return 0
     _ = jm_paintXY_3__hOUU(j, jm_getAnimationInterface_0(j, this), l_graphics, WaypointInfoHudPaintable__uget_imageX(j, this), WaypointInfoHudPaintable__uget_y(j, this))

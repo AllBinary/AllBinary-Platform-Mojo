@@ -32,7 +32,7 @@ def CommonGameInitialization__m_init_3__pOOI(mut j: JS, var this: Int64, var p_a
     var l_abeClientInformation: Int64 = p_abeClientInformation
     var l_commandListener: Int64 = p_commandListener
     var l_level: Int64 = p_level
-    _ = BaseGameInitialization__m_init_3__hOOI(j, this, l_abeClientInformation, l_commandListener, l_level)
+    _ = BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(j, this, l_abeClientInformation, l_commandListener, l_level)
     if (j.jexc != 0):
         return 0
     var l_resourceLoadingLevelFactory: Int64 = ResourceLoadingLevelFactory__s_getInstance_0(j)

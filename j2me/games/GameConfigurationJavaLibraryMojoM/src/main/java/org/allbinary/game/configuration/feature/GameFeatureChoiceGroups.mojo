@@ -55,7 +55,7 @@ def GameFeatureChoiceGroups__m_get_0(mut j: JS, var this: Int64) -> Int64:
 def GameFeatureChoiceGroups__m_add_2__pSO(mut j: JS, var this: Int64, var p_name: Int64, var p_list: Int64) -> Int64:
     var l_name: Int64 = p_name
     var l_list: Int64 = p_list
-    _ = jm_put_2__hSO(j, GameFeatureChoiceGroups__uget_hashtable(j, this), l_name, l_list)
+    _ = jm_put_2__hSO__xString_BasicArrayList(j, GameFeatureChoiceGroups__uget_hashtable(j, this), l_name, l_list)
     if (j.jexc != 0):
         return 0
     return 0

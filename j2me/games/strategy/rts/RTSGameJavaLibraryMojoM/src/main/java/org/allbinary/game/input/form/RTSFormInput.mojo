@@ -37,11 +37,11 @@ def RTSFormInput__init_1(mut j: JS, var this: Int64, var p_groupInterfaceArray: 
     var l_size: Int64 = jr_alen(j, RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this))
     if True:
         var l_index: Int64 = 0
-        var jfirst_N83598: Bool = True
+        var jfirst_N84405: Bool = True
         while True:
-            if (not jfirst_N83598):
+            if (not jfirst_N84405):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N83598 = False
+            jfirst_N84405 = False
             if (not (l_index < l_size)):
                 break
             _ = jr_aset(j, RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(j, this), l_index, CollidableDestroyableDamageableLayer__s_getNullInstance_0(j))
@@ -73,7 +73,7 @@ def RTSFormInput__m_processAtPoint_4__pOOOO(mut j: JS, var this: Int64, var p_as
     var l_rtsPlayerLayerInterface: Int64 = p_rtsPlayerLayerInterface
     var l_layerManager: Int64 = p_layerManager
     var l_point: Int64 = p_point
-    var l_index: Int64 = jm_getIndexAt_2__hOO(j, this, l_rtsPlayerLayerInterface, l_point)
+    var l_index: Int64 = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(j, this, l_rtsPlayerLayerInterface, l_point)
     if (j.jexc != 0):
         return 0
     if (l_index < 0):
@@ -86,13 +86,13 @@ def RTSFormInput__m_processAtPoint_4__pOOOO(mut j: JS, var this: Int64, var p_as
         return 0
     if (l_item == 0):
         return 0
-    _ = jm_processGameSpecific_5__hOOOOI(j, this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+    _ = jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(j, this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
     if (j.jexc != 0):
         return 0
     return 0
 def RTSFormInput__m_process_1__pO(mut j: JS, var this: Int64, var p_layerManager: Int64) -> Int64:
     var l_layerManager: Int64 = p_layerManager
-    _ = jm_setAllBinaryGameLayerManager_1__hO(j, this, l_layerManager)
+    _ = jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, this, l_layerManager)
     if (j.jexc != 0):
         return 0
     return 0
@@ -108,7 +108,7 @@ def RTSFormInput__m_processSticky_4__pOOOO(mut j: JS, var this: Int64, var p_ass
     var l_rtsPlayerLayerInterface: Int64 = p_rtsPlayerLayerInterface
     var l_layerManager: Int64 = p_layerManager
     var l_point: Int64 = p_point
-    var l_index: Int64 = jm_getIndexAt_2__hOO(j, this, l_rtsPlayerLayerInterface, l_point)
+    var l_index: Int64 = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(j, this, l_rtsPlayerLayerInterface, l_point)
     if (j.jexc != 0):
         return 0
     if (l_index < 0):
@@ -121,7 +121,7 @@ def RTSFormInput__m_processSticky_4__pOOOO(mut j: JS, var this: Int64, var p_ass
         return 0
     if (l_item == 0):
         return 0
-    _ = jm_processStickyGameSpecific_5__hOOOOI(j, this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+    _ = jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(j, this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
     if (j.jexc != 0):
         return 0
     return 1
@@ -135,23 +135,23 @@ def RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(mut j: JS, var this: Int
 def RTSFormInput__m_getItemAt_2__pOO(mut j: JS, var this: Int64, var p_rtsPlayerLayerInterface: Int64, var p_point: Int64) -> Int64:
     var l_rtsPlayerLayerInterface: Int64 = p_rtsPlayerLayerInterface
     var l_point: Int64 = p_point
-    _ = jm_putF_3__hSOS(j, RTSFormInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Point: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_point))), this, jr_str(j, "getItemAt"))
+    _ = jm_putF_3__hSOS(j, RTSFormInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Point: ")), jm_toString_1__hO__xGPoint(j, StringUtil__s_getInstance_0(j), l_point))), this, jr_str(j, "getItemAt"))
     if (j.jexc != 0):
         return 0
     var l_scrollSelectionForm: Int64 = jm_getCurrentScrollSelectionForm_0(j, l_rtsPlayerLayerInterface)
     if (j.jexc != 0):
         return 0
-    return jm_getSelectedItem_1__hO(j, l_scrollSelectionForm, l_point)
+    return jm_getSelectedItem_1__hO__xGPoint(j, l_scrollSelectionForm, l_point)
 def RTSFormInput__m_getIndexAt_2__pOO(mut j: JS, var this: Int64, var p_rtsPlayerLayerInterface: Int64, var p_point: Int64) -> Int64:
     var l_rtsPlayerLayerInterface: Int64 = p_rtsPlayerLayerInterface
     var l_point: Int64 = p_point
-    _ = jm_putF_3__hSOS(j, RTSFormInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Point: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_point))), this, jr_str(j, "getItemAt"))
+    _ = jm_putF_3__hSOS(j, RTSFormInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Point: ")), jm_toString_1__hO__xGPoint(j, StringUtil__s_getInstance_0(j), l_point))), this, jr_str(j, "getItemAt"))
     if (j.jexc != 0):
         return 0
     var l_scrollSelectionForm: Int64 = jm_getCurrentScrollSelectionForm_0(j, l_rtsPlayerLayerInterface)
     if (j.jexc != 0):
         return 0
-    return jm_getSelectedIndexForPoint_1__hO(j, l_scrollSelectionForm, l_point)
+    return jm_getSelectedIndexForPoint_1__hO__xGPoint(j, l_scrollSelectionForm, l_point)
 def RTSFormInput__m_getInstance_3__pOOO(mut j: JS, var this: Int64, var p_layerManager: Int64, var p_aItem: Int64, var p_geographicMapCellPosition: Int64) -> Int64:
     var l_layerManager: Int64 = p_layerManager
     var l_aItem: Int64 = p_aItem

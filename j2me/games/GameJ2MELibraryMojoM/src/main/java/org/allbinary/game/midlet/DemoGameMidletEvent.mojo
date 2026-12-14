@@ -28,7 +28,7 @@ def DemoGameMidletEvent__new_2(mut j: JS, var p_anyType: Int64, var p_demoGameMi
     return this
 def DemoGameMidletEvent__m_init_1__pO(mut j: JS, var this: Int64, var p_anyType: Int64) -> Int64:
     var l_anyType: Int64 = p_anyType
-    _ = jm_setSource_1__hO(j, this, l_anyType)
+    _ = jm_setSource_1__hO__xAny(j, this, l_anyType)
     if (j.jexc != 0):
         return 0
     return 0

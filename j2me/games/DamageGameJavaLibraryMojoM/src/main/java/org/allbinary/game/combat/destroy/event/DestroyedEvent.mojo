@@ -22,7 +22,7 @@ def DestroyedEvent__init_1(mut j: JS, var this: Int64, var p_combatGameCanvas: I
     if (j.jexc != 0):
         return 0
     _ = DestroyedEvent__initFields(j, this)
-    _ = jm_setAllBinaryGameCanvas_1__hO(j, this, l_combatGameCanvas)
+    _ = jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(j, this, l_combatGameCanvas)
     if (j.jexc != 0):
         return 0
     return 0

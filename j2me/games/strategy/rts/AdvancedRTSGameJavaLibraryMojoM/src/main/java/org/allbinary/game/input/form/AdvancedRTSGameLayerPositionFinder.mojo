@@ -36,11 +36,11 @@ def AdvancedRTSGameLayerPositionFinder__new_0(mut j: JS) -> Int64:
     return this
 def AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(mut j: JS, var this: Int64, var p_geographicMapCellPosition: Int64) -> Int64:
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    var l_layerInterface: Int64 = jm_getLayerInterface_1__hO(j, DropCellPositionHistory__s_getInstance_0(j), l_geographicMapCellPosition)
+    var l_layerInterface: Int64 = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(j, DropCellPositionHistory__s_getInstance_0(j), l_geographicMapCellPosition)
     if (j.jexc != 0):
         return 0
     if (l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(j)):
-        l_layerInterface = jm_getLayerInterface_1__hO(j, WaypointCellPositionHistory__s_getInstance_0(j), l_geographicMapCellPosition)
+        l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(j, WaypointCellPositionHistory__s_getInstance_0(j), l_geographicMapCellPosition)
         if (j.jexc != 0):
             return 0
     return l_layerInterface

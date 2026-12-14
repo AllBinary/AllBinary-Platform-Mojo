@@ -50,10 +50,10 @@ def Globals__m_init_2__pOS(mut j: JS, var this: Int64, var p_classLoader: Int64,
     _ = jm_setWebappPath_1__hS(j, l_appUrlGlobals, l_pathString)
     if (j.jexc != 0):
         return 0
-    _ = URLGLOBALS__s_init_1__hO(j, l_appUrlGlobals)
+    _ = URLGLOBALS__s_init_1__hO__xAppUrlGlobals(j, l_appUrlGlobals)
     if (j.jexc != 0):
         return 0
-    _ = WebappClassLoaderInfo__s_setLoader_1__hO(j, l_classLoader)
+    _ = WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(j, l_classLoader)
     if (j.jexc != 0):
         return 0
     var l_stringBuffer: Int64 = StringMaker__new_0(j)

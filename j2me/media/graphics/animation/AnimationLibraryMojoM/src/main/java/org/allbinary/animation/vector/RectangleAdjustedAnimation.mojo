@@ -24,7 +24,7 @@ def RectangleAdjustedAnimation__init_5(mut j: JS, var this: Int64, var p_width: 
     _ = RectangleAdjustedAnimation__uset_height(j, this, l_height)
     _ = RectangleAdjustedAnimation__uset_offsetX(j, this, l_offsetX)
     _ = RectangleAdjustedAnimation__uset_offsetY(j, this, l_offsetY)
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0
@@ -68,7 +68,7 @@ def RectangleAdjustedAnimation__m_getBasicColorP_0(mut j: JS, var this: Int64) -
     return Animation__m_getBasicColorP_0(j, this)
 def RectangleAdjustedAnimation__m_setBasicColorP_1__pO(mut j: JS, var this: Int64, var p_basicColor: Int64) -> Int64:
     var l_basicColor: Int64 = p_basicColor
-    _ = Animation__m_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = Animation__m_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0

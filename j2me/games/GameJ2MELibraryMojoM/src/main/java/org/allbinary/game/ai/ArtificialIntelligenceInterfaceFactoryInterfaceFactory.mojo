@@ -44,7 +44,7 @@ def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0(mut 
     return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON(j)
 def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(mut j: JS, var this: Int64, var p_hashtable: Int64) -> Int64:
     var l_hashtable: Int64 = p_hashtable
-    var l_typeInteger: Int64 = jm_get_1__hO(j, l_hashtable, BasicAI__sget_ID(j))
+    var l_typeInteger: Int64 = jm_get_1__hO__xAny(j, l_hashtable, BasicAI__sget_ID(j))
     if (j.jexc != 0):
         return 0
     var l_type: Int64 = jm_intValue_0(j, l_typeInteger)
@@ -56,7 +56,7 @@ def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCol
     return l_artificialIntelligenceInterfaceFactoryInterface
 def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(mut j: JS, var this: Int64, var p_artificialIntelligenceInterfaceFactoryInterface: Int64) -> Int64:
     var l_artificialIntelligenceInterfaceFactoryInterface: Int64 = p_artificialIntelligenceInterfaceFactoryInterface
-    _ = jm_add_1__hO(j, ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(j, this), l_artificialIntelligenceInterfaceFactoryInterface)
+    _ = jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(j, ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(j, this), l_artificialIntelligenceInterfaceFactoryInterface)
     if (j.jexc != 0):
         return 0
     return 0

@@ -39,7 +39,7 @@ def PropertyInitUtil__s_getInstance_1__pI(mut j: JS, var p_value: Int64) -> Int6
     var l_logUtil: Int64 = LogUtil__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    _ = jm_putF_3__hSOS(j, l_logUtil, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "PropertyInitUtil: ")), l_value)), l_logUtil, jgetf_CONSTRUCTOR(j, l_commonStrings))
+    _ = jm_putF_3__hSOS__xString_LogUtil_String(j, l_logUtil, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "PropertyInitUtil: ")), l_value)), l_logUtil, jgetf_CONSTRUCTOR(j, l_commonStrings))
     if (j.jexc != 0):
         return 0
     return PropertyInitUtil__sget_instance(j)

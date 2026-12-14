@@ -19,7 +19,7 @@ def ColorFillBasePaintable__init_1(mut j: JS, var this: Int64, var p_basicColor:
     if (j.jexc != 0):
         return 0
     _ = ColorFillBasePaintable__initFields(j, this)
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0

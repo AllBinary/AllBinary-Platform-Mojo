@@ -78,16 +78,16 @@ def GameInputMappingInstructionsCanvas__m_initCommands_1__pO(mut j: JS, var this
     _ = jm_addCommand_1__hO(j, this, GameInputMappingInstructionsCanvas__sget_CLOSE(j))
     if (j.jexc != 0):
         return 0
-    _ = jm_setCommandListener_1__hO(j, this, l_cmdListener)
+    _ = jm_setCommandListener_1__hO__xCommandListener(j, this, l_cmdListener)
     if (j.jexc != 0):
         return 0
     return 0
 def GameInputMappingInstructionsCanvas__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, GameInputMappingInstructionsCanvas__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, GameInputMappingInstructionsCanvas__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, GameInputMappingInstructionsCanvas__uget_colorFillPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, GameInputMappingInstructionsCanvas__uget_colorFillPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     var l_halfWidth: Int64 = jm_getLastHalfWidth_0(j, GameInputMappingInstructionsCanvas__uget_displayInfo(j, this))
@@ -105,7 +105,7 @@ def GameInputMappingInstructionsCanvas__m_paint_1__pO(mut j: JS, var this: Int64
     _ = jm_drawCenterStrings_6__hOAIUIU(j, GameInputMappingInstructionsCanvas__uget_drawStringUtil(j, this), l_graphics, GameInputMappingInstructionsCanvas__uget_instructions(j, this), jm_getLastWidth_0(j, GameInputMappingInstructionsCanvas__uget_displayInfo(j, this)), GameInputMappingInstructionsCanvas__uget_fontHeight(j, this), l_halfWidth, ji(j, (3 * GameInputMappingInstructionsCanvas__uget_fontHeight(j, this))))
     if (j.jexc != 0):
         return 0
-    _ = GameCommandCanvas__m_paint_1__hO(j, this, l_graphics)
+    _ = GameCommandCanvas__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

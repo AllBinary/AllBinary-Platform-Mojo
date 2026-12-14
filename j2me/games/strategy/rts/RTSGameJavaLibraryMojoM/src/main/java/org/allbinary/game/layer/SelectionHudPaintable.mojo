@@ -134,7 +134,7 @@ def SelectionHudPaintable__m_getX_0(mut j: JS, var this: Int64) -> Int64:
     return SelectionHudPaintable__uget_x(j, this)
 def SelectionHudPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, SelectionHudPaintable__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, SelectionHudPaintable__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setColor_1__hI(j, l_graphics, SelectionHudPaintable__uget_backgroundColor(j, this))

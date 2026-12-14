@@ -46,8 +46,8 @@ def DownKeyEventHandlerBase__new_0(mut j: JS) -> Int64:
     return this
 def DownKeyEventHandlerBase__m_addListener_1__pO(mut j: JS, var this: Int64, var p_playerGameInput: Int64) -> Int64:
     var l_playerGameInput: Int64 = p_playerGameInput
-    if jt(j, jnot(j, jm_contains_1__hO(j, DownKeyEventHandlerBase__uget_list(j, this), l_playerGameInput))):
-        _ = jm_add_1__hO(j, DownKeyEventHandlerBase__uget_list(j, this), l_playerGameInput)
+    if jt(j, jnot(j, jm_contains_1__hO__xPlayerGameInput(j, DownKeyEventHandlerBase__uget_list(j, this), l_playerGameInput))):
+        _ = jm_add_1__hO__xPlayerGameInput(j, DownKeyEventHandlerBase__uget_list(j, this), l_playerGameInput)
         if (j.jexc != 0):
             return 0
     return 0
@@ -61,19 +61,19 @@ def DownKeyEventHandlerBase__m_removeAllListeners_0(mut j: JS, var this: Int64) 
     return 0
 def DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, DownKeyEventHandlerBase__uget_list(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, DownKeyEventHandlerBase__uget_list(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_removeListenerSingleThreaded_1__hO(j, this, l_eventListenerInterface)
+    _ = BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def DownKeyEventHandlerBase__m_removeListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, DownKeyEventHandlerBase__uget_list(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, DownKeyEventHandlerBase__uget_list(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_removeListener_1__hO(j, this, l_eventListenerInterface)
+    _ = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -90,7 +90,7 @@ def DownKeyEventHandlerBase__m_fireEventI_1__pO(mut j: JS, var this: Int64, var 
                 var l_playerGameInput: Int64 = jr_aget(j, jgetf_objectArray(j, DownKeyEventHandlerBase__uget_list(j, this)), l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_onDownKey_1__hO(j, l_playerGameInput, l_eventObject)
+                _ = jm_onDownKey_1__hO__xInteger(j, l_playerGameInput, l_eventObject)
                 if (j.jexc != 0):
                     break
                 break
@@ -111,7 +111,7 @@ def DownKeyEventHandlerBase__m_fireEventI_1__pO(mut j: JS, var this: Int64, var 
             l_eventListenerInterface = jm_get_1__hI(j, DownKeyEventHandlerBase__uget_eventListenerInterfaceList(j, this), l_index_d1)
             if (j.jexc != 0):
                 break
-            _ = jm_processI_2__hOO(j, this, l_eventObject, l_eventListenerInterface)
+            _ = jm_processI_2__hOO__xInteger_EventListenerInterface(j, this, l_eventObject, l_eventListenerInterface)
             if (j.jexc != 0):
                 break
             break
@@ -143,7 +143,7 @@ def DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(mut j: JS, var thi
                 var l_playerGameInput: Int64 = jr_aget(j, jgetf_objectArray(j, DownKeyEventHandlerBase__uget_list(j, this)), l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_onDownKeyEvent_1__hO(j, l_playerGameInput, l_eventObject)
+                _ = jm_onDownKeyEvent_1__hO__xGameKeyEvent(j, l_playerGameInput, l_eventObject)
                 if (j.jexc != 0):
                     break
                 break
@@ -164,7 +164,7 @@ def DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(mut j: JS, var thi
             l_eventListenerInterface = jm_get_1__hI(j, DownKeyEventHandlerBase__uget_eventListenerInterfaceList(j, this), l_index_d1)
             if (j.jexc != 0):
                 break
-            _ = jm_processEvent_2__hOO(j, this, l_eventObject, l_eventListenerInterface)
+            _ = jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface(j, this, l_eventObject, l_eventListenerInterface)
             if (j.jexc != 0):
                 break
             break
@@ -184,7 +184,7 @@ def DownKeyEventHandlerBase__m_processI_2__pOO(mut j: JS, var this: Int64, var p
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_downKeyEventListenerInterface: Int64 = l_eventListenerInterface
-    _ = jm_onDownKey_1__hO(j, l_downKeyEventListenerInterface, l_eventObject)
+    _ = jm_onDownKey_1__hO__xInteger(j, l_downKeyEventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0
@@ -192,7 +192,7 @@ def DownKeyEventHandlerBase__m_processEvent_2__pOO(mut j: JS, var this: Int64, v
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_downKeyEventListenerInterface: Int64 = l_eventListenerInterface
-    _ = jm_onDownKeyEvent_1__hO(j, l_downKeyEventListenerInterface, l_eventObject)
+    _ = jm_onDownKeyEvent_1__hO__xGameKeyEvent(j, l_downKeyEventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

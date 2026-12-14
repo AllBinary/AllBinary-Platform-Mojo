@@ -38,7 +38,7 @@ def TerrainEventCircularStaticPool__s_getInstance_0(mut j: JS) -> Int64:
     _ = TerrainEventCircularStaticPool__clinit(j)
     return TerrainEventCircularStaticPool__sget_instance(j)
 def TerrainEventCircularStaticPool__m_init_0(mut j: JS, var this: Int64) -> Int64:
-    _ = jm_initAllBinaryEventCircularPool_1__hO(j, TerrainEventCircularStaticPool__uget_EVENT_POOL(j, this), TerrainEventFactory__new_0(j))
+    _ = jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(j, TerrainEventCircularStaticPool__uget_EVENT_POOL(j, this), TerrainEventFactory__new_0(j))
     if (j.jexc != 0):
         return 0
     return 0
@@ -47,7 +47,7 @@ def TerrainEventCircularStaticPool__m_getNext_1__pO(mut j: JS, var this: Int64, 
     var l_trackingEvent: Int64 = jm_getNextInstance_0(j, TerrainEventCircularStaticPool__uget_EVENT_POOL(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicTerrainInfoForCircularStaticPool_1__hO(j, l_trackingEvent, l_basicTerrainInfo)
+    _ = jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(j, l_trackingEvent, l_basicTerrainInfo)
     if (j.jexc != 0):
         return 0
     return l_trackingEvent

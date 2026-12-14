@@ -86,7 +86,7 @@ def HelpPaintable__m_setInputInfoP_1__pA(mut j: JS, var this: Int64, var p_input
     return 0
 def HelpPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, HelpPaintable__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, HelpPaintable__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     var l_halfWidth: Int64 = jm_getLastHalfWidth_0(j, HelpPaintable__uget_displayInfo(j, this))

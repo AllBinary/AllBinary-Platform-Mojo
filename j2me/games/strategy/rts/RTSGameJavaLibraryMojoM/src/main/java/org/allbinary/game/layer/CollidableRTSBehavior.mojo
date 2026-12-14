@@ -29,13 +29,13 @@ def CollidableRTSBehavior__m_isCollision_2__pOO(mut j: JS, var this: Int64, var 
     var l_collisionTypeFactory: Int64 = CollisionTypeFactory__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    var l_collisionType: Int64 = jm_getCollisionTypeWith_1__hO(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    var l_collisionType: Int64 = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_ownerLayer)
     if (j.jexc != 0):
         return 0
     if (l_collisionType == jgetf_PICKUP(j, l_collisionTypeFactory)):
         pass
     elif (l_collisionType == jgetf_COLLISION(j, l_collisionTypeFactory)):
-        return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
     else:
         if ((((jm_getX2_0(j, l_collidableInterfaceCompositeInterface) <= jm_getXP_0(j, l_ownerLayer)) or (jm_getY2_0(j, l_collidableInterfaceCompositeInterface) <= jm_getYP_0(j, l_ownerLayer))) or (jm_getYP_0(j, l_collidableInterfaceCompositeInterface) >= jm_getY2_0(j, l_ownerLayer))) or (jm_getXP_0(j, l_collidableInterfaceCompositeInterface) >= jm_getX2_0(j, l_ownerLayer))):
             return 0
@@ -48,17 +48,17 @@ def CollidableRTSBehavior__m_collide_2__pOO(mut j: JS, var this: Int64, var p_ow
     var l_collisionTypeFactory: Int64 = CollisionTypeFactory__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    var l_collisionType: Int64 = jm_getCollisionTypeWith_1__hO(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    var l_collisionType: Int64 = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_ownerLayer)
     if (j.jexc != 0):
         return 0
     if (l_collisionType == jgetf_PICKUP(j, l_collisionTypeFactory)):
         pass
     elif (l_collisionType == jgetf_COLLISION(j, l_collisionTypeFactory)):
-        _ = CollidableDestroyableDamageableBehavior__m_collide_2__hOO(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        _ = CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         if (j.jexc != 0):
             return 0
     else:
-        _ = jm_collideNone_2__hOO(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        _ = jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         if (j.jexc != 0):
             return 0
     return 0

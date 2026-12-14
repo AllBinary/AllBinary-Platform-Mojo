@@ -58,11 +58,11 @@ def DestroyedLayerProcessor__m_process_1__pO(mut j: JS, var this: Int64, var p_a
     var l_layerInterface: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N74046: Bool = True
+        var jfirst_N74061: Bool = True
         while True:
-            if (not jfirst_N74046):
+            if (not jfirst_N74061):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N74046 = False
+            jfirst_N74061 = False
             if (not (l_index < l_size)):
                 break
             var l_layerInterfaceCanBeNull: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -70,13 +70,13 @@ def DestroyedLayerProcessor__m_process_1__pO(mut j: JS, var this: Int64, var p_a
                 break
             if (l_layerInterfaceCanBeNull != 0):
                 l_layerInterface = l_layerInterfaceCanBeNull
-                _ = jm_remove_1__hO(j, l_allBinaryLayerManager, l_layerInterface)
+                _ = jm_remove_1__hO__xAllBinaryLayer(j, l_allBinaryLayerManager, l_layerInterface)
                 if (j.jexc != 0):
                     break
-                l_destroyedEvent = jm_getInstanceForLayer_1__hO(j, l_destroyEventCircularStaticPool, l_layerInterface)
+                l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(j, l_destroyEventCircularStaticPool, l_layerInterface)
                 if (j.jexc != 0):
                     break
-                _ = jm_fireEvent_1__hO(j, l_destroyedEventHandler, l_destroyedEvent)
+                _ = jm_fireEvent_1__hO__xDestroyedEvent(j, l_destroyedEventHandler, l_destroyedEvent)
                 if (j.jexc != 0):
                     break
             else:

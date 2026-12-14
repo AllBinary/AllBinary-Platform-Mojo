@@ -34,7 +34,7 @@ def MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(mut j: JS, var this: Int
             jfirst_N68073 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            l_cellType = jm_getCellTypeAt_1__hO(j, jr_aget(j, l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
+            l_cellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(j, jr_aget(j, l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
             if (j.jexc != 0):
                 break
             _ = jr_aset(j, l_geographicMapCellTypeArray, l_index, l_cellType)

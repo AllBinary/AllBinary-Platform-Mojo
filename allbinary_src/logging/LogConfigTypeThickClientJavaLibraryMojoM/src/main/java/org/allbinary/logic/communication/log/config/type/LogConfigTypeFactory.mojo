@@ -54,7 +54,7 @@ def LogConfigTypeFactory__init_0(mut j: JS, var this: Int64) -> Int64:
     if (j.jexc != 0):
         return 0
     _ = LogConfigTypeFactory__initFields(j, this)
-    _ = jm_add_1__hO(j, LogConfigTypes__sget_LOGGING(j), LogConfigTypeFactory__uget_OS(j, this))
+    _ = jm_add_1__hO__xLogConfigType(j, LogConfigTypes__sget_LOGGING(j), LogConfigTypeFactory__uget_OS(j, this))
     if (j.jexc != 0):
         return 0
     _ = jm_add_1__hO(j, LogConfigTypes__sget_LOGGING(j), LogConfigTypeFactory__uget_FACTORYERROR(j, this))

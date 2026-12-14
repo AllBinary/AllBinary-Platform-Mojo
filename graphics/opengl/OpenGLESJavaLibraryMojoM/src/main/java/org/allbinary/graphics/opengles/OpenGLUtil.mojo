@@ -92,10 +92,10 @@ def OpenGLUtil__m_onSurfaceCreated_2__pOO(mut j: JS, var this: Int64, var p_gl: 
     var l_gl: Int64 = p_gl
     var l_loadTextures: Int64 = p_loadTextures
     while True:
-        _ = jm_load_1__hO(j, l_loadTextures, l_gl)
+        _ = jm_load_1__hO__xGL10(j, l_loadTextures, l_gl)
         if (j.jexc != 0):
             break
-        _ = jm_logError_1__hO(j, OpenGLLogUtil__s_getInstance_0(j), l_gl)
+        _ = jm_logError_1__hO__xGL10(j, OpenGLLogUtil__s_getInstance_0(j), l_gl)
         if (j.jexc != 0):
             break
         break
@@ -122,27 +122,27 @@ def OpenGLUtil__m_onSurfaceChanged_2__pOO(mut j: JS, var this: Int64, var p_gl: 
     var l_progressCanvas: Int64 = ProgressCanvasFactory__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    _ = jm_update_1__hO(j, l_progressCanvas, l_graphics)
+    _ = jm_update_1__hO__xOpenGLESGraphics(j, l_progressCanvas, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_update_1__hO(j, (OpenGLImageCacheFactory__s_getInstance_0(j)), l_gl)
+    _ = jm_update_1__hO__xGL10(j, (OpenGLImageCacheFactory__s_getInstance_0(j)), l_gl)
     if (j.jexc != 0):
         return 0
     _ = jm_processRunnables_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_set_1__hO(j, this, l_gl)
+    _ = jm_set_1__hO__xGL10(j, this, l_gl)
     if (j.jexc != 0):
         return 0
     return 0
 def OpenGLUtil__m_addImage_1__pO(mut j: JS, var this: Int64, var p_image: Int64) -> Int64:
     var l_image: Int64 = p_image
-    var l_encapsulateImage: Int64 = jm_encapsulate_1__hO(j, OpenGLUtil__uget_preResourceImageUtil(j, this), l_image)
+    var l_encapsulateImage: Int64 = jm_encapsulate_1__hO__xImage(j, OpenGLUtil__uget_preResourceImageUtil(j, this), l_image)
     if (j.jexc != 0):
         return 0
     if (l_encapsulateImage != l_image):
         if True:
-            _ = jm_add_1__hO(j, OpenGLUtil__uget_list(j, this), l_encapsulateImage)
+            _ = jm_add_1__hO__xImage(j, OpenGLUtil__uget_list(j, this), l_encapsulateImage)
             if (j.jexc != 0):
                 return 0
         return l_encapsulateImage
@@ -156,8 +156,8 @@ def OpenGLUtil__m_clear_0(mut j: JS, var this: Int64) -> Int64:
 def OpenGLUtil__m_addRunnable_1__pO(mut j: JS, var this: Int64, var p_runnable: Int64) -> Int64:
     var l_runnable: Int64 = p_runnable
     if True:
-        if jt(j, jnot(j, jm_contains_1__hO(j, OpenGLUtil__uget_runnableList(j, this), l_runnable))):
-            _ = jm_add_1__hO(j, OpenGLUtil__uget_runnableList(j, this), l_runnable)
+        if jt(j, jnot(j, jm_contains_1__hO__xRunnable(j, OpenGLUtil__uget_runnableList(j, this), l_runnable))):
+            _ = jm_add_1__hO__xRunnable(j, OpenGLUtil__uget_runnableList(j, this), l_runnable)
             if (j.jexc != 0):
                 return 0
             _ = jm_add_1__hS(j, OpenGLUtil__uget_displayInfoSingleton(j, this), jgetf_SCALED_IMAGES(j, OpenGLUtil__uget_canvasStrings(j, this)))
@@ -172,11 +172,11 @@ def OpenGLUtil__m_processRunnables_0(mut j: JS, var this: Int64) -> Int64:
             return 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N88818: Bool = True
+            var jfirst_N88931: Bool = True
             while True:
-                if (not jfirst_N88818):
+                if (not jfirst_N88931):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N88818 = False
+                jfirst_N88931 = False
                 if (not (l_index < l_size)):
                     break
                 l_runnable = jm_get_1__hI(j, OpenGLUtil__uget_runnableList(j, this), l_index)
@@ -199,17 +199,17 @@ def OpenGLUtil__m_set_1__pO(mut j: JS, var this: Int64, var p_gl: Int64) -> Int6
     var l_image: Int64 = 0
     if True:
         var l_index2: Int64 = 0
-        var jfirst_N89117: Bool = True
+        var jfirst_N89230: Bool = True
         while True:
-            if (not jfirst_N89117):
+            if (not jfirst_N89230):
                 l_index2 = ji(j, (l_index2 + 1))
-            jfirst_N89117 = False
+            jfirst_N89230 = False
             if (not (l_index2 < l_size)):
                 break
             l_image = jm_get_1__hI(j, OpenGLUtil__uget_list(j, this), l_index2)
             if (j.jexc != 0):
                 break
-            _ = jm_set_1__hO(j, l_image, l_gl)
+            _ = jm_set_1__hO__xGL10(j, l_image, l_gl)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

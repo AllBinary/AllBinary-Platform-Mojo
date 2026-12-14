@@ -40,7 +40,7 @@ def GeologicalResourceInfoHudPaintable__new_0(mut j: JS) -> Int64:
     return this
 def GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = WaypointInfoHudPaintable__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     var l_font: Int64 = jm_getFont_0(j, l_graphics)
@@ -61,9 +61,9 @@ def GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(mut j: JS, var t
     var l_total: Int64 = 0
     if True:
         var l_index: Int64 = jm_size_0(j, l_list)
-        var jfirst_N77123: Bool = True
+        var jfirst_N77138: Bool = True
         while True:
-            jfirst_N77123 = False
+            jfirst_N77138 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             var l_geographicMapCellPosition: Int64 = jm_get_1__hI(j, l_list, l_index)
@@ -80,7 +80,7 @@ def GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(mut j: JS, var t
     return 0
 def GeologicalResourceInfoHudPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = WaypointInfoHudPaintable__m_paint_1__hO(j, this, l_graphics)
+    _ = WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_paint_2__hOU(j, GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString(j, this), l_graphics, (ji(j, (GeologicalResourceInfoHudPaintable__uget_y(j, this) + GeologicalResourceInfoHudPaintable__uget_fontHeight(j, this)))))

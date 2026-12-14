@@ -37,7 +37,7 @@ def SequenceAI__new_3(mut j: JS, var p_artificialIntelligenceInterfaceArray: Int
     return this
 def SequenceAI__m_processAI_1__pO(mut j: JS, var this: Int64, var p_allBinaryLayerManager: Int64) -> Int64:
     var l_allBinaryLayerManager: Int64 = p_allBinaryLayerManager
-    _ = jm_processAI_1__hO(j, jr_aget(j, jm_getArtificialIntelligenceInterface_0(j, this), SequenceAI__uget_index(j, this)), l_allBinaryLayerManager)
+    _ = jm_processAI_1__hO__xAllBinaryLayerManager(j, jr_aget(j, jm_getArtificialIntelligenceInterface_0(j, this), SequenceAI__uget_index(j, this)), l_allBinaryLayerManager)
     if (j.jexc != 0):
         return 0
     return 0

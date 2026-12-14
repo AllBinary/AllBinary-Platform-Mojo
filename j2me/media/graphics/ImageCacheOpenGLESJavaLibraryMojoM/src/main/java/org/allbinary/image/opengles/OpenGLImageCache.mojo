@@ -51,18 +51,18 @@ def OpenGLImageCache__m_update_1__pO(mut j: JS, var this: Int64, var p_gl: Int64
     if True:
         if True:
             var l_index: Int64 = ji(j, (jm_size_0(j, OpenGLImageCache__uget_list(j, this)) - 1))
-            var jfirst_N77471: Bool = True
+            var jfirst_N77576: Bool = True
             while True:
-                if (not jfirst_N77471):
+                if (not jfirst_N77576):
                     l_index = ji(j, (l_index - 1))
-                jfirst_N77471 = False
+                jfirst_N77576 = False
                 if (not (l_index >= 0)):
                     break
                 var l_openGLESImage: Int64 = (jr_aget(j, jgetf_objectArray(j, OpenGLImageCache__uget_list(j, this)), l_index))
                 if (j.jexc != 0):
                     break
                 if (l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE(j)):
-                    _ = jm_set_1__hO(j, l_openGLESImage, l_gl)
+                    _ = jm_set_1__hO__xGL10(j, l_openGLESImage, l_gl)
                     if (j.jexc != 0):
                         break
         if (j.jexc != 0):
@@ -82,27 +82,27 @@ def OpenGLImageCache__m_createImage_3__pSII(mut j: JS, var this: Int64, var p_ca
     var l_image2: Int64 = jm_get_3__hSII(j, OpenGLImageCache__uget_imageCache(j, this), l_caller, l_width, l_height)
     if (j.jexc != 0):
         return 0
-    var l_image: Int64 = jm_encapsulate_1__hO(j, OpenGLImageCache__uget_preResourceImageUtil(j, this), l_image2)
+    var l_image: Int64 = jm_encapsulate_1__hO__xImage(j, OpenGLImageCache__uget_preResourceImageUtil(j, this), l_image2)
     if (j.jexc != 0):
         return 0
     if True:
         if (l_image != NullImage__sget_NULL_IMAGE(j)):
-            _ = jm_add_1__hO(j, OpenGLImageCache__uget_list(j, this), l_image)
+            _ = jm_add_1__hO__xImage(j, OpenGLImageCache__uget_list(j, this), l_image)
             if (j.jexc != 0):
                 return 0
     return l_image
 def OpenGLImageCache__m_createImageFromInputStream_2__pOO(mut j: JS, var this: Int64, var p_key: Int64, var p_inputStream: Int64) -> Int64:
     var l_key: Int64 = p_key
     var l_inputStream: Int64 = p_inputStream
-    var l_cachedImage: Int64 = jm_getWithKey_1__hO(j, OpenGLImageCache__uget_imageCache(j, this), l_key)
+    var l_cachedImage: Int64 = jm_getWithKey_1__hO__xAny(j, OpenGLImageCache__uget_imageCache(j, this), l_key)
     if (j.jexc != 0):
         return 0
-    var l_image: Int64 = jm_encapsulate_1__hO(j, OpenGLImageCache__uget_preResourceImageUtil(j, this), l_cachedImage)
+    var l_image: Int64 = jm_encapsulate_1__hO__xImage(j, OpenGLImageCache__uget_preResourceImageUtil(j, this), l_cachedImage)
     if (j.jexc != 0):
         return 0
     if True:
         if (l_image != NullImage__sget_NULL_IMAGE(j)):
-            _ = jm_add_1__hO(j, OpenGLImageCache__uget_list(j, this), l_image)
+            _ = jm_add_1__hO__xImage(j, OpenGLImageCache__uget_list(j, this), l_image)
             if (j.jexc != 0):
                 return 0
     return l_image
@@ -112,14 +112,14 @@ def OpenGLImageCache__m_init_1__pO(mut j: JS, var this: Int64, var p_image: Int6
     var l_image: Int64 = p_image
     while True:
         if True:
-            if jt(j, jm_contains_1__hO(j, OpenGLImageCache__uget_list(j, this), l_image)):
+            if jt(j, jm_contains_1__hO__xImage(j, OpenGLImageCache__uget_list(j, this), l_image)):
                 _ = jthrow(j, RuntimeException__new_0(j))
                 if (j.jexc != 0):
                     break
-            _ = jm_add_1__hO(j, OpenGLImageCache__uget_list(j, this), l_image)
+            _ = jm_add_1__hO__xImage(j, OpenGLImageCache__uget_list(j, this), l_image)
             if (j.jexc != 0):
                 break
-        _ = jm_add_1__hO(j, OpenGLImageCache__uget_renderer(j, this), l_image)
+        _ = jm_add_1__hO__xImage(j, OpenGLImageCache__uget_renderer(j, this), l_image)
         if (j.jexc != 0):
             break
         break

@@ -35,7 +35,7 @@ def CommandTextItemArrayFactory__m_getInstance_3__pOOO(mut j: JS, var this: Int6
     var l_vectorUtil: Int64 = VectorUtil__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    var l_size: Int64 = jm_getSize_1__hO(j, l_vectorUtil, l_vector)
+    var l_size: Int64 = jm_getSize_1__hO__xAny(j, l_vectorUtil, l_vector)
     if (j.jexc != 0):
         return 0
     _ = jm_clear_0(j, CommandTextItemArrayFactory__uget_list(j, this))
@@ -54,25 +54,25 @@ def CommandTextItemArrayFactory__m_getInstance_3__pOOO(mut j: JS, var this: Int6
     var l_command: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N73682: Bool = True
+        var jfirst_N73899: Bool = True
         while True:
-            if (not jfirst_N73682):
+            if (not jfirst_N73899):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N73682 = False
+            jfirst_N73899 = False
             if (not (l_index < l_size)):
                 break
-            l_command = jm_elementAt_2__hOI(j, l_vectorUtil, l_vector, l_index)
+            l_command = jm_elementAt_2__hOI__xAny_int(j, l_vectorUtil, l_vector, l_index)
             if (j.jexc != 0):
                 break
             if (jm_getPriority_0(j, l_command) < l_priorityLimit):
-                var l_aBoolean: Int64 = jm_visit_1__hO(j, CommandTextItemArrayFactory__uget_visitorInterface(j, this), l_command)
+                var l_aBoolean: Int64 = jm_visit_1__hO__xCommand(j, CommandTextItemArrayFactory__uget_visitorInterface(j, this), l_command)
                 if (j.jexc != 0):
                     break
                 if jt(j, jm_booleanValue_0(j, l_aBoolean)):
                     l_textItem = CommandTextItem__new_5(j, l_command, LcduiImageItem__sget_LAYOUT_DEFAULT(j), jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j)), l_backgroundBasicColor, l_foregroundBasicColor)
                     if (j.jexc != 0):
                         break
-                    _ = jm_add_1__hO(j, CommandTextItemArrayFactory__uget_list(j, this), l_textItem)
+                    _ = jm_add_1__hO__xCommandTextItem(j, CommandTextItemArrayFactory__uget_list(j, this), l_textItem)
                     if (j.jexc != 0):
                         break
     if (j.jexc != 0):
@@ -83,11 +83,11 @@ def CommandTextItemArrayFactory__m_getInstance_3__pOOO(mut j: JS, var this: Int6
     var l_size2: Int64 = jr_alen(j, l_textItemArray)
     if True:
         var l_index_d1: Int64 = 0
-        var jfirst_N74217: Bool = True
+        var jfirst_N74434: Bool = True
         while True:
-            if (not jfirst_N74217):
+            if (not jfirst_N74434):
                 l_index_d1 = ji(j, (l_index_d1 + 1))
-            jfirst_N74217 = False
+            jfirst_N74434 = False
             if (not (l_index_d1 < l_size2)):
                 break
             _ = jr_aset(j, l_textItemArray, l_index_d1, jr_aget(j, jgetf_objectArray(j, CommandTextItemArrayFactory__uget_list(j, this)), l_index_d1))

@@ -41,7 +41,7 @@ def PaintableToImageUtil__s_getImage_3__pOII(mut j: JS, var p_paintableInterface
     var l_graphics: Int64 = jm_getGraphics_0(j, l_image)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, l_paintableInterface, l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, l_paintableInterface, l_graphics)
     if (j.jexc != 0):
         return 0
     return l_image

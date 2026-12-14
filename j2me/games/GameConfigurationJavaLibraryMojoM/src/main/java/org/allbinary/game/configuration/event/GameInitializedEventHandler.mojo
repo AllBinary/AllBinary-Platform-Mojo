@@ -38,7 +38,7 @@ def GameInitializedEventHandler__m_process_2__pOO(mut j: JS, var this: Int64, va
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_gameInitializedListenerInterface: Int64 = (l_eventListenerInterface)
-    _ = jm_onGameInitialized_1__hO(j, l_gameInitializedListenerInterface, l_eventObject)
+    _ = jm_onGameInitialized_1__hO__xGameInitializedEvent(j, l_gameInitializedListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

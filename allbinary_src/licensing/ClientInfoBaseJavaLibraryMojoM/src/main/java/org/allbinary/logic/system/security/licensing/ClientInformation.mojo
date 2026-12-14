@@ -104,7 +104,7 @@ def ClientInformation__m_toHashtable_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_put_2__hSS(j, l_clientInfoHashtable, jgetf_OS(j, l_abeClientInformationData), jm_toString_0(j, l_genericOperatingSystem))
     if (j.jexc != 0):
         return 0
-    var l_hardwareInterface: Int64 = jm_getInstance_1__hO(j, SystemHardwareFactory__s_getInstance_0(j), l_genericOperatingSystem)
+    var l_hardwareInterface: Int64 = jm_getInstance_1__hO__xGenericOperatingSystem(j, SystemHardwareFactory__s_getInstance_0(j), l_genericOperatingSystem)
     if (j.jexc != 0):
         return 0
     var l_hardwareString: Int64 = jm_toString_0(j, l_hardwareInterface)
@@ -133,11 +133,11 @@ def ClientInformation__m_isLargerOrDifferentServerList_1__pO(mut j: JS, var this
         return 1
     if True:
         var l_index: Int64 = l_size
-        var jfirst_N89900: Bool = True
+        var jfirst_N89949: Bool = True
         while True:
-            if (not jfirst_N89900):
+            if (not jfirst_N89949):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N89900 = False
+            jfirst_N89949 = False
             if (not (l_index >= 0)):
                 break
             var l_newServerName: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -145,11 +145,11 @@ def ClientInformation__m_isLargerOrDifferentServerList_1__pO(mut j: JS, var this
                 break
             if True:
                 var l_index2: Int64 = l_currentSize
-                var jfirst_N89982: Bool = True
+                var jfirst_N90031: Bool = True
                 while True:
-                    if (not jfirst_N89982):
+                    if (not jfirst_N90031):
                         l_index2 = ji(j, (l_index2 - 1))
-                    jfirst_N89982 = False
+                    jfirst_N90031 = False
                     if (not (l_index2 >= 0)):
                         break
                     var l_nextOldServerName: Int64 = jr_aget(j, jgetf_objectArray(j, ClientInformation__uget_licenseServers(j, this)), l_index)

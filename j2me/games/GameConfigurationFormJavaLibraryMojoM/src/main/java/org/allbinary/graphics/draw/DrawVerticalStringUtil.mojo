@@ -187,7 +187,7 @@ def DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(mut j: JS, var this: I
                             break
                         if (l_currentLength <= 4):
                             l_currentLength = l_linePortion
-                    _ = jm_drawCenterString_6__hOSIIII(j, this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(j, (l_y + (ji(j, ((ji(j, (l_index + jr_postinc(l_extraLines)))) * DrawVerticalStringUtil__uget_charHeight(j, this)))))))
+                    _ = jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(j, this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(j, (l_y + (ji(j, ((ji(j, (l_index + jr_postinc(l_extraLines)))) * DrawVerticalStringUtil__uget_charHeight(j, this)))))))
                     if (j.jexc != 0):
                         break
                     l_offset = ji(j, (l_offset + l_currentLength))

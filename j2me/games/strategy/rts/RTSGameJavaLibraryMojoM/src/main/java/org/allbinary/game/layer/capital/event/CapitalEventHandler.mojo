@@ -26,7 +26,7 @@ def CapitalEventHandler__m_process_2__pOO(mut j: JS, var this: Int64, var p_even
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_capitalEventListenerInterface: Int64 = (l_eventListenerInterface)
-    _ = jm_onCapitalChangeEvent_1__hO(j, l_capitalEventListenerInterface, l_eventObject)
+    _ = jm_onCapitalChangeEvent_1__hO__xCapitalEvent(j, l_capitalEventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

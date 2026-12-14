@@ -58,7 +58,7 @@ def ImageCopyUtil__new_0(mut j: JS) -> Int64:
     return this
 def ImageCopyUtil__m_createImageForRotation_1__pO(mut j: JS, var this: Int64, var p_originalImage: Int64) -> Int64:
     var l_originalImage: Int64 = p_originalImage
-    return jm_createImage_1__hO(j, this, l_originalImage)
+    return jm_createImage_1__hO__xImage(j, this, l_originalImage)
 def ImageCopyUtil__m_createImage_1__pO(mut j: JS, var this: Int64, var p_originalImage: Int64) -> Int64:
     var l_originalImage: Int64 = p_originalImage
     if jt(j, jnot(j, jm_isFeature_1__hU(j, ImageCopyUtil__uget_features(j, this), jgetf_POST_IMAGE_LOADING_MODIFICATION(j, ImageCopyUtil__uget_gameFeatureFactory(j, this))))):
@@ -70,7 +70,7 @@ def ImageCopyUtil__m_createImage_1__pO(mut j: JS, var this: Int64, var p_origina
     if (j.jexc != 0):
         return 0
     if jt(j, jm_isMutable_0(j, l_image)):
-        _ = jm_drawImage_4__hOIII(j, jm_getGraphics_0(j, l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(j, this))
+        _ = jm_drawImage_4__hOIII__xImage_int_int_int(j, jm_getGraphics_0(j, l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(j, this))
         if (j.jexc != 0):
             return 0
         return l_image
@@ -112,7 +112,7 @@ def ImageCopyUtil__m_createImageScale_3__pODZ(mut j: JS, var this: Int64, var p_
         var l_graphics: Int64 = jm_getGraphics_0(j, l_image)
         if (j.jexc != 0):
             return 0
-        _ = jm_drawImage_4__hOIII(j, l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(j, this))
+        _ = jm_drawImage_4__hOIII__xImage_int_int_int(j, l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(j, this))
         if (j.jexc != 0):
             return 0
         return l_image

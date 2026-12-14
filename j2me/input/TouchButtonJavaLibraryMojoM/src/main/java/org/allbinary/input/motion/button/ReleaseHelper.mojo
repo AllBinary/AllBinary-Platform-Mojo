@@ -45,10 +45,10 @@ def ReleaseHelper__m_release_2__pOI(mut j: JS, var this: Int64, var p_touchButto
             l_gameKeyEvent = jm_getGameKeyEvent_0(j, l_nextTouchButtonInput)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, jgetf_upGameKeyEventHandler(j, ReleaseHelper__uget_touchButtonRecognizer(j, this)), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, jgetf_upGameKeyEventHandler(j, ReleaseHelper__uget_touchButtonRecognizer(j, this)), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, jm_getInstanceForDevice_1__hI(j, jgetf_upGameKeyEventHandler(j, ReleaseHelper__uget_touchButtonRecognizer(j, this)), l_deviceId), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, jm_getInstanceForDevice_1__hI(j, jgetf_upGameKeyEventHandler(j, ReleaseHelper__uget_touchButtonRecognizer(j, this)), l_deviceId), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
             _ = jm_removeAt_1__hI(j, jgetf_currentlyPressedTouchButtonSingleton(j, ReleaseHelper__uget_touchButtonRecognizer(j, this)), l_index)

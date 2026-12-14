@@ -118,7 +118,7 @@ def BasicGeographicMapCellPositionFactory__m_visit_1__pO(mut j: JS, var this: In
                         l_cellPosition = jm_getAt_2__hII(j, this, l_column, l_row)
                         if (j.jexc != 0):
                             break
-                        _ = jm_visit_2__hOO(j, l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
+                        _ = jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(j, l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
                         if (j.jexc != 0):
                             break
                 if (j.jexc != 0):

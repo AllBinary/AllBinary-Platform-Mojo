@@ -67,11 +67,11 @@ def PopupMenuInputProcessor__m_processInputList_0(mut j: JS, var this: Int64) ->
         var l_gameKeyEvent: Int64 = 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N82819: Bool = True
+            var jfirst_N82909: Bool = True
             while True:
-                if (not jfirst_N82819):
+                if (not jfirst_N82909):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N82819 = False
+                jfirst_N82909 = False
                 if (not (l_index < l_size)):
                     break
                 l_gameKeyEvent = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -111,7 +111,7 @@ def PopupMenuInputProcessor__m_processMotionInputs_0(mut j: JS, var this: Int64)
         var l_motionGestureEvent: Int64 = jr_aget(j, jgetf_objectArray(j, PopupMenuInputProcessor__uget_motionGestureEventList(j, this)), l_lastIndex)
         if (j.jexc != 0):
             return 0
-        _ = jm_processMotionInput_1__hO(j, this, l_motionGestureEvent)
+        _ = jm_processMotionInput_1__hO__xMotionGestureEvent(j, this, l_motionGestureEvent)
         if (j.jexc != 0):
             return 0
     _ = jm_clear_0(j, PopupMenuInputProcessor__uget_motionGestureEventList(j, this))

@@ -71,7 +71,7 @@ def AllMotionRecognizer__m_processStartMotionEvent_4__pIIII(mut j: JS, var this:
         _ = jm_setY_1__hI(j, l_point, l_y)
         if (j.jexc != 0):
             return 0
-        _ = jm_processPressedMotionEvent_3__hOII(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
+        _ = jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
         if (j.jexc != 0):
             return 0
     return 0
@@ -92,7 +92,7 @@ def AllMotionRecognizer__m_processEndMotionEvent_4__pIIII(mut j: JS, var this: I
         _ = jm_setY_1__hI(j, l_point, l_y)
         if (j.jexc != 0):
             return 0
-        _ = jm_processReleasedMotionEvent_3__hOII(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
+        _ = jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
         if (j.jexc != 0):
             return 0
     if jt(j, AllMotionRecognizer__uget_touchButtonProcessing(j, this)):
@@ -117,7 +117,7 @@ def AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(mut j: JS, var thi
         _ = jm_setY_1__hI(j, l_point, l_y)
         if (j.jexc != 0):
             return 0
-        _ = jm_processDraggedMotionEvent_3__hOII(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
+        _ = jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
         if (j.jexc != 0):
             return 0
     return 0
@@ -138,7 +138,7 @@ def AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII(mut j: JS, var this:
         _ = jm_setY_1__hI(j, l_point, l_y)
         if (j.jexc != 0):
             return 0
-        _ = jm_processMovedMotionEvent_3__hOII(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
+        _ = jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
         if (j.jexc != 0):
             return 0
     return 0
@@ -156,7 +156,7 @@ def AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII(mut j: JS, var th
     _ = jm_setY_1__hI(j, l_point, l_y)
     if (j.jexc != 0):
         return 0
-    _ = jm_processScrolledMotionEvent_3__hOII(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
+    _ = jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int(j, AllMotionRecognizer__uget_motionGestureRecognizer(j, this), l_point, l_deviceId, l_modifiers)
     if (j.jexc != 0):
         return 0
     return 0

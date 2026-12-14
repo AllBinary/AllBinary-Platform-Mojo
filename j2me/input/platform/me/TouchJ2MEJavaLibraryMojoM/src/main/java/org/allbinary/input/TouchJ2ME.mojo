@@ -27,7 +27,7 @@ def TouchJ2ME__init_0(mut j: JS, var this: Int64) -> Int64:
     var l_motionGesturesHandler: Int64 = jm_getMotionGesturesHandler_0(j, jm_getMotionGestureRecognizer_0(j, TouchJ2ME__uget_motionRecognizer(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_addListenerInterface_1__hO(j, l_motionGesturesHandler, GameMotionGestureListener__new_1(j, MotionGestureReceiveInterfaceFactory__s_getInstance_0(j)))
+    _ = jm_addListenerInterface_1__hO__xGameMotionGestureListener(j, l_motionGesturesHandler, GameMotionGestureListener__new_1(j, MotionGestureReceiveInterfaceFactory__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
     return 0

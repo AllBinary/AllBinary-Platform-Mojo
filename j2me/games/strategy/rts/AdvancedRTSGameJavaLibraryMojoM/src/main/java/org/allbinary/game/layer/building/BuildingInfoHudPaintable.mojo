@@ -99,7 +99,7 @@ def BuildingInfoHudPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int
     var l_totalLength: Int64 = ji(j, (jm_length_0(j, BuildingInfoHudPaintable__uget_HEALTH(j, this)) + jm_getTotalDigits_1__hI(j, MathUtil__s_getInstance_0(j), BuildingInfoHudPaintable__uget_currentHealth(j, this))))
     if (j.jexc != 0):
         return 0
-    _ = jm_setX_1__hU(j, BuildingInfoHudPaintable__uget_maxHealthHud(j, this), ji(j, (BuildingInfoHudPaintable__uget_textX(j, this) + MyFontProcessor__s_defaultStringWidth_2__hOI(j, l_font, l_totalLength))))
+    _ = jm_setX_1__hU(j, BuildingInfoHudPaintable__uget_maxHealthHud(j, this), ji(j, (BuildingInfoHudPaintable__uget_textX(j, this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(j, l_font, l_totalLength))))
     if (j.jexc != 0):
         return 0
     _ = BuildingInfoHudPaintable__uset_myFontProcessor(j, this, MyFontProcessor__s_getInstance_0(j))
@@ -108,40 +108,40 @@ def BuildingInfoHudPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int
     return 0
 def BuildingInfoHudPaintable__m_setBasicColorP_1__pO(mut j: JS, var this: Int64, var p_basicColor: Int64) -> Int64:
     var l_basicColor: Int64 = p_basicColor
-    _ = SelectionHudPaintable__m_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, BuildingInfoHudPaintable__uget_productivityHud(j, this), l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, BuildingInfoHudPaintable__uget_productivityHud(j, this), l_basicColor)
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, BuildingInfoHudPaintable__uget_efficiencyHud(j, this), l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, BuildingInfoHudPaintable__uget_efficiencyHud(j, this), l_basicColor)
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, BuildingInfoHudPaintable__uget_healthHud(j, this), l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, BuildingInfoHudPaintable__uget_healthHud(j, this), l_basicColor)
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, BuildingInfoHudPaintable__uget_maxHealthHud(j, this), l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, BuildingInfoHudPaintable__uget_maxHealthHud(j, this), l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0
 def BuildingInfoHudPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = SelectionHudPaintable__m_paint_1__hO(j, this, l_graphics)
+    _ = SelectionHudPaintable__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_process_1__hO(j, BuildingInfoHudPaintable__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, BuildingInfoHudPaintable__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, BuildingInfoHudPaintable__uget_productivityHud(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, BuildingInfoHudPaintable__uget_productivityHud(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, BuildingInfoHudPaintable__uget_efficiencyHud(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, BuildingInfoHudPaintable__uget_efficiencyHud(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, BuildingInfoHudPaintable__uget_healthHud(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, BuildingInfoHudPaintable__uget_healthHud(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, BuildingInfoHudPaintable__uget_maxHealthHud(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, BuildingInfoHudPaintable__uget_maxHealthHud(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_paintXY_3__hOUU(j, jm_getAnimationInterface_0(j, this), l_graphics, BuildingInfoHudPaintable__uget_imageX(j, this), BuildingInfoHudPaintable__uget_y(j, this))
@@ -177,7 +177,7 @@ def BuildingInfoHudPaintable__m_setRtsLayer_1__pO(mut j: JS, var this: Int64, va
     var l_rtsLayer: Int64 = p_rtsLayer
     _ = BuildingInfoHudPaintable__uset_rtsLayer(j, this, l_rtsLayer)
     return 0
-# jclass BuildingNumberHud extends SelectionHudPaintable
+# jclass BuildingNumberHud extends NumberStringHud
 # jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 # jouter BuildingNumberHud BuildingInfoHudPaintable
 var BuildingNumberHud__sinit: Int64 = 0
@@ -185,11 +185,11 @@ def BuildingNumberHud__clinit(mut j: JS) -> Int64:
     if (j.BuildingNumberHud__sinit != 0):
         return 0
     j.BuildingNumberHud__sinit = 1
-    _ = SelectionHudPaintable__clinit(j)
+    _ = NumberStringHud__clinit(j)
     return 0
 def BuildingNumberHud__initFields(mut j: JS, var this: Int64) -> Int64:
     return 0
-def BuildingInfoHudPaintable__init_9(mut j: JS, var this: Int64, var p_label: Int64, var p_maximum: Int64, var p_basicHudFactory: Int64, var p_basicColor: Int64, var p_baseTextX: Int64, var p_baseY: Int64, var p_row: Int64, var p_prefixLength: Int64, var p_positionBeforeMeasurement: Int64) -> Int64:
+def BuildingNumberHud__init_9(mut j: JS, var this: Int64, var p_label: Int64, var p_maximum: Int64, var p_basicHudFactory: Int64, var p_basicColor: Int64, var p_baseTextX: Int64, var p_baseY: Int64, var p_row: Int64, var p_prefixLength: Int64, var p_positionBeforeMeasurement: Int64) -> Int64:
     var l_label: Int64 = p_label
     var l_maximum: Int64 = p_maximum
     var l_basicHudFactory: Int64 = p_basicHudFactory
@@ -199,40 +199,40 @@ def BuildingInfoHudPaintable__init_9(mut j: JS, var this: Int64, var p_label: In
     var l_row: Int64 = p_row
     var l_prefixLength: Int64 = p_prefixLength
     var l_positionBeforeMeasurement: Int64 = p_positionBeforeMeasurement
-    _ = SelectionHudPaintable__init_6(j, this, l_label, l_maximum, jgetf_ABSOLUTE(j, l_basicHudFactory), jgetf_HORIZONTAL(j, l_basicHudFactory), 0, l_basicColor)
+    _ = NumberStringHud__init_6(j, this, l_label, l_maximum, jgetf_ABSOLUTE(j, l_basicHudFactory), jgetf_HORIZONTAL(j, l_basicHudFactory), 0, l_basicColor)
     if (j.jexc != 0):
         return 0
-    _ = BuildingInfoHudPaintable__initFields(j, this)
-    _ = BuildingInfoHudPaintable__uset_baseTextX(j, this, l_baseTextX)
-    _ = BuildingInfoHudPaintable__uset_baseY(j, this, l_baseY)
-    _ = BuildingInfoHudPaintable__uset_row(j, this, l_row)
-    _ = BuildingInfoHudPaintable__uset_prefixLength(j, this, l_prefixLength)
-    _ = BuildingInfoHudPaintable__uset_positionBeforeMeasurement(j, this, l_positionBeforeMeasurement)
+    _ = BuildingNumberHud__initFields(j, this)
+    _ = BuildingNumberHud__uset_baseTextX(j, this, l_baseTextX)
+    _ = BuildingNumberHud__uset_baseY(j, this, l_baseY)
+    _ = BuildingNumberHud__uset_row(j, this, l_row)
+    _ = BuildingNumberHud__uset_prefixLength(j, this, l_prefixLength)
+    _ = BuildingNumberHud__uset_positionBeforeMeasurement(j, this, l_positionBeforeMeasurement)
     return 0
-def BuildingInfoHudPaintable__new_9(mut j: JS, var p_label: Int64, var p_maximum: Int64, var p_basicHudFactory: Int64, var p_basicColor: Int64, var p_baseTextX: Int64, var p_baseY: Int64, var p_row: Int64, var p_prefixLength: Int64, var p_positionBeforeMeasurement: Int64) -> Int64:
-    _ = BuildingInfoHudPaintable__clinit(j)
-    var this: Int64 = jnew(j, jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable)
-    _ = BuildingInfoHudPaintable__init_9(j, this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement)
+def BuildingNumberHud__new_9(mut j: JS, var p_label: Int64, var p_maximum: Int64, var p_basicHudFactory: Int64, var p_basicColor: Int64, var p_baseTextX: Int64, var p_baseY: Int64, var p_row: Int64, var p_prefixLength: Int64, var p_positionBeforeMeasurement: Int64) -> Int64:
+    _ = BuildingNumberHud__clinit(j)
+    var this: Int64 = jnew(j, jcid_BuildingNumberHud, jsize_BuildingNumberHud)
+    _ = BuildingNumberHud__init_9(j, this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement)
     if (j.jexc != 0):
         return 0
     return this
-def BuildingInfoHudPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
+def BuildingNumberHud__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    if jt(j, jnot(j, BuildingInfoHudPaintable__uget_positionBeforeMeasurement(j, this))):
-        _ = SelectionHudPaintable__m_updateMeasurement_1__hO(j, this, l_graphics)
+    if jt(j, jnot(j, BuildingNumberHud__uget_positionBeforeMeasurement(j, this))):
+        _ = NumberStringHud__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
         if (j.jexc != 0):
             return 0
     var l_font: Int64 = jm_getFont_0(j, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = BuildingInfoHudPaintable__uset_updateMaxWidth(j, this, ji(j, (BuildingInfoHudPaintable__uget_baseTextX(j, this) + ji(j, (BuildingInfoHudPaintable__uget_prefixLength(j, this) * jm_getHeight_0(j, l_font))))))
+    _ = BuildingNumberHud__uset_updateMaxWidth(j, this, ji(j, (BuildingNumberHud__uget_baseTextX(j, this) + ji(j, (BuildingNumberHud__uget_prefixLength(j, this) * jm_getHeight_0(j, l_font))))))
     if (j.jexc != 0):
         return 0
-    _ = BuildingInfoHudPaintable__uset_updateMaxHeight(j, this, ji(j, (BuildingInfoHudPaintable__uget_baseY(j, this) + ji(j, (BuildingInfoHudPaintable__uget_row(j, this) * jm_getHeight_0(j, l_font))))))
+    _ = BuildingNumberHud__uset_updateMaxHeight(j, this, ji(j, (BuildingNumberHud__uget_baseY(j, this) + ji(j, (BuildingNumberHud__uget_row(j, this) * jm_getHeight_0(j, l_font))))))
     if (j.jexc != 0):
         return 0
-    if jt(j, BuildingInfoHudPaintable__uget_positionBeforeMeasurement(j, this)):
-        _ = SelectionHudPaintable__m_updateMeasurement_1__hO(j, this, l_graphics)
+    if jt(j, BuildingNumberHud__uget_positionBeforeMeasurement(j, this)):
+        _ = NumberStringHud__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
         if (j.jexc != 0):
             return 0
     return 0

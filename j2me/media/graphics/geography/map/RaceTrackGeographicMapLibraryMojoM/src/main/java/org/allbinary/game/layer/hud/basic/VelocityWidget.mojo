@@ -60,13 +60,13 @@ def VelocityWidget__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_
     _ = VelocityWidget__uset_updateMaxWidth(j, this, ji(j, (jm_getSize_0(j, l_font) * (ji(j, (ji(j, (5 + jm_getTotalDigits_1__hI(j, MathUtil__s_getInstance_0(j), VelocityWidget__uget_powerOfTenVelocity(j, this)))) + 1))))))
     if (j.jexc != 0):
         return 0
-    _ = BasicHud__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = BasicHud__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = VelocityWidget__uset_offset(j, this, ji(j, (MyFontProcessor__s_defaultStringWidth_2__hOI(j, l_font, jm_getMaxDigits_0(j, VelocityWidget__uget_primitiveLongUtil(j, this))) + MyFontProcessor__s_defaultStringWidth_2__hOI(j, l_font, 2))))
+    _ = VelocityWidget__uset_offset(j, this, ji(j, (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(j, l_font, jm_getMaxDigits_0(j, VelocityWidget__uget_primitiveLongUtil(j, this))) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(j, l_font, 2))))
     if (j.jexc != 0):
         return 0
-    _ = VelocityWidget__uset_offset2(j, this, ji(j, (ji(j, (VelocityWidget__uget_offset(j, this) - MyFontProcessor__s_defaultStringWidth_2__hOI(j, l_font, VelocityWidget__uget_totalDigits(j, this)))) - MyFontProcessor__s_defaultStringWidth_2__hOI(j, l_font, 2))))
+    _ = VelocityWidget__uset_offset2(j, this, ji(j, (ji(j, (VelocityWidget__uget_offset(j, this) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(j, l_font, VelocityWidget__uget_totalDigits(j, this)))) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(j, l_font, 2))))
     if (j.jexc != 0):
         return 0
     return 0

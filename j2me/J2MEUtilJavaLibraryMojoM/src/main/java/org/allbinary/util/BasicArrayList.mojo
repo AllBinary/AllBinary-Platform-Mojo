@@ -376,7 +376,7 @@ def BasicArrayList__m_isEmpty_0(mut j: JS, var this: Int64) -> Int64:
     return jb(j, (BasicArrayList__uget_currentIndex(j, this) == 0))
 def BasicArrayList__m_contains_1__pO(mut j: JS, var this: Int64, var p_anyType: Int64) -> Int64:
     var l_anyType: Int64 = p_anyType
-    return jb(j, (jm_indexOf_1__hO(j, this, l_anyType) >= 0))
+    return jb(j, (jm_indexOf_1__hO__xAny(j, this, l_anyType) >= 0))
 def BasicArrayList__m_toArray_0(mut j: JS, var this: Int64) -> Int64:
     return jm_copyOf_2__hAI(j, BasicArrayList__uget_arrayUtil(j, this), BasicArrayList__uget_objectArray(j, this), BasicArrayList__uget_currentIndex(j, this))
 def BasicArrayList__m_toArrayType_1__pA(mut j: JS, var this: Int64, var p_objectArray: Int64) -> Int64:
@@ -411,7 +411,7 @@ def BasicArrayList__m_clone_0(mut j: JS, var this: Int64) -> Int64:
             l_anyType = jr_aget(j, BasicArrayList__uget_objectArray(j, this), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_add_1__hO(j, l_list, l_anyType)
+            _ = jm_add_1__hO__xAny(j, l_list, l_anyType)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

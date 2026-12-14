@@ -50,7 +50,7 @@ def BasicHighScoresFactory__m_fetchHighScores_2__pOO(mut j: JS, var this: Int64,
     _ = jm_putF_3__hSOS(j, BasicHighScoresFactory__uget_logUtil(j, this), jr_str(j, "Getting Local HighScores"), this, BasicHighScoresFactory__uget_FETCH(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_fetchHighScoresPreload_3__hOOZ(j, this, l_gameInfo, l_highScoresResultsListener, 1)
+    _ = jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(j, this, l_gameInfo, l_highScoresResultsListener, 1)
     if (j.jexc != 0):
         return 0
     return 0

@@ -42,7 +42,7 @@ def GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0(mut j: JS) ->
     return GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON(j)
 def GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(mut j: JS, var this: Int64, var p_gameKeyCompleteMotionGestureInputEvent: Int64) -> Int64:
     var l_gameKeyCompleteMotionGestureInputEvent: Int64 = p_gameKeyCompleteMotionGestureInputEvent
-    _ = jm_add_1__hO(j, GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(j, this), l_gameKeyCompleteMotionGestureInputEvent)
+    _ = jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(j, GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(j, this), l_gameKeyCompleteMotionGestureInputEvent)
     if (j.jexc != 0):
         return 0
     return 0

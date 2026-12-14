@@ -13,7 +13,7 @@ def ImageAnimationSingletonInterfaceFactory__init_3(mut j: JS, var this: Int64, 
     var l_animationInterface: Int64 = p_animationInterface
     var l_width: Int64 = p_width
     var l_height: Int64 = p_height
-    _ = SingletonAnimationInterfaceFactory__init_1(j, this, ImageAnimation__new_2(j, jm_getInstanceWH_3__hIIO(j, AnimationFrameToImageUtil__s_getInstance_0(j), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0(j)))
+    _ = SingletonAnimationInterfaceFactory__init_1(j, this, ImageAnimation__new_2(j, jm_getInstanceWH_3__hIIO__xint_int_Animation(j, AnimationFrameToImageUtil__s_getInstance_0(j), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
     _ = ImageAnimationSingletonInterfaceFactory__initFields(j, this)

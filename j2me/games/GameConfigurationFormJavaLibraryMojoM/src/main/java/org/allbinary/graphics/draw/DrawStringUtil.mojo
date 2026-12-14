@@ -109,7 +109,7 @@ def DrawStringUtil__m_drawCenterStrings_6__pOAIIII(mut j: JS, var this: Int64, v
                             break
                         if (l_currentLength <= 4):
                             l_currentLength = l_linePortion
-                    _ = jm_drawCenterString_6__hOSIIII(j, this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(j, (l_y + (ji(j, ((ji(j, (l_index + jr_postinc(l_extraLines)))) * l_charHeight))))))
+                    _ = jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(j, this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(j, (l_y + (ji(j, ((ji(j, (l_index + jr_postinc(l_extraLines)))) * l_charHeight))))))
                     if (j.jexc != 0):
                         break
                     l_offset = ji(j, (l_offset + l_currentLength))

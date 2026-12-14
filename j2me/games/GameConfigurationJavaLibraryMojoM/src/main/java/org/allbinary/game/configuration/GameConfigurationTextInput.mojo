@@ -73,7 +73,7 @@ def GameConfigurationTextInput__s_update_1__pO(mut j: JS, var p_textField: Int64
     var l_anyType: Int64 = jm_getLabel_0(j, l_textField)
     if (j.jexc != 0):
         return 0
-    var l_gameConfigurationTextInput: Int64 = jm_get_1__hO(j, GameConfigurationTextInput__sget_hashtable(j), l_anyType)
+    var l_gameConfigurationTextInput: Int64 = jm_get_1__hO__xAny(j, GameConfigurationTextInput__sget_hashtable(j), l_anyType)
     if (j.jexc != 0):
         return 0
     _ = jm_setText_1__hS(j, l_gameConfigurationTextInput, jm_getString_0(j, l_textField))

@@ -36,7 +36,7 @@ def TerrainEventListener__m_onTerrainEvent_1__pO(mut j: JS, var this: Int64, var
     _ = jm_clear_0(j, TerrainEventListener__uget_list(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_add_1__hO(j, TerrainEventListener__uget_list(j, this), l_terrainEvent)
+    _ = jm_add_1__hO__xTerrainEvent(j, TerrainEventListener__uget_list(j, this), l_terrainEvent)
     if (j.jexc != 0):
         return 0
     return 0

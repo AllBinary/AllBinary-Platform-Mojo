@@ -33,7 +33,7 @@ def BasicPaintablesCanvas__new_4(mut j: JS, var p_cmdListener: Int64, var p_name
     return this
 def BasicPaintablesCanvas__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, BasicPaintablesCanvas__uget_colorFillPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, BasicPaintablesCanvas__uget_colorFillPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setColor_1__hU(j, l_graphics, BasicPaintablesCanvas__uget_foregroundColor(j, this))
@@ -41,19 +41,19 @@ def BasicPaintablesCanvas__m_paint_1__pO(mut j: JS, var this: Int64, var p_graph
         return 0
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, BasicPaintablesCanvas__uget_paintableArray(j, this)) - 1))
-        var jfirst_N78999: Bool = True
+        var jfirst_N79104: Bool = True
         while True:
-            if (not jfirst_N78999):
+            if (not jfirst_N79104):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N78999 = False
+            jfirst_N79104 = False
             if (not (l_index >= 0)):
                 break
-            _ = jm_paint_1__hO(j, jr_aget(j, BasicPaintablesCanvas__uget_paintableArray(j, this), l_index), l_graphics)
+            _ = jm_paint_1__hO__xGraphics(j, jr_aget(j, BasicPaintablesCanvas__uget_paintableArray(j, this), l_index), l_graphics)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
         return 0
-    _ = GameCommandCanvas__m_paint_1__hO(j, this, l_graphics)
+    _ = GameCommandCanvas__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

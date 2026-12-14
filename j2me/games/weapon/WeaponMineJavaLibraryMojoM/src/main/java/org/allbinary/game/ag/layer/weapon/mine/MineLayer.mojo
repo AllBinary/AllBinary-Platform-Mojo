@@ -43,7 +43,7 @@ def MineLayer__m_initXYZ_3__pIII(mut j: JS, var this: Int64, var p_x: Int64, var
     _ = jm_setPosition_3__hIII(j, this, ji(j, (l_x + 5)), ji(j, (l_y + 5)), l_z)
     if (j.jexc != 0):
         return 0
-    _ = jm_addListener_1__hO(j, MineLayer__uget_viewPositionEventHandler(j, this), this)
+    _ = jm_addListener_1__hO__xAllBinaryLayer(j, MineLayer__uget_viewPositionEventHandler(j, this), this)
     if (j.jexc != 0):
         return 0
     _ = jm_add_1__hU(j, SecondaryPlayerQueueFactory__s_getInstance_0(j), DropWeaponSound__s_getInstance_0(j))

@@ -52,19 +52,19 @@ def TouchButtonRecognizer__new_0(mut j: JS) -> Int64:
 def TouchButtonRecognizer__m_processRelease_2__pOI(mut j: JS, var this: Int64, var p_touchButtonInput: Int64, var p_deviceId: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
     var l_deviceId: Int64 = p_deviceId
-    _ = jm_release_2__hOI(j, TouchButtonRecognizer__uget_releaseHelper(j, this), l_touchButtonInput, l_deviceId)
+    _ = jm_release_2__hOI__xTouchButtonInput_int(j, TouchButtonRecognizer__uget_releaseHelper(j, this), l_touchButtonInput, l_deviceId)
     if (j.jexc != 0):
         return 0
     var l_gameKeyEvent: Int64 = jm_getGameKeyEvent_0(j, l_touchButtonInput)
     if (j.jexc != 0):
         return 0
-    _ = jm_fireEvent_1__hO(j, TouchButtonRecognizer__uget_upGameKeyEventHandler(j, this), l_gameKeyEvent)
+    _ = jm_fireEvent_1__hO__xGameKeyEvent(j, TouchButtonRecognizer__uget_upGameKeyEventHandler(j, this), l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
-    _ = jm_fireEvent_1__hO(j, jm_getInstanceForDevice_1__hI(j, TouchButtonRecognizer__uget_upGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
+    _ = jm_fireEvent_1__hO__xGameKeyEvent(j, jm_getInstanceForDevice_1__hI(j, TouchButtonRecognizer__uget_upGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
-    _ = jm_remove_1__hO(j, TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(j, this), l_touchButtonInput)
+    _ = jm_remove_1__hO__xTouchButtonInput(j, TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(j, this), l_touchButtonInput)
     if (j.jexc != 0):
         return 0
     return 0
@@ -73,11 +73,11 @@ def TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(mut j: JS, var this
     var l_y: Int64 = p_y
     var l_deviceId: Int64 = p_deviceId
     var l_touchButtonInput: Int64 = TouchButtonRecognizer__uget_lastPressedTouchButtonInput(j, this)
-    if jt(j, jm_contains_1__hO(j, TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(j, this), l_touchButtonInput)):
+    if jt(j, jm_contains_1__hO__xTouchButtonInput(j, TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(j, this), l_touchButtonInput)):
         _ = TouchButtonRecognizer__uset_lastPressedTouchButtonInput(j, this, jgetf_NONE(j, BasicTouchInputFactory__s_getInstance_0(j)))
         if (j.jexc != 0):
             return 0
-        _ = jm_processRelease_2__hOI(j, this, l_touchButtonInput, l_deviceId)
+        _ = jm_processRelease_2__hOI__xTouchButtonInput_int(j, this, l_touchButtonInput, l_deviceId)
         if (j.jexc != 0):
             return 0
         return 1
@@ -90,11 +90,11 @@ def TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(mut j: JS, var this
         var l_touchButton: Int64 = 0
         if True:
             var l_index: Int64 = ji(j, (jm_size_0(j, l_list) - 1))
-            var jfirst_N70813: Bool = True
+            var jfirst_N70825: Bool = True
             while True:
-                if (not jfirst_N70813):
+                if (not jfirst_N70825):
                     l_index = ji(j, (l_index - 1))
-                jfirst_N70813 = False
+                jfirst_N70825 = False
                 if (not (l_index >= 0)):
                     break
                 l_touchButton = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -110,7 +110,7 @@ def TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(mut j: JS, var this
                     l_touchButtonInput = jm_getTouchButtonInput_0(j, l_touchButton)
                     if (j.jexc != 0):
                         break
-                    _ = jm_processRelease_2__hOI(j, this, l_touchButtonInput, l_deviceId)
+                    _ = jm_processRelease_2__hOI__xTouchButtonInput_int(j, this, l_touchButtonInput, l_deviceId)
                     if (j.jexc != 0):
                         break
                     return 1
@@ -131,11 +131,11 @@ def TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(mut j: JS, var this: 
     var l_gameKeyEvent: Int64 = 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, l_list) - 1))
-        var jfirst_N71611: Bool = True
+        var jfirst_N71623: Bool = True
         while True:
-            if (not jfirst_N71611):
+            if (not jfirst_N71623):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N71611 = False
+            jfirst_N71623 = False
             if (not (l_index >= 0)):
                 break
             l_touchButton = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -151,21 +151,21 @@ def TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(mut j: JS, var this: 
                 l_touchButtonInput = jm_getTouchButtonInput_0(j, l_touchButton)
                 if (j.jexc != 0):
                     break
-                if jt(j, jnot(j, jm_contains_1__hO(j, TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(j, this), l_touchButtonInput))):
-                    _ = jm_release_2__hOI(j, TouchButtonRecognizer__uget_releaseHelper(j, this), l_touchButtonInput, l_deviceId)
+                if jt(j, jnot(j, jm_contains_1__hO__xTouchButtonInput(j, TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(j, this), l_touchButtonInput))):
+                    _ = jm_release_2__hOI__xTouchButtonInput_int(j, TouchButtonRecognizer__uget_releaseHelper(j, this), l_touchButtonInput, l_deviceId)
                     if (j.jexc != 0):
                         break
                     _ = TouchButtonRecognizer__uset_lastPressedTouchButtonInput(j, this, l_touchButtonInput)
-                    _ = jm_add_1__hO(j, TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(j, this), l_touchButtonInput)
+                    _ = jm_add_1__hO__xTouchButtonInput(j, TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(j, this), l_touchButtonInput)
                     if (j.jexc != 0):
                         break
                     l_gameKeyEvent = jm_getGameKeyEvent_0(j, l_touchButtonInput)
                     if (j.jexc != 0):
                         break
-                    _ = jm_fireEvent_1__hO(j, TouchButtonRecognizer__uget_downGameKeyEventHandler(j, this), l_gameKeyEvent)
+                    _ = jm_fireEvent_1__hO__xGameKeyEvent(j, TouchButtonRecognizer__uget_downGameKeyEventHandler(j, this), l_gameKeyEvent)
                     if (j.jexc != 0):
                         break
-                    _ = jm_fireEvent_1__hO(j, jm_getInstanceForDevice_1__hI(j, TouchButtonRecognizer__uget_downGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
+                    _ = jm_fireEvent_1__hO__xGameKeyEvent(j, jm_getInstanceForDevice_1__hI(j, TouchButtonRecognizer__uget_downGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
                     if (j.jexc != 0):
                         break
                 return 1

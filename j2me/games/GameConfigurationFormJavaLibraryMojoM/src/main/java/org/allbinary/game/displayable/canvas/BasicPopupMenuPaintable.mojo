@@ -47,7 +47,7 @@ def BasicPopupMenuPaintable__init_3(mut j: JS, var this: Int64, var p_rectangle:
         _ = BasicPopupMenuPaintable__uset_animationInterface(j, this, RectangleFilledAnimation__new_3(j, jm_getWidth_0(j, BasicPopupMenuPaintable__uget_rectangle(j, this)), jm_getHeight_0(j, BasicPopupMenuPaintable__uget_rectangle(j, this)), jgetf_TRANSPARENT_GREY(j, BasicColorFactory__s_getInstance_0(j))))
         if (j.jexc != 0):
             return 0
-    _ = jm_init_1__hO(j, this, l_rectangle)
+    _ = jm_init_1__hO__xRectangle(j, this, l_rectangle)
     if (j.jexc != 0):
         return 0
     return 0
@@ -69,20 +69,20 @@ def BasicPopupMenuPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int6
     var l_isOpenGL: Int64 = jm_isDefault_1__hU(j, l_features, jgetf_OPENGL(j, OpenGLFeatureFactory__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_updateMeasurement_2__hOS(j, BasicPopupMenuPaintable__uget_drawStringUtil(j, this), l_graphics, BasicPopupMenuPaintable__uget_label(j, this))
+    _ = jm_updateMeasurement_2__hOS__xGraphics_String(j, BasicPopupMenuPaintable__uget_drawStringUtil(j, this), l_graphics, BasicPopupMenuPaintable__uget_label(j, this))
     if (j.jexc != 0):
         return 0
     var l_BORDER: Int64 = 0
     if (jt(j, J2MEUtil__s_isHTML_0(j)) or jt(j, l_isOpenGL)):
-        l_BORDER = jidiv(j, MyFontProcessor__s_defaultCharWidth_1__hO(j, l_font), 2)
+        l_BORDER = jidiv(j, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(j, l_font), 2)
         if (j.jexc != 0):
             return 0
     elif ((jt(j, AndroidUtil__s_isAndroid_0(j)) or jt(j, J2MEUtil__s_isJ2SE_0(j))) or jt(j, SWTUtil__sget_isSWT(j))):
-        l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO(j, l_font)
+        l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO__xFont(j, l_font)
         if (j.jexc != 0):
             return 0
     else:
-        l_BORDER = ji(j, (MyFontProcessor__s_defaultCharWidth_1__hO(j, l_font) * 2))
+        l_BORDER = ji(j, (MyFontProcessor__s_defaultCharWidth_1__hO__xFont(j, l_font) * 2))
         if (j.jexc != 0):
             return 0
     _ = BasicPopupMenuPaintable__uset_BORDER(j, this, l_BORDER)
@@ -130,7 +130,7 @@ def BasicPopupMenuPaintable__m_init_1__pO(mut j: JS, var this: Int64, var p_rect
     return 0
 def BasicPopupMenuPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, BasicPopupMenuPaintable__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, BasicPopupMenuPaintable__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     var l_point: Int64 = jm_getPoint_0(j, BasicPopupMenuPaintable__uget_rectangle(j, this))
@@ -148,13 +148,13 @@ def BasicPopupMenuPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_gra
     var l_height: Int64 = jm_getHeight_0(j, BasicPopupMenuPaintable__uget_rectangle(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, BasicPopupMenuPaintable__uget_animationInterface(j, this), l_graphics, l_x, l_y)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, BasicPopupMenuPaintable__uget_animationInterface(j, this), l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     _ = jm_setBasicColorP_2__hOO(j, BasicPopupMenuPaintable__uget_basicSetColorUtil(j, this), l_graphics, BasicPopupMenuPaintable__uget_foregroundBasicColor(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_paintVerticle_5__hOSIII(j, BasicPopupMenuPaintable__uget_drawStringUtil(j, this), l_graphics, BasicPopupMenuPaintable__uget_label(j, this), ji(j, (l_x + BasicPopupMenuPaintable__uget_BORDER(j, this))), ji(j, (l_y + BasicPopupMenuPaintable__uget_offset(j, this))), 0)
+    _ = jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(j, BasicPopupMenuPaintable__uget_drawStringUtil(j, this), l_graphics, BasicPopupMenuPaintable__uget_label(j, this), ji(j, (l_x + BasicPopupMenuPaintable__uget_BORDER(j, this))), ji(j, (l_y + BasicPopupMenuPaintable__uget_offset(j, this))), 0)
     if (j.jexc != 0):
         return 0
     _ = jm_drawRect_4__hIIII(j, l_graphics, l_x, l_y, l_width, l_height)

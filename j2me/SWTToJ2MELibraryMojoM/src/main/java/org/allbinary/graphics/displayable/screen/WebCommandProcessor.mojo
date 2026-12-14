@@ -49,7 +49,7 @@ def WebCommandProcessor__m_process_3__pOOO(mut j: JS, var this: Int64, var p_mid
     var l_canvas: Int64 = p_canvas
     while True:
         if (jt(j, Desktop__s_isDesktopSupported_0(j)) and jt(j, jm_isSupported_1__hU(j, Desktop__s_getDesktop_0(j), jgetf_BROWSE(j, Desktop__sget_Action(j))))):
-            _ = jm_browse_1__hO(j, Desktop__s_getDesktop_0(j), URI__new_1(j, jm_removeAt_1__hI(j, WebCommandProcessor__uget_list(j, this), 0)))
+            _ = jm_browse_1__hO__xURI(j, Desktop__s_getDesktop_0(j), URI__new_1(j, jm_removeAt_1__hI(j, WebCommandProcessor__uget_list(j, this), 0)))
             if (j.jexc != 0):
                 break
         break

@@ -46,8 +46,8 @@ def LayerManagerEventHandler__new_0(mut j: JS) -> Int64:
     return this
 def LayerManagerEventHandler__m_addListener_1__pO(mut j: JS, var this: Int64, var p_layerManagerEventListener: Int64) -> Int64:
     var l_layerManagerEventListener: Int64 = p_layerManagerEventListener
-    if jt(j, jnot(j, jm_contains_1__hO(j, LayerManagerEventHandler__uget_list(j, this), l_layerManagerEventListener))):
-        _ = jm_add_1__hO(j, LayerManagerEventHandler__uget_list(j, this), l_layerManagerEventListener)
+    if jt(j, jnot(j, jm_contains_1__hO__xLayerManagerEventListener(j, LayerManagerEventHandler__uget_list(j, this), l_layerManagerEventListener))):
+        _ = jm_add_1__hO__xLayerManagerEventListener(j, LayerManagerEventHandler__uget_list(j, this), l_layerManagerEventListener)
         if (j.jexc != 0):
             return 0
     return 0
@@ -61,10 +61,10 @@ def LayerManagerEventHandler__m_removeAllListeners_0(mut j: JS, var this: Int64)
     return 0
 def LayerManagerEventHandler__m_removeListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, LayerManagerEventHandler__uget_list(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, LayerManagerEventHandler__uget_list(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_removeListener_1__hO(j, this, l_eventListenerInterface)
+    _ = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -81,7 +81,7 @@ def LayerManagerEventHandler__m_fireEvent_1__pO(mut j: JS, var this: Int64, var 
                 var l_layerManagerEventListener: Int64 = jr_aget(j, jgetf_objectArray(j, LayerManagerEventHandler__uget_list(j, this)), l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_onCreateLayerManagerEvent_1__hO(j, l_layerManagerEventListener, l_eventObject)
+                _ = jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(j, l_layerManagerEventListener, l_eventObject)
                 if (j.jexc != 0):
                     break
                 break
@@ -95,7 +95,7 @@ def LayerManagerEventHandler__m_fireEvent_1__pO(mut j: JS, var this: Int64, var 
                 break
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_fireEvent_1__hO(j, this, l_eventObject)
+    _ = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(j, this, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0
@@ -112,7 +112,7 @@ def LayerManagerEventHandler__m_fireDeleteEvent_1__pO(mut j: JS, var this: Int64
                 var l_layerManagerEventListener: Int64 = jr_aget(j, jgetf_objectArray(j, LayerManagerEventHandler__uget_list(j, this)), l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_onDeleteLayerManagerEvent_1__hO(j, l_layerManagerEventListener, l_eventObject)
+                _ = jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(j, l_layerManagerEventListener, l_eventObject)
                 if (j.jexc != 0):
                     break
                 break
@@ -136,7 +136,7 @@ def LayerManagerEventHandler__m_fireDeleteEvent_1__pO(mut j: JS, var this: Int64
             if (j.jexc != 0):
                 break
             l_layerManagerEventListenerInterface = (l_eventListenerInterface)
-            _ = jm_onDeleteLayerManagerEvent_1__hO(j, l_layerManagerEventListenerInterface, l_eventObject)
+            _ = jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(j, l_layerManagerEventListenerInterface, l_eventObject)
             if (j.jexc != 0):
                 break
             break
@@ -156,7 +156,7 @@ def LayerManagerEventHandler__m_process_2__pOO(mut j: JS, var this: Int64, var p
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_layerManagerEventListenerInterface: Int64 = (l_eventListenerInterface)
-    _ = jm_onCreateLayerManagerEvent_1__hO(j, l_layerManagerEventListenerInterface, l_eventObject)
+    _ = jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(j, l_layerManagerEventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

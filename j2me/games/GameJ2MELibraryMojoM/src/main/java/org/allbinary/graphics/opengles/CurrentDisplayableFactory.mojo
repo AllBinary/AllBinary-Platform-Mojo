@@ -95,19 +95,19 @@ def CurrentDisplayableFactory__new_0(mut j: JS) -> Int64:
 def CurrentDisplayableFactory__m_setMyCanvas_1__pO(mut j: JS, var this: Int64, var p_displayable: Int64) -> Int64:
     var l_displayable: Int64 = p_displayable
     if jisa(j, jclass(j, CurrentDisplayableFactory__uget_displayable(j, this)), jcid_MyCanvas):
-        if jt(j, jm_hasChild_1__hO(j, l_displayable, CurrentDisplayableFactory__uget_displayable(j, this))):
-            _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Child Displayable is already set for: ")), jm_toString_1__hO(j, CurrentDisplayableFactory__uget_stringUtil(j, this), l_displayable))), this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(j, this))
+        if jt(j, jm_hasChild_1__hO__xMyCanvas(j, l_displayable, CurrentDisplayableFactory__uget_displayable(j, this))):
+            _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Child Displayable is already set for: ")), jm_toString_1__hO__xMyCanvas(j, CurrentDisplayableFactory__uget_stringUtil(j, this), l_displayable))), this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(j, this))
             if (j.jexc != 0):
                 return 0
             return 0
-    _ = jm_setDisplayable_1__hO(j, this, l_displayable)
+    _ = jm_setDisplayable_1__hO__xMyCanvas(j, this, l_displayable)
     if (j.jexc != 0):
         return 0
     return 0
 def CurrentDisplayableFactory__m_setDisplayable_1__pO(mut j: JS, var this: Int64, var p_displayable: Int64) -> Int64:
     var l_displayable: Int64 = p_displayable
     _ = CurrentDisplayableFactory__uset_displayable(j, this, l_displayable)
-    _ = jm_setOpenGlReadydisplayable_1__hO(j, this, l_displayable)
+    _ = jm_setOpenGlReadydisplayable_1__hO__xDisplayable(j, this, l_displayable)
     if (j.jexc != 0):
         return 0
     return 0
@@ -122,7 +122,7 @@ def CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0(mut j: JS, var this
     return CurrentDisplayableFactory__uget_openGlReadydisplayable(j, this)
 def CurrentDisplayableFactory__m_setRunnable_1__pO(mut j: JS, var this: Int64, var p_runnable: Int64) -> Int64:
     var l_runnable: Int64 = p_runnable
-    _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), CurrentDisplayableFactory__uget_RUNNABLE(j, this)), jm_toString_1__hO(j, CurrentDisplayableFactory__uget_stringUtil(j, this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(j, this))
+    _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), CurrentDisplayableFactory__uget_RUNNABLE(j, this)), jm_toString_1__hO__xGameRunnable(j, CurrentDisplayableFactory__uget_stringUtil(j, this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(j, this))
     if (j.jexc != 0):
         return 0
     _ = CurrentDisplayableFactory__uset_runnable(j, this, l_runnable)
@@ -131,7 +131,7 @@ def CurrentDisplayableFactory__m_setRunnable_1__pO(mut j: JS, var this: Int64, v
         if (j.jexc != 0):
             return 0
     else:
-        _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(j, this)), jm_toString_1__hO(j, CurrentDisplayableFactory__uget_stringUtil(j, this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(j, this))
+        _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(j, this)), jm_toString_1__hO__xGameRunnable(j, CurrentDisplayableFactory__uget_stringUtil(j, this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(j, this))
         if (j.jexc != 0):
             return 0
     return 0
@@ -192,7 +192,7 @@ def CurrentDisplayableFactory__m_getUsedRunnable_0(mut j: JS, var this: Int64) -
     return CurrentDisplayableFactory__uget_usedRunnable(j, this)
 def CurrentDisplayableFactory__m_setUsedRunnable_1__pO(mut j: JS, var this: Int64, var p_usedRunnable: Int64) -> Int64:
     var l_usedRunnable: Int64 = p_usedRunnable
-    _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), CurrentDisplayableFactory__uget_RUNNABLE(j, this)), jm_toString_1__hO(j, CurrentDisplayableFactory__uget_stringUtil(j, this), CurrentDisplayableFactory__uget_runnable(j, this))), jgetf_COLON_SEP(j, CommonSeps__s_getInstance_0(j))), jm_toString_1__hO(j, CurrentDisplayableFactory__uget_stringUtil(j, this), l_usedRunnable))), this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(j, this))
+    _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), CurrentDisplayableFactory__uget_RUNNABLE(j, this)), jm_toString_1__hO(j, CurrentDisplayableFactory__uget_stringUtil(j, this), CurrentDisplayableFactory__uget_runnable(j, this))), jgetf_COLON_SEP(j, CommonSeps__s_getInstance_0(j))), jm_toString_1__hO__xGameRunnable(j, CurrentDisplayableFactory__uget_stringUtil(j, this), l_usedRunnable))), this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(j, this))
     if (j.jexc != 0):
         return 0
     _ = CurrentDisplayableFactory__uset_usedRunnable(j, this, l_usedRunnable)

@@ -40,10 +40,10 @@ def RaceTrackPickupLayer__m_setTiledLayer_1__pO(mut j: JS, var this: Int64, var 
     var l_viewPosition: Int64 = jm_getViewPosition_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_setTiledLayer_1__hO(j, l_viewPosition, l_tiledLayer)
+    _ = jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(j, l_viewPosition, l_tiledLayer)
     if (j.jexc != 0):
         return 0
-    _ = jm_addListener_1__hO(j, RaceTrackPickupLayer__uget_viewPositionEventHandler(j, this), this)
+    _ = jm_addListener_1__hO__xAllBinaryLayer(j, RaceTrackPickupLayer__uget_viewPositionEventHandler(j, this), this)
     if (j.jexc != 0):
         return 0
     return 0

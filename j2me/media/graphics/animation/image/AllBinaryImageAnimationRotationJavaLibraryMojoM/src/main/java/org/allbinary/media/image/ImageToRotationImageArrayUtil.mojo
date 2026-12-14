@@ -50,14 +50,14 @@ def ImageToRotationImageArrayUtil__m_generate_3__pOII(mut j: JS, var this: Int64
         return 0
     if True:
         var l_index: Int64 = 1
-        var jfirst_N70815: Bool = True
+        var jfirst_N70842: Bool = True
         while True:
-            if (not jfirst_N70815):
+            if (not jfirst_N70842):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70815 = False
+            jfirst_N70842 = False
             if (not (l_index < l_totalFrames)):
                 break
-            _ = jr_aset(j, l_imageArray, l_index, jm_createRotatedImage_2__hOI(j, l_imageRotationUtil, l_image, ji(j, (l_index * l_angleIncrement))))
+            _ = jr_aset(j, l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(j, l_imageRotationUtil, l_image, ji(j, (l_index * l_angleIncrement))))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

@@ -78,7 +78,7 @@ def MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(mut j: JS, var thi
             l_layerInterfaceFactoryInterface = jr_aget(j, jgetf_objectArray(j, l_countedBasicArrayList), l_index_d1)
             if (j.jexc != 0):
                 break
-            _ = jm_add_1__hO(j, MakeCountedPartsSingletonArrayFactory__uget_list(j, this), CountedLayerInterfaceFactoryPart__new_2(j, 0, l_layerInterfaceFactoryInterface))
+            _ = jm_add_1__hO__xCountedLayerInterfaceFactoryPart(j, MakeCountedPartsSingletonArrayFactory__uget_list(j, this), CountedLayerInterfaceFactoryPart__new_2(j, 0, l_layerInterfaceFactoryInterface))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

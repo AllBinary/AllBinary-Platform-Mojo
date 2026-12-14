@@ -32,11 +32,11 @@ def HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(mut j: JS, var this
     var l_command: Int64 = p_command
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(j, this)) - 1))
-        var jfirst_N69092: Bool = True
+        var jfirst_N69178: Bool = True
         while True:
-            if (not jfirst_N69092):
+            if (not jfirst_N69178):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N69092 = False
+            jfirst_N69178 = False
             if (not (l_index >= 0)):
                 break
             if (l_command == jr_aget(j, HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(j, this), l_index)):
@@ -48,11 +48,11 @@ def HighScoreCommandsBaseFactory__m_getIndex_1__pO(mut j: JS, var this: Int64, v
     var l_command: Int64 = p_command
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(j, this)) - 1))
-        var jfirst_N69295: Bool = True
+        var jfirst_N69381: Bool = True
         while True:
-            if (not jfirst_N69295):
+            if (not jfirst_N69381):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N69295 = False
+            jfirst_N69381 = False
             if (not (l_index >= 0)):
                 break
             if (l_command == jr_aget(j, HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(j, this), l_index)):

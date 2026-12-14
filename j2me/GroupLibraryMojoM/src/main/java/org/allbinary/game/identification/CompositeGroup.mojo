@@ -62,13 +62,13 @@ def CompositeGroup__m_add_1__pO(mut j: JS, var this: Int64, var p_groupInterface
     _ = jm_putF_3__hSOS(j, CompositeGroup__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jgetf_ADD(j, l_commonStrings))
     if (j.jexc != 0):
         return 0
-    _ = jm_add_1__hO(j, CompositeGroup__uget_list(j, this), l_groupInterface)
+    _ = jm_add_1__hO__xGroup(j, CompositeGroup__uget_list(j, this), l_groupInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def CompositeGroup__m_isInGroup_1__pO(mut j: JS, var this: Int64, var p_groupInterface: Int64) -> Int64:
     var l_groupInterface: Int64 = p_groupInterface
-    if jt(j, jm_contains_1__hO(j, CompositeGroup__uget_list(j, this), l_groupInterface)):
+    if jt(j, jm_contains_1__hO__xGroup(j, CompositeGroup__uget_list(j, this), l_groupInterface)):
         return 1
     else:
         return 0

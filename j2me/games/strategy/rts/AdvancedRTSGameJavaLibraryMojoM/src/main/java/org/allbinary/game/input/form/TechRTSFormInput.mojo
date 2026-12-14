@@ -35,7 +35,7 @@ def TechRTSFormInput__new_1(mut j: JS, var p_groupInterface: Int64) -> Int64:
     return this
 def TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, var p_allBinaryGameLayerManager: Int64) -> Int64:
     var l_allBinaryGameLayerManager: Int64 = p_allBinaryGameLayerManager
-    _ = RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(j, this, l_allBinaryGameLayerManager)
+    _ = RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, this, l_allBinaryGameLayerManager)
     if (j.jexc != 0):
         return 0
     var l_geographicMapCompositeInterface: Int64 = l_allBinaryGameLayerManager
@@ -52,7 +52,7 @@ def TechRTSFormInput__m_processGameSpecific_5__pOOOOI(mut j: JS, var this: Int64
     var l_layerManager: Int64 = p_layerManager
     var l_item: Int64 = p_item
     var l_itemIndex: Int64 = p_itemIndex
-    _ = RTSFormInput__m_process_1__hO(j, this, l_layerManager)
+    _ = RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(j, this, l_layerManager)
     if (j.jexc != 0):
         return 0
     var l_commonStrings: Int64 = CommonStrings__s_getInstance_0(j)

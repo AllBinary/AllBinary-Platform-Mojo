@@ -37,7 +37,7 @@ def ImageArrayRotationAnimationPool__s_getInstance_0(mut j: JS) -> Int64:
     return ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL(j)
 def ImageArrayRotationAnimationPool__m_remove_1__pO(mut j: JS, var this: Int64, var p_key: Int64) -> Int64:
     var l_key: Int64 = p_key
-    var l_cacheableInterface: Int64 = BasicArrayListResetablePool__m_remove_1__hO(j, this, l_key)
+    var l_cacheableInterface: Int64 = BasicArrayListResetablePool__m_remove_1__hO__xAny(j, this, l_key)
     if (j.jexc != 0):
         return 0
     var l_allBinaryImageRotationAnimationInfo: Int64 = l_key

@@ -16,7 +16,7 @@ def PointsLayerCircularStaticPool__init_2(mut j: JS, var this: Int64, var p_allb
     if (j.jexc != 0):
         return 0
     _ = PointsLayerCircularStaticPool__initFields(j, this)
-    _ = AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(j, this, l_allbinaryLayerFactoryInterface, l_total)
+    _ = AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(j, this, l_allbinaryLayerFactoryInterface, l_total)
     if (j.jexc != 0):
         return 0
     return 0
@@ -33,7 +33,7 @@ def PointsLayerCircularStaticPool__m_visit_1__pO(mut j: JS, var this: Int64, var
     if (j.jexc != 0):
         return 0
     var l_scoreableInterface: Int64 = l_sourceLayerInterface
-    _ = jm_visit_1__hO(j, l_pointsLayer, l_scoreableInterface)
+    _ = jm_visit_1__hO__xScoreableInterface(j, l_pointsLayer, l_scoreableInterface)
     if (j.jexc != 0):
         return 0
     return 0

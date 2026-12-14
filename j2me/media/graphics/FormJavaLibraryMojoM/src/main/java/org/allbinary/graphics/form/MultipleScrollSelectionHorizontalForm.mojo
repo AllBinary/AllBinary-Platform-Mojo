@@ -40,7 +40,7 @@ def MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO(mut j: JS, v
     var l_scrollSelectionForm: Int64 = MultipleScrollSelectionHorizontalForm__new_6(j, l_title, l_items, ItemPaintableFactory__s_getInstance_0(j), l_border, l_backgroundBasicColor, l_foregroundBasicColor)
     if (j.jexc != 0):
         return 0
-    _ = jm_init_2__hOO(j, l_scrollSelectionForm, l_rectangle, l_formType)
+    _ = jm_init_2__hOO__xRectangle_FormType(j, l_scrollSelectionForm, l_rectangle, l_formType)
     if (j.jexc != 0):
         return 0
     return l_scrollSelectionForm
@@ -81,7 +81,7 @@ def MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(mut j: JS, var this:
 def MultipleScrollSelectionHorizontalForm__m_init_2__pOO(mut j: JS, var this: Int64, var p_rectangle: Int64, var p_formType: Int64) -> Int64:
     var l_rectangle: Int64 = p_rectangle
     var l_formType: Int64 = p_formType
-    _ = ScrollSelectionForm__m_init_2__hOO(j, this, l_rectangle, l_formType)
+    _ = ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(j, this, l_rectangle, l_formType)
     if (j.jexc != 0):
         return 0
     var l_formTypeFactory: Int64 = FormTypeFactory__s_getInstance_0(j)
@@ -120,10 +120,10 @@ def MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(mut j: JS
     var l_item: Int64 = p_item
     var l_dx: Int64 = p_dx
     var l_dy: Int64 = p_dy
-    var l_dx2: Int64 = ji(j, (jm_paintItem_5__hOIOII(j, this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(j, this)))
+    var l_dx2: Int64 = ji(j, (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(j, this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_4__hOIII(j, MultipleScrollSelectionHorizontalForm__uget_paintable(j, this), l_graphics, l_index, l_dx, l_dy)
+    _ = jm_paint_4__hOIII__xGraphics_int_int_int(j, MultipleScrollSelectionHorizontalForm__uget_paintable(j, this), l_graphics, l_index, l_dx, l_dy)
     if (j.jexc != 0):
         return 0
     l_dx = l_dx2
@@ -134,10 +134,10 @@ def MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(mut j: JS, 
     var l_item: Int64 = p_item
     var l_dx: Int64 = p_dx
     var l_dy: Int64 = p_dy
-    _ = jm_paintItem_5__hOIOII(j, this, l_graphics, l_index, l_item, l_dx, l_dy)
+    _ = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(j, this, l_graphics, l_index, l_item, l_dx, l_dy)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_4__hOIII(j, MultipleScrollSelectionHorizontalForm__uget_paintable(j, this), l_graphics, l_index, l_dx, l_dy)
+    _ = jm_paint_4__hOIII__xGraphics_int_int_int(j, MultipleScrollSelectionHorizontalForm__uget_paintable(j, this), l_graphics, l_index, l_dx, l_dy)
     if (j.jexc != 0):
         return 0
     return l_dx
@@ -146,7 +146,7 @@ def MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(mut j: JS, var this
 def MultipleScrollSelectionHorizontalForm__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     while True:
-        _ = jm_process_1__hO(j, MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(j, this), l_graphics)
+        _ = jm_process_1__hO__xGraphics(j, MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(j, this), l_graphics)
         if (j.jexc != 0):
             break
         var l_start: Int64 = jm_getStartIndex_0(j, this)
@@ -157,7 +157,7 @@ def MultipleScrollSelectionHorizontalForm__m_paint_1__pO(mut j: JS, var this: In
             break
         var l_dx: Int64 = MultipleScrollSelectionHorizontalForm__uget_x(j, this)
         var l_dy: Int64 = MultipleScrollSelectionHorizontalForm__uget_y(j, this)
-        _ = jm_paint_1__hO(j, MultipleScrollSelectionHorizontalForm__uget_rectPaintable(j, this), l_graphics)
+        _ = jm_paint_1__hO__xGraphics(j, MultipleScrollSelectionHorizontalForm__uget_rectPaintable(j, this), l_graphics)
         if (j.jexc != 0):
             break
         _ = jm_drawString_4__hUUUI(j, l_graphics, jm_getTitle_0(j, this), MultipleScrollSelectionHorizontalForm__uget_x(j, this), ji(j, (MultipleScrollSelectionHorizontalForm__uget_y(j, this) - MultipleScrollSelectionHorizontalForm__uget_fontHeight(j, this))), 0)
@@ -166,11 +166,11 @@ def MultipleScrollSelectionHorizontalForm__m_paint_1__pO(mut j: JS, var this: In
         var l_item: Int64 = 0
         if True:
             var l_index: Int64 = l_start
-            var jfirst_N77537: Bool = True
+            var jfirst_N77557: Bool = True
             while True:
-                if (not jfirst_N77537):
+                if (not jfirst_N77557):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N77537 = False
+                jfirst_N77557 = False
                 if (not (l_index < l_size)):
                     break
                 l_item = jm_get_1__hI(j, this, l_index)
@@ -184,7 +184,7 @@ def MultipleScrollSelectionHorizontalForm__m_paint_1__pO(mut j: JS, var this: In
                         _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "painting beyond maxx: ")), jm_getMaxX_0(j, MultipleScrollSelectionHorizontalForm__uget_rectangle(j, this)))), this, jgetf_PAINT(j, MultipleScrollSelectionHorizontalForm__uget_canvasStrings(j, this)))
                         if (j.jexc != 0):
                             break
-                l_dx = jm_paint_5__hOIOII(j, MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(j, this), l_graphics, l_index, l_item, l_dx, l_dy)
+                l_dx = jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(j, MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(j, this), l_graphics, l_index, l_item, l_dx, l_dy)
                 if (j.jexc != 0):
                     break
         if (j.jexc != 0):

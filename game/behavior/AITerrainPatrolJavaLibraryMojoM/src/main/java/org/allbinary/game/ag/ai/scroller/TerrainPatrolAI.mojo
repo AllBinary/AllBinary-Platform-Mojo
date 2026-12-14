@@ -27,7 +27,7 @@ def TerrainPatrolAI__init_3(mut j: JS, var this: Int64, var p_hashtable: Int64, 
     if (j.jexc != 0):
         return 0
     _ = TerrainPatrolAI__initFields(j, this)
-    _ = jm_addListener_1__hO(j, TerrainEventHandler__s_getInstance_1__hO(j, l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(j, this))
+    _ = jm_addListener_1__hO(j, TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(j, l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(j, this))
     if (j.jexc != 0):
         return 0
     _ = jm_onTerrainEvent_1__hU(j, TerrainPatrolAI__uget_terrainEventListener(j, this), jm_getNext_1__hO(j, TerrainEventCircularStaticPool__s_getInstance_0(j), TerrainPatrolAI__uget_CLIFF(j, this)))
@@ -58,11 +58,11 @@ def TerrainPatrolAI__m_changeDirectionIfCliffReached_0(mut j: JS, var this: Int6
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N71593: Bool = True
+        var jfirst_N71651: Bool = True
         while True:
-            if (not jfirst_N71593):
+            if (not jfirst_N71651):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N71593 = False
+            jfirst_N71651 = False
             if (not (l_index < l_size)):
                 break
             var l_terrainEvent: Int64 = jm_removeAt_1__hI(j, l_list, l_index)

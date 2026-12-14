@@ -38,19 +38,19 @@ def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(mut j: JS, var thi
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N71220: Bool = True
+        var jfirst_N71278: Bool = True
         while True:
-            if (not jfirst_N71220):
+            if (not jfirst_N71278):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N71220 = False
+            jfirst_N71278 = False
             if (not (l_index < jr_alen(j, l_integerArray))):
                 break
-            var l_integerCanBeNull: Int64 = jm_get_1__hO(j, l_hashtable, jr_aget(j, l_integerArray, l_index))
+            var l_integerCanBeNull: Int64 = jm_get_1__hO__xAny(j, l_hashtable, jr_aget(j, l_integerArray, l_index))
             if (j.jexc != 0):
                 break
             if (l_integerCanBeNull == 0):
                 break
-            _ = jm_add_1__hO(j, l_list, l_integerCanBeNull)
+            _ = jm_add_1__hO__xAny(j, l_list, l_integerCanBeNull)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -92,11 +92,11 @@ def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(mut j: JS, var thi
         return 0
     if True:
         var l_index_d1: Int64 = 0
-        var jfirst_N71984: Bool = True
+        var jfirst_N72042: Bool = True
         while True:
-            if (not jfirst_N71984):
+            if (not jfirst_N72042):
                 l_index_d1 = ji(j, (l_index_d1 + 1))
-            jfirst_N71984 = False
+            jfirst_N72042 = False
             if (not (l_index_d1 < jr_alen(j, l_numberOnSameTeam))):
                 break
             _ = jr_aset(j, l_numberOnSameTeam, l_index_d1, jr_aget(j, jgetf_objectArray(j, l_list), l_index_d1))

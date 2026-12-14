@@ -54,7 +54,7 @@ def VectorAnimation__init_3(mut j: JS, var this: Int64, var p_currentPoints: Int
     _ = jm_setPoints_1__hA(j, this, l_currentPoints)
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0
@@ -70,7 +70,7 @@ def VectorAnimation__m_setBasicColorP_1__pO(mut j: JS, var this: Int64, var p_ba
     var l_changed: Int64 = 0
     if ((jm_getBasicColorP_0(j, this) == 0) or (jm_intValue_0(j, jm_getBasicColorP_0(j, this)) != jm_intValue_0(j, l_basicColor))):
         l_changed = 1
-    _ = IndexedAnimation__m_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     if jt(j, l_changed):
@@ -83,7 +83,7 @@ def VectorAnimation__m_changeBasicColor_1__pO(mut j: JS, var this: Int64, var p_
     var l_changed: Int64 = 0
     if ((jm_getChangeBasicColor_0(j, this) == 0) or (jm_intValue_0(j, jm_getChangeBasicColor_0(j, this)) != jm_intValue_0(j, l_basicColor))):
         l_changed = 1
-    _ = IndexedAnimation__m_changeBasicColor_1__hO(j, this, l_basicColor)
+    _ = IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     if jt(j, l_changed):
@@ -185,7 +185,7 @@ def VectorAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_graphic
     _ = jm_setBasicColorP_2__hOU(j, VectorAnimation__uget_basicSetColorUtil(j, this), l_graphics, VectorAnimation__uget_basicColor(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_paintVectors_3__hOII(j, this, l_graphics, l_x, l_y)
+    _ = jm_paintVectors_3__hOII__xGraphics_int_int(j, this, l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     return 0

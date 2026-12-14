@@ -55,7 +55,7 @@ def BaseGameInitialization__m_initKeyMapping_2__pOI(mut j: JS, var this: Int64, 
     var l_abeClientInformation: Int64 = p_abeClientInformation
     var l_portion: Int64 = p_portion
     if jt(j, jm_isChangedFeature_1__hU(j, ChangedGameFeatureListener__s_getInstance_0(j), jgetf_INPUT_MAPPING(j, InputFeatureFactory__s_getInstance_0(j)))):
-        _ = jm_init_1__hO(j, jm_getPersistentInputMappingInstance_0(j, PlatformInputMappingFactory__s_getInstance_0(j)), l_abeClientInformation)
+        _ = jm_init_1__hO__xAbeClientInformationInterface(j, jm_getPersistentInputMappingInstance_0(j, PlatformInputMappingFactory__s_getInstance_0(j)), l_abeClientInformation)
         if (j.jexc != 0):
             return 0
         _ = jm_addNormalPortion_2__hIS(j, ProgressCanvasFactory__s_getInstance_0(j), 50, jr_str(j, "Game Keys"))
@@ -82,7 +82,7 @@ def BaseGameInitialization__m_init_3__pOOI(mut j: JS, var this: Int64, var p_abe
         _ = jm_initKey_1__hI(j, this, jm_getPortion_0(j, this))
         if (j.jexc != 0):
             return 0
-        _ = jm_initKeyMapping_2__hOI(j, this, l_abeClientInformation, jm_getPortion_0(j, this))
+        _ = jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(j, this, l_abeClientInformation, jm_getPortion_0(j, this))
         if (j.jexc != 0):
             return 0
         _ = jm_init_0(j, GameKeyEventFactory__s_getInstance_0(j))

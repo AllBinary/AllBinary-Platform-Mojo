@@ -46,8 +46,8 @@ def UpGameKeyEventHandlerBase__new_0(mut j: JS) -> Int64:
     return this
 def UpGameKeyEventHandlerBase__m_addListener_1__pO(mut j: JS, var this: Int64, var p_playerGameInput: Int64) -> Int64:
     var l_playerGameInput: Int64 = p_playerGameInput
-    if jt(j, jnot(j, jm_contains_1__hO(j, UpGameKeyEventHandlerBase__uget_list(j, this), l_playerGameInput))):
-        _ = jm_add_1__hO(j, UpGameKeyEventHandlerBase__uget_list(j, this), l_playerGameInput)
+    if jt(j, jnot(j, jm_contains_1__hO__xPlayerGameInput(j, UpGameKeyEventHandlerBase__uget_list(j, this), l_playerGameInput))):
+        _ = jm_add_1__hO__xPlayerGameInput(j, UpGameKeyEventHandlerBase__uget_list(j, this), l_playerGameInput)
         if (j.jexc != 0):
             return 0
     return 0
@@ -61,19 +61,19 @@ def UpGameKeyEventHandlerBase__m_removeAllListeners_0(mut j: JS, var this: Int64
     return 0
 def UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, UpGameKeyEventHandlerBase__uget_list(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, UpGameKeyEventHandlerBase__uget_list(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_removeListenerSingleThreaded_1__hO(j, this, l_eventListenerInterface)
+    _ = BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def UpGameKeyEventHandlerBase__m_removeListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, UpGameKeyEventHandlerBase__uget_list(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, UpGameKeyEventHandlerBase__uget_list(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_removeListener_1__hO(j, this, l_eventListenerInterface)
+    _ = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -90,7 +90,7 @@ def UpGameKeyEventHandlerBase__m_fireEvent_1__pO(mut j: JS, var this: Int64, var
                 var l_playerGameInput: Int64 = jr_aget(j, jgetf_objectArray(j, UpGameKeyEventHandlerBase__uget_list(j, this)), l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_onUpGameKeyEvent_1__hO(j, l_playerGameInput, l_eventObject)
+                _ = jm_onUpGameKeyEvent_1__hO__xGameKeyEvent(j, l_playerGameInput, l_eventObject)
                 if (j.jexc != 0):
                     break
                 break
@@ -104,7 +104,7 @@ def UpGameKeyEventHandlerBase__m_fireEvent_1__pO(mut j: JS, var this: Int64, var
                 break
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_fireEvent_1__hO(j, this, l_eventObject)
+    _ = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(j, this, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0
@@ -112,7 +112,7 @@ def UpGameKeyEventHandlerBase__m_process_2__pOO(mut j: JS, var this: Int64, var 
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_upGameKeyEventListenerInterface: Int64 = l_eventListenerInterface
-    _ = jm_onUpGameKeyEvent_1__hO(j, l_upGameKeyEventListenerInterface, l_eventObject)
+    _ = jm_onUpGameKeyEvent_1__hO__xGameKeyEvent(j, l_upGameKeyEventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

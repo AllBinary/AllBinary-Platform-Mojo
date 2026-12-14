@@ -56,7 +56,7 @@ def ExceptionUtil__m_getStackTrace_1__pO(mut j: JS, var this: Int64, var p_e: In
         var l_printStream: Int64 = PrintStream__new_1(j, l_byteArrayOutputStream)
         if (j.jexc != 0):
             return 0
-        _ = jm_printStackTrace_1__hO(j, l_e, l_printStream)
+        _ = jm_printStackTrace_1__hO__xPrintStream(j, l_e, l_printStream)
         if (j.jexc != 0):
             return 0
         var l_output: Int64 = jm_toString_0(j, l_byteArrayOutputStream)

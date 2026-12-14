@@ -45,7 +45,7 @@ def BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(mut j: JS, var this: Int
     var l_weaponProperties: Int64 = p_weaponProperties
     var l_scoreableInterface: Int64 = p_scoreableInterface
     var l_relativeRelationship: Int64 = p_relativeRelationship
-    _ = jm_init_4__hOOOO(j, BasicWeaponPartCircularPool__uget_basicWeaponPart(j, this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+    _ = jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(j, BasicWeaponPartCircularPool__uget_basicWeaponPart(j, this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
     if (j.jexc != 0):
         return 0
     return BasicWeaponPartCircularPool__uget_basicWeaponPart(j, this)

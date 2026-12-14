@@ -38,7 +38,7 @@ def AbCrypt__m_init_1__pS(mut j: JS, var this: Int64, var p_keyAsString: Int64) 
         return 0
     while True:
         while True:
-            _ = Security__s_addProvider_1__hO(j, BouncyCastleProvider__new_0(j))
+            _ = Security__s_addProvider_1__hO__xBouncyCastleProvider(j, BouncyCastleProvider__new_0(j))
             if (j.jexc != 0):
                 break
             break
@@ -59,7 +59,7 @@ def AbCrypt__m_init_1__pS(mut j: JS, var this: Int64, var p_keyAsString: Int64) 
         var l_keyFactory: Int64 = SecretKeyFactory__s_getInstance_1__hS(j, AbCrypt__uget_algorithm(j, this))
         if (j.jexc != 0):
             break
-        var l_secretKey: Int64 = jm_generateSecret_1__hO(j, l_keyFactory, l_keySpec)
+        var l_secretKey: Int64 = jm_generateSecret_1__hO__xKeySpec(j, l_keyFactory, l_keySpec)
         if (j.jexc != 0):
             break
         var l_cipher: Int64 = Cipher__s_getInstance_1__hS(j, AbCrypt__uget_algorithm(j, this))

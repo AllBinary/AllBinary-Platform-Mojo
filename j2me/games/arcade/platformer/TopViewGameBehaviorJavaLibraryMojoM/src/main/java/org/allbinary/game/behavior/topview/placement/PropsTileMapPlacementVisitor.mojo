@@ -44,20 +44,20 @@ def PropsTileMapPlacementVisitor__m_visit_2__pOA(mut j: JS, var this: Int64, var
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70340: Bool = True
+        var jfirst_N70367: Bool = True
         while True:
-            if (not jfirst_N70340):
+            if (not jfirst_N70367):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70340 = False
+            jfirst_N70367 = False
             if (not (l_index < l_size)):
                 break
             if True:
                 var l_index2: Int64 = 0
-                var jfirst_N70348: Bool = True
+                var jfirst_N70375: Bool = True
                 while True:
-                    if (not jfirst_N70348):
+                    if (not jfirst_N70375):
                         l_index2 = ji(j, (l_index2 + 1))
-                    jfirst_N70348 = False
+                    jfirst_N70375 = False
                     if (not (l_index2 < l_size2)):
                         break
                     if (jr_aget(j, jr_aget(j, l_mapArray, l_index), l_index2) == 14):
@@ -138,11 +138,11 @@ def PropsTileMapPlacementVisitor__m_visit2_4__pAAII(mut j: JS, var this: Int64, 
     var l_index3: Int64 = ji(j, (l_index - 1))
     if True:
         var l_index4: Int64 = ji(j, (l_index2 - 1))
-        var jfirst_N71962: Bool = True
+        var jfirst_N71989: Bool = True
         while True:
-            if (not jfirst_N71962):
+            if (not jfirst_N71989):
                 l_index4 = ji(j, (l_index4 - 1))
-            jfirst_N71962 = False
+            jfirst_N71989 = False
             if (not (l_index4 > 0)):
                 break
             l_index3 = ji(j, (l_index3 - 1))
@@ -152,20 +152,20 @@ def PropsTileMapPlacementVisitor__m_visit2_4__pAAII(mut j: JS, var this: Int64, 
                 if ((l_countX > 10) and (l_countY > 10)):
                     if True:
                         var l_index5: Int64 = ji(j, (l_index3 + 1))
-                        var jfirst_N72182: Bool = True
+                        var jfirst_N72209: Bool = True
                         while True:
-                            if (not jfirst_N72182):
+                            if (not jfirst_N72209):
                                 l_index5 = ji(j, (l_index5 + 1))
-                            jfirst_N72182 = False
+                            jfirst_N72209 = False
                             if (not (l_index5 < ji(j, (l_index - 1)))):
                                 break
                             if True:
                                 var l_index6: Int64 = ji(j, (l_index4 + 1))
-                                var jfirst_N72190: Bool = True
+                                var jfirst_N72217: Bool = True
                                 while True:
-                                    if (not jfirst_N72190):
+                                    if (not jfirst_N72217):
                                         l_index6 = ji(j, (l_index6 + 1))
-                                    jfirst_N72190 = False
+                                    jfirst_N72217 = False
                                     if (not (l_index6 < ji(j, (l_index2 - 1)))):
                                         break
                                     if ((jr_aget(j, jr_aget(j, l_mapArray, l_index5), l_index6) != 14) or (jr_aget(j, jr_aget(j, l_mapData, l_index5), l_index6) != 0)):

@@ -48,7 +48,7 @@ def HealPickedUpLayerInterfaceFactory__s_getInstance_0(mut j: JS) -> Int64:
     return HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface(j)
 def HealPickedUpLayerInterfaceFactory__m_process_1__pO(mut j: JS, var this: Int64, var p_sourceLayerInterface: Int64) -> Int64:
     var l_sourceLayerInterface: Int64 = p_sourceLayerInterface
-    _ = jm_visit_1__hO(j, HealPickedUpLayerInterfaceFactory__uget_pool(j, this), l_sourceLayerInterface)
+    _ = jm_visit_1__hO__xAllBinaryLayer(j, HealPickedUpLayerInterfaceFactory__uget_pool(j, this), l_sourceLayerInterface)
     if (j.jexc != 0):
         return 0
     return 0

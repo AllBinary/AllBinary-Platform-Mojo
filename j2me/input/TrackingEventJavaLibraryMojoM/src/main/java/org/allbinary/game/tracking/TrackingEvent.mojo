@@ -20,7 +20,7 @@ def TrackingEvent__init_1(mut j: JS, var this: Int64, var p_allBinaryLayerInterf
         return 0
     _ = TrackingEvent__initFields(j, this)
     if (l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0(j)):
-        _ = jm_setLayerInterface_1__hO(j, this, l_allBinaryLayerInterface)
+        _ = jm_setLayerInterface_1__hO__xAllBinaryLayer(j, this, l_allBinaryLayerInterface)
         if (j.jexc != 0):
             return 0
     return 0
@@ -33,7 +33,7 @@ def TrackingEvent__new_1(mut j: JS, var p_allBinaryLayerInterface: Int64) -> Int
     return this
 def TrackingEvent__m_init_1__pO(mut j: JS, var this: Int64, var p_anyType: Int64) -> Int64:
     var l_anyType: Int64 = p_anyType
-    _ = jm_setSource_1__hO(j, this, l_anyType)
+    _ = jm_setSource_1__hO__xAny(j, this, l_anyType)
     if (j.jexc != 0):
         return 0
     return 0

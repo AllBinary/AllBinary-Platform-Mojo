@@ -22,7 +22,7 @@ def RectangleFilledAdjustedAnimation__init_5(mut j: JS, var this: Int64, var p_w
     _ = RectangleFilledAdjustedAnimation__initFields(j, this)
     _ = RectangleFilledAdjustedAnimation__uset_offsetX(j, this, l_offsetX)
     _ = RectangleFilledAdjustedAnimation__uset_offsetY(j, this, l_offsetY)
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0
@@ -42,7 +42,7 @@ def RectangleFilledAdjustedAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int
     _ = jm_setBasicColorP3_3__hOOI(j, RectangleFilledAdjustedAnimation__uget_basicSetColorUtil(j, this), l_graphics, jm_getBasicColorP_0(j, this), jm_getColor_0(j, this))
     if (j.jexc != 0):
         return 0
-    _ = RectangleFilledAnimation__m_paintXY_3__hOII(j, this, l_graphics, ji(j, (l_x + RectangleFilledAdjustedAnimation__uget_offsetX(j, this))), ji(j, (l_y + RectangleFilledAdjustedAnimation__uget_offsetY(j, this))))
+    _ = RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, ji(j, (l_x + RectangleFilledAdjustedAnimation__uget_offsetX(j, this))), ji(j, (l_y + RectangleFilledAdjustedAnimation__uget_offsetY(j, this))))
     if (j.jexc != 0):
         return 0
     return 0
@@ -58,7 +58,7 @@ def RectangleFilledAdjustedAnimation__m_getBasicColorP_0(mut j: JS, var this: In
     return RectangleFilledAnimation__m_getBasicColorP_0(j, this)
 def RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(mut j: JS, var this: Int64, var p_basicColor: Int64) -> Int64:
     var l_basicColor: Int64 = p_basicColor
-    _ = RectangleFilledAnimation__m_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0

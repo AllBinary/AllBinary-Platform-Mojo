@@ -78,13 +78,13 @@ def ImageSwtRotationUtil__m_rotateImage_4__pOOOI(mut j: JS, var this: Int64, var
     var l_newSwtImage: Int64 = p_newSwtImage
     var l_gc: Int64 = p_gc
     var l_totalAngle: Int64 = p_totalAngle
-    return jm_getRotatedImage2_4__hOOOI(j, this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(j, this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
 def ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(mut j: JS, var this: Int64, var p_bufferedImage: Int64, var p_newSwtImage: Int64, var p_gc: Int64, var p_totalAngle: Int64) -> Int64:
     var l_bufferedImage: Int64 = p_bufferedImage
     var l_newSwtImage: Int64 = p_newSwtImage
     var l_gc: Int64 = p_gc
     var l_totalAngle: Int64 = p_totalAngle
-    return jm_getRotatedImage2_4__hOOOI(j, this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(j, this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
 def ImageSwtRotationUtil__m_getRotatedImages_3__pOII(mut j: JS, var this: Int64, var p_bufferedImage: Int64, var p_numberOfFrames: Int64, var p_totalAngle: Int64) -> Int64:
     var l_bufferedImage: Int64 = p_bufferedImage
     var l_numberOfFrames: Int64 = p_numberOfFrames
@@ -96,15 +96,15 @@ def ImageSwtRotationUtil__m_getRotatedImages_3__pOII(mut j: JS, var this: Int64,
     var l_size: Int64 = jr_alen(j, l_bufferedImageArray)
     if True:
         var l_index: Int64 = 0
-        var jfirst_N76485: Bool = True
+        var jfirst_N76648: Bool = True
         while True:
-            if (not jfirst_N76485):
+            if (not jfirst_N76648):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N76485 = False
+            jfirst_N76648 = False
             if (not (l_index < l_size)):
                 break
             l_angle = ji(j, ((jidiv(j, l_totalAngle, l_size)) * l_index))
-            _ = jr_aset(j, l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(j, this, l_bufferedImage, l_angle))
+            _ = jr_aset(j, l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(j, this, l_bufferedImage, l_angle))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -143,11 +143,11 @@ def ImageSwtRotationUtil__m_createSpriteImage_1__pA(mut j: JS, var this: Int64, 
     var l_nextBufferedImage: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N77475: Bool = True
+        var jfirst_N77638: Bool = True
         while True:
-            if (not jfirst_N77475):
+            if (not jfirst_N77638):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N77475 = False
+            jfirst_N77638 = False
             if (not (l_index < l_size)):
                 break
             if ((jidiv(j, l_index, 9) != 0) and (jirem(j, l_index, 9) == 0)):

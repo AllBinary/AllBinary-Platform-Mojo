@@ -40,11 +40,11 @@ def SpriteIndexedAnimation__m_setBasicColorP_1__pO(mut j: JS, var this: Int64, v
     var l_basicColor: Int64 = p_basicColor
     if True:
         var l_index: Int64 = 0
-        var jfirst_N73762: Bool = True
+        var jfirst_N73789: Bool = True
         while True:
-            if (not jfirst_N73762):
+            if (not jfirst_N73789):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N73762 = False
+            jfirst_N73789 = False
             if (not (l_index < jr_alen(j, SpriteIndexedAnimation__uget_basicColorArray(j, this)))):
                 break
             if (l_basicColor == jr_aget(j, SpriteIndexedAnimation__uget_basicColorArray(j, this), l_index)):
@@ -72,7 +72,7 @@ def SpriteIndexedAnimation__m_paintFrame_4__pOIII(mut j: JS, var this: Int64, va
     _ = jm_setPosition_2__hII(j, SpriteIndexedAnimation__uget_sprite(j, this), l_x, l_y)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, SpriteIndexedAnimation__uget_sprite(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, SpriteIndexedAnimation__uget_sprite(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -83,13 +83,13 @@ def SpriteIndexedAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_
     _ = jm_setPosition_2__hII(j, SpriteIndexedAnimation__uget_sprite(j, this), l_x, l_y)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, SpriteIndexedAnimation__uget_sprite(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, SpriteIndexedAnimation__uget_sprite(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
 def SpriteIndexedAnimation__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, SpriteIndexedAnimation__uget_sprite(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, SpriteIndexedAnimation__uget_sprite(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

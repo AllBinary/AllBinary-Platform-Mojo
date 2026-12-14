@@ -32,25 +32,25 @@ def PlayerGameInput__new_3(mut j: JS, var p_gameKeyEventList: Int64, var p_remov
     return this
 def PlayerGameInput__m_onPressGameKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = jm_add_1__hO(j, this, l_gameKeyEvent)
+    _ = jm_add_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
-    _ = jm_addForRemoval_1__hO(j, this, l_gameKeyEvent)
+    _ = jm_addForRemoval_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     return 0
 def PlayerGameInput__m_onDownGameKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = jm_add_1__hO(j, this, l_gameKeyEvent)
+    _ = jm_add_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     return 0
 def PlayerGameInput__m_onDownKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = jm_add_1__hO(j, this, l_gameKeyEvent)
+    _ = jm_add_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
-    _ = jm_addForRemoval_1__hO(j, this, l_gameKeyEvent)
+    _ = jm_addForRemoval_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     return 0
@@ -62,7 +62,7 @@ def PlayerGameInput__m_onDownKey_1__pO(mut j: JS, var this: Int64, var p_gameKey
     return 0
 def PlayerGameInput__m_onUpGameKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = jm_addForRemoval_1__hO(j, this, l_gameKeyEvent)
+    _ = jm_addForRemoval_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     return 0

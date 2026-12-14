@@ -28,7 +28,7 @@ def NoCacheWaypoint__new_2(mut j: JS, var p_ownerLayer: Int64, var p_sound: Int6
     return this
 def NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, var p_allBinaryGameLayerManager: Int64) -> Int64:
     var l_allBinaryGameLayerManager: Int64 = p_allBinaryGameLayerManager
-    _ = WaypointBase__m_setAllBinaryGameLayerManager_1__hO(j, this, l_allBinaryGameLayerManager)
+    _ = WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, this, l_allBinaryGameLayerManager)
     if (j.jexc != 0):
         return 0
     return 0
@@ -39,23 +39,23 @@ def NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO(mut j: JS, var this: Int6
     return jm_getImmutableInstance_0(j, BasicArrayListUtil__s_getInstance_0(j))
 def NoCacheWaypoint__m_getPathsListRunnable_1__pO(mut j: JS, var this: Int64, var p_geographicMapCellPosition: Int64) -> Int64:
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    return jm_createPaths_1__hO(j, this, l_geographicMapCellPosition)
+    return jm_createPaths_1__hO__xGeographicMapCellPosition(j, this, l_geographicMapCellPosition)
 def NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(mut j: JS, var this: Int64, var p_startGeographicMapCellPosition: Int64) -> Int64:
     var l_startGeographicMapCellPosition: Int64 = p_startGeographicMapCellPosition
     var l_endList: Int64 = jm_getEndGeographicMapCellPositionList_0(j, NoCacheWaypoint__uget_ownerLayer(j, this))
     if (j.jexc != 0):
         return 0
-    var l_endGeographicMapCellPosition: Int64 = jm_getRandom_1__hO(j, BasicArrayListUtil__s_getInstance_0(j), l_endList)
+    var l_endGeographicMapCellPosition: Int64 = jm_getRandom_1__hO__xBasicArrayList(j, BasicArrayListUtil__s_getInstance_0(j), l_endList)
     if (j.jexc != 0):
         return 0
     if (l_startGeographicMapCellPosition == l_endGeographicMapCellPosition):
         if True:
             var l_index: Int64 = ji(j, (jm_size_0(j, l_endList) - 1))
-            var jfirst_N79718: Bool = True
+            var jfirst_N79733: Bool = True
             while True:
-                if (not jfirst_N79718):
+                if (not jfirst_N79733):
                     l_index = ji(j, (l_index - 1))
-                jfirst_N79718 = False
+                jfirst_N79733 = False
                 if (not (l_index >= 0)):
                     break
                 l_endGeographicMapCellPosition = jm_get_1__hI(j, l_endList, l_index)
@@ -68,7 +68,7 @@ def NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(mut j: JS, var this
     return l_endGeographicMapCellPosition
 def NoCacheWaypoint__m_createPaths_1__pO(mut j: JS, var this: Int64, var p_startGeographicMapCellPosition: Int64) -> Int64:
     var l_startGeographicMapCellPosition: Int64 = p_startGeographicMapCellPosition
-    var l_endGeographicMapCellPosition: Int64 = jm_getEndGeographicMapCellPosition_1__hO(j, this, l_startGeographicMapCellPosition)
+    var l_endGeographicMapCellPosition: Int64 = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(j, this, l_startGeographicMapCellPosition)
     if (j.jexc != 0):
         return 0
     if (l_endGeographicMapCellPosition == 0):
@@ -106,7 +106,7 @@ def NoCacheWaypoint__m_createPaths_1__pO(mut j: JS, var this: Int64, var p_start
     var l_pathFindingInfo: Int64 = jm_getInstancePathFindingInfo_2__hOA(j, PathFindingInfoFactory__s_getInstance_0(j), l_raceTrackGeographicMap, l_customMapArray)
     if (j.jexc != 0):
         return 0
-    var l_list: Int64 = jm_getInstanceNoCache_3__hOOI(j, PathGenerator__s_getInstance_0(j), l_geographicMapInterface, l_pathFindingInfo, 2)
+    var l_list: Int64 = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(j, PathGenerator__s_getInstance_0(j), l_geographicMapInterface, l_pathFindingInfo, 2)
     if (j.jexc != 0):
         return 0
     if (jm_size_0(j, l_list) < 1):
@@ -144,14 +144,14 @@ def NoCacheWaypoint__m_visit_1__pO(mut j: JS, var this: Int64, var p_unitLayer: 
             if (j.jexc != 0):
                 break
             if jt(j, jm_isDestroyed_0(j, l_rtsLayer)):
-                _ = jm_remove_1__hO(j, jm_getConnectedWaypointList_0(j, this), l_rtsLayer)
+                _ = jm_remove_1__hO__xCollidableDestroyableDamageableLayer(j, jm_getConnectedWaypointList_0(j, this), l_rtsLayer)
                 if (j.jexc != 0):
                     break
             else:
                 _ = jm_handleCost_1__hO(j, l_unitLayer, NoCacheWaypoint__uget_ownerLayer(j, this))
                 if (j.jexc != 0):
                     break
-                _ = jm_insertWaypoint_2__hIO(j, l_unitWaypointBehavior, 0, l_rtsLayer)
+                _ = jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(j, l_unitWaypointBehavior, 0, l_rtsLayer)
                 if (j.jexc != 0):
                     break
                 break

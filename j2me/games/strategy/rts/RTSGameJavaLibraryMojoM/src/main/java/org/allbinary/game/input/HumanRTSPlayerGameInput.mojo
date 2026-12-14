@@ -111,7 +111,7 @@ def HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(mut j: JS, var t
         var l_point: Int64 = jm_getCurrentPoint_0(j, l_motionGestureEvent)
         if (j.jexc != 0):
             return 0
-        if jt(j, jm_isInForm_1__hO(j, jm_getCurrentScrollSelectionForm_0(j, jm_getRtsPlayerLayerInterface_0(j, this)), l_point)):
+        if jt(j, jm_isInForm_1__hO__xGPoint(j, jm_getCurrentScrollSelectionForm_0(j, jm_getRtsPlayerLayerInterface_0(j, this)), l_point)):
             _ = HumanRTSPlayerGameInput__uset_isDragging(j, this, jm_processSticky_4__hOUOO(j, l_rtsFormInput, jm_getSelectedRtsLayer_0(j, this), jm_getRtsPlayerLayerInterface_0(j, this), l_layerManager, l_point))
             if (j.jexc != 0):
                 return 0
@@ -119,13 +119,13 @@ def HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(mut j: JS, var t
         var l_point_d1: Int64 = jm_getCurrentPoint_0(j, l_motionGestureEvent)
         if (j.jexc != 0):
             return 0
-        if jt(j, jm_isInForm_1__hO(j, jm_getCurrentScrollSelectionForm_0(j, jm_getRtsPlayerLayerInterface_0(j, this)), l_point_d1)):
+        if jt(j, jm_isInForm_1__hO__xGPoint(j, jm_getCurrentScrollSelectionForm_0(j, jm_getRtsPlayerLayerInterface_0(j, this)), l_point_d1)):
             _ = jm_processAtPoint_4__hOUOO(j, l_rtsFormInput, jm_getSelectedRtsLayer_0(j, this), jm_getRtsPlayerLayerInterface_0(j, this), l_layerManager, l_point_d1)
             if (j.jexc != 0):
                 return 0
         elif jt(j, jm_isStickyItemSelected_0(j, l_rtsFormInput)):
             var l_previousRtsFormInput: Int64 = l_rtsFormInput
-            _ = jm_select_1__hO(j, this, l_motionGestureEvent)
+            _ = jm_select_1__hO__xMotionGestureEvent(j, this, l_motionGestureEvent)
             if (j.jexc != 0):
                 return 0
             _ = jm_selectAllPreselected_0(j, jm_getSelectedBuildingPlayerGameInput_0(j, this))
@@ -138,7 +138,7 @@ def HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(mut j: JS, var t
             if (j.jexc != 0):
                 return 0
         else:
-            _ = jm_select_1__hO(j, this, l_motionGestureEvent)
+            _ = jm_select_1__hO__xMotionGestureEvent(j, this, l_motionGestureEvent)
             if (j.jexc != 0):
                 return 0
         _ = jm_setStickyItemSelected_1__hZ(j, l_rtsFormInput, 0)
@@ -211,11 +211,11 @@ def HumanRTSPlayerGameInput__m_makeSelection_0(mut j: JS, var this: Int64) -> In
     var l_rtsLayer: Int64 = 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, l_rtsLayerList) - 1))
-        var jfirst_N100889: Bool = True
+        var jfirst_N101017: Bool = True
         while True:
-            if (not jfirst_N100889):
+            if (not jfirst_N101017):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N100889 = False
+            jfirst_N101017 = False
             if (not (l_index >= 0)):
                 break
             l_rtsLayer = jm_get_1__hI(j, l_rtsLayerList, l_index)
@@ -258,7 +258,7 @@ def HumanRTSPlayerGameInput__m_makeSelection_0(mut j: JS, var this: Int64) -> In
                 _ = jm_select_0(j, l_rtsLayer)
                 if (j.jexc != 0):
                     break
-                _ = jm_addSelectedRTSLayer_1__hO(j, jm_getSelectedBuildingPlayerGameInput_0(j, this), l_rtsLayer)
+                _ = jm_addSelectedRTSLayer_1__hO__xRTSLayer(j, jm_getSelectedBuildingPlayerGameInput_0(j, this), l_rtsLayer)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):
@@ -272,7 +272,7 @@ def HumanRTSPlayerGameInput__m_makeSelection_0(mut j: JS, var this: Int64) -> In
             _ = jm_updateForm_2__hUU(j, this, jm_getScrollSelectionForm_0(j, l_lastRTSLayer), jm_getRTSFormInput_0(j, l_lastRTSLayer))
             if (j.jexc != 0):
                 return 0
-            _ = jm_setSelectedRtsLayer_1__hO(j, this, l_lastRTSLayer)
+            _ = jm_setSelectedRtsLayer_1__hO__xRTSLayer(j, this, l_lastRTSLayer)
             if (j.jexc != 0):
                 return 0
     _ = jm_updatePaintable_0(j, this)
@@ -283,11 +283,11 @@ def HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(mut j: JS, v
     var l_layerManager: Int64 = p_layerManager
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, jm_getMotionGestureInputList_0(j, this)) - 1))
-        var jfirst_N102105: Bool = True
+        var jfirst_N102233: Bool = True
         while True:
-            if (not jfirst_N102105):
+            if (not jfirst_N102233):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N102105 = False
+            jfirst_N102233 = False
             if (not (l_index >= 0)):
                 break
             var l_motionGestureEvent: Int64 = jm_get_1__hI(j, jm_getMotionGestureInputList_0(j, this), l_index)
@@ -321,11 +321,11 @@ def HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(mut j: JS, v
 def HumanRTSPlayerGameInput__m_processMotionInput_1__pO(mut j: JS, var this: Int64, var p_layerManager: Int64) -> Int64:
     var l_layerManager: Int64 = p_layerManager
     if (jm_size_0(j, jm_getMotionGestureInputList_0(j, this)) > 0):
-        var l_endDrag: Int64 = jm_processDraggingMotionInput_1__hO(j, this, l_layerManager)
+        var l_endDrag: Int64 = jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager(j, this, l_layerManager)
         if (j.jexc != 0):
             return 0
         if jt(j, jnot(j, HumanRTSPlayerGameInput__uget_isDragging(j, this))):
-            _ = jm_processSelectionBoxMotionInput_1__hO(j, this, l_layerManager)
+            _ = jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager(j, this, l_layerManager)
             if (j.jexc != 0):
                 return 0
         if jt(j, l_endDrag):
@@ -339,10 +339,10 @@ def HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(mut j: JS, var this
     var l_logUtil: Int64 = LogUtil__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    _ = jm_putF_3__hSOS(j, HumanRTSPlayerGameInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START(j, CommonLabels__s_getInstance_0(j))), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_selectedRtsFormInput))), this, jr_str(j, "setSelectedRtsFormInput"))
+    _ = jm_putF_3__hSOS(j, HumanRTSPlayerGameInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START(j, CommonLabels__s_getInstance_0(j))), jm_toString_1__hO__xRTSFormInput(j, StringUtil__s_getInstance_0(j), l_selectedRtsFormInput))), this, jr_str(j, "setSelectedRtsFormInput"))
     if (j.jexc != 0):
         return 0
-    _ = RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO(j, this, l_selectedRtsFormInput)
+    _ = RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput(j, this, l_selectedRtsFormInput)
     if (j.jexc != 0):
         return 0
     _ = jm_setSelectedRtsLayer_1__hU(j, this, CollidableDestroyableDamageableLayer__s_getNullInstance_0(j))
@@ -361,7 +361,7 @@ def HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO(mut j: JS, var this: Int
         _ = jm_setSelectedRTSLayer_1__hU(j, jm_getSelectedBuildingPlayerGameInput_0(j, this), CollidableDestroyableDamageableLayer__s_getNullInstance_0(j))
         if (j.jexc != 0):
             return 0
-        _ = jm_setSelectedRtsLayer_1__hO(j, this, l_rtsLayer)
+        _ = jm_setSelectedRtsLayer_1__hO__xRTSLayer(j, this, l_rtsLayer)
         if (j.jexc != 0):
             return 0
     else:
@@ -378,10 +378,10 @@ def HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO(mut j: JS, var this: Int
 def HumanRTSPlayerGameInput__m_updateForm_2__pOO(mut j: JS, var this: Int64, var p_scrollSelectionForm: Int64, var p_rtfFormInput: Int64) -> Int64:
     var l_scrollSelectionForm: Int64 = p_scrollSelectionForm
     var l_rtfFormInput: Int64 = p_rtfFormInput
-    _ = jm_setCurrentScrollSelectionForm_1__hO(j, jm_getRtsPlayerLayerInterface_0(j, this), l_scrollSelectionForm)
+    _ = jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm(j, jm_getRtsPlayerLayerInterface_0(j, this), l_scrollSelectionForm)
     if (j.jexc != 0):
         return 0
-    _ = jm_setSelectedRtsFormInput_1__hO(j, this, l_rtfFormInput)
+    _ = jm_setSelectedRtsFormInput_1__hO__xRTSFormInput(j, this, l_rtfFormInput)
     if (j.jexc != 0):
         return 0
     return 0
@@ -407,16 +407,16 @@ def HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(mut j: JS, var this: I
         _ = jm_select_0(j, l_rtsLayer)
         if (j.jexc != 0):
             return 0
-        _ = jm_updateFormForLayer_1__hO(j, this, l_rtsLayer)
+        _ = jm_updateFormForLayer_1__hO__xRTSLayer(j, this, l_rtsLayer)
         if (j.jexc != 0):
             return 0
         if (jm_getGameState_0(j, l_gameCanvas) == jgetf_PLAYING_GAME_STATE(j, HumanRTSPlayerGameInput__uget_gameStateFactory(j, this))):
             if jt(j, jm_isSelfUpgradeable_0(j, l_rtsLayer)):
-                _ = jm_updateCurrentTouchInputFactory_1__hO(j, l_gameCanvas, RTSTouchButtonsBuilder__new_0(j))
+                _ = jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder(j, l_gameCanvas, RTSTouchButtonsBuilder__new_0(j))
                 if (j.jexc != 0):
                     return 0
             else:
-                _ = jm_updateCurrentTouchInputFactory_1__hO(j, l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0(j))
+                _ = jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(j, l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0(j))
                 if (j.jexc != 0):
                     return 0
         else:
@@ -427,7 +427,7 @@ def HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(mut j: JS, var this: I
                 _ = jm_add_1__hU(j, l_endLevelTouchButtonsBuilder, jm_getInstance_0(j, HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(j, this)))
                 if (j.jexc != 0):
                     return 0
-            _ = jm_updateCurrentTouchInputFactory_1__hO(j, l_gameCanvas, l_endLevelTouchButtonsBuilder)
+            _ = jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder(j, l_gameCanvas, l_endLevelTouchButtonsBuilder)
             if (j.jexc != 0):
                 return 0
     else:
@@ -444,7 +444,7 @@ def HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(mut j: JS, var this: I
         if (j.jexc != 0):
             return 0
         if (jm_getGameState_0(j, l_gameCanvas) == jgetf_PLAYING_GAME_STATE(j, HumanRTSPlayerGameInput__uget_gameStateFactory(j, this))):
-            _ = jm_updateCurrentTouchInputFactory_1__hO(j, l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0(j))
+            _ = jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(j, l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0(j))
             if (j.jexc != 0):
                 return 0
         else:
@@ -455,13 +455,13 @@ def HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(mut j: JS, var this: I
                 _ = jm_add_1__hU(j, l_endLevelNoBuildingSelectedTouchButtonsBuilder, jm_getInstance_0(j, HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(j, this)))
                 if (j.jexc != 0):
                     return 0
-            _ = jm_updateCurrentTouchInputFactory_1__hO(j, l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder)
+            _ = jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder(j, l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder)
             if (j.jexc != 0):
                 return 0
-    _ = jm_setSelectedGeographicCellPosition_1__hO(j, jm_getSelectedRtsFormInput_0(j, this), l_geographicMapCellPosition)
+    _ = jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition(j, jm_getSelectedRtsFormInput_0(j, this), l_geographicMapCellPosition)
     if (j.jexc != 0):
         return 0
-    _ = jm_setSelectedRTSLayer_1__hO(j, jm_getSelectedBuildingPlayerGameInput_0(j, this), l_rtSLayer)
+    _ = jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(j, jm_getSelectedBuildingPlayerGameInput_0(j, this), l_rtSLayer)
     if (j.jexc != 0):
         return 0
     _ = jm_updatePaintable_0(j, this)
@@ -482,7 +482,7 @@ def HumanRTSPlayerGameInput__m_updatePaintable_0(mut j: JS, var this: Int64) -> 
         _ = jm_setBasicColorP_1__hU(j, HumanRTSPlayerGameInput__uget_multiSelectPaintable(j, this), jm_getForegroundBasicColor_0(j, l_geographicMapInterface))
         if (j.jexc != 0):
             return 0
-        _ = jm_update_1__hO(j, HumanRTSPlayerGameInput__uget_multiSelectPaintable(j, this), l_list)
+        _ = jm_update_1__hO__xBasicArrayList(j, HumanRTSPlayerGameInput__uget_multiSelectPaintable(j, this), l_list)
         if (j.jexc != 0):
             return 0
         _ = jm_updateRTSLayerInfoSelection_1__hO(j, jm_getRTSLayerInfoPaintable_0(j, this), HumanRTSPlayerGameInput__uget_multiSelectPaintable(j, this))
@@ -502,7 +502,7 @@ def HumanRTSPlayerGameInput__m_updatePaintable_0(mut j: JS, var this: Int64) -> 
     return 0
 def HumanRTSPlayerGameInput__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = RTSPlayerGameInput__m_paint_1__hO(j, this, l_graphics)
+    _ = RTSPlayerGameInput__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     if ((HumanRTSPlayerGameInput__uget_startPoint(j, this) != jgetf_ZERO_ZERO(j, PointFactory__s_getInstance_0(j))) and (HumanRTSPlayerGameInput__uget_endPoint(j, this) != jgetf_ZERO_ZERO(j, PointFactory__s_getInstance_0(j)))):
@@ -537,7 +537,7 @@ def HumanRTSPlayerGameInput__m_paint_1__pO(mut j: JS, var this: Int64, var p_gra
     return 0
 def HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_motionGestureEvent: Int64) -> Int64:
     var l_motionGestureEvent: Int64 = p_motionGestureEvent
-    _ = jm_add_1__hO(j, jm_getMotionGestureInputList_0(j, this), l_motionGestureEvent)
+    _ = jm_add_1__hO__xMotionGestureEvent(j, jm_getMotionGestureInputList_0(j, this), l_motionGestureEvent)
     if (j.jexc != 0):
         return 0
     return 0

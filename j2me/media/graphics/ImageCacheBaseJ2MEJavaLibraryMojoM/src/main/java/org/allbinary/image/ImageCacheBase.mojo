@@ -47,11 +47,11 @@ def ImageCacheBase__init_0(mut j: JS, var this: Int64) -> Int64:
     _ = ImageCacheBase__initFields(j, this)
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, ImageCacheBase__uget_listOfList(j, this)) - 1))
-        var jfirst_N74824: Bool = True
+        var jfirst_N74894: Bool = True
         while True:
-            if (not jfirst_N74824):
+            if (not jfirst_N74894):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N74824 = False
+            jfirst_N74894 = False
             if (not (l_index >= 0)):
                 break
             _ = jr_aset(j, ImageCacheBase__uget_listOfList(j, this), l_index, BasicArrayListD__new_0(j))
@@ -61,11 +61,11 @@ def ImageCacheBase__init_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_index_d1: Int64 = ji(j, (jr_alen(j, ImageCacheBase__uget_availableListOfList(j, this)) - 1))
-        var jfirst_N74966: Bool = True
+        var jfirst_N75036: Bool = True
         while True:
-            if (not jfirst_N74966):
+            if (not jfirst_N75036):
                 l_index_d1 = ji(j, (l_index_d1 - 1))
-            jfirst_N74966 = False
+            jfirst_N75036 = False
             if (not (l_index_d1 >= 0)):
                 break
             _ = jr_aset(j, ImageCacheBase__uget_availableListOfList(j, this), l_index_d1, BasicArrayListD__new_0(j))
@@ -83,7 +83,7 @@ def ImageCacheBase__new_0(mut j: JS) -> Int64:
     return this
 def ImageCacheBase__m_getImage_1__pO(mut j: JS, var this: Int64, var p_resourceId: Int64) -> Int64:
     var l_resourceId: Int64 = p_resourceId
-    var l_imageCanBeNull: Int64 = jm_get_1__hO(j, ImageCacheBase__uget_hashtable(j, this), l_resourceId)
+    var l_imageCanBeNull: Int64 = jm_get_1__hO__xAny(j, ImageCacheBase__uget_hashtable(j, this), l_resourceId)
     if (j.jexc != 0):
         return 0
     if (l_imageCanBeNull == 0):
@@ -92,11 +92,11 @@ def ImageCacheBase__m_getImage_1__pO(mut j: JS, var this: Int64, var p_resourceI
 def ImageCacheBase__m_releaseAll_0(mut j: JS, var this: Int64) -> Int64:
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, ImageCacheBase__uget_listOfList(j, this)) - 1))
-        var jfirst_N75322: Bool = True
+        var jfirst_N75392: Bool = True
         while True:
-            if (not jfirst_N75322):
+            if (not jfirst_N75392):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N75322 = False
+            jfirst_N75392 = False
             if (not (l_index >= 0)):
                 break
             _ = jm_clear_0(j, jr_aget(j, ImageCacheBase__uget_availableListOfList(j, this), l_index))
@@ -118,11 +118,11 @@ def ImageCacheBase__m_getIndexWH_2__pII(mut j: JS, var this: Int64, var p_width:
     var l_size: Int64 = jr_alen(j, ImageCacheBase__uget_widths(j, this))
     if True:
         var l_index: Int64 = 0
-        var jfirst_N75701: Bool = True
+        var jfirst_N75771: Bool = True
         while True:
-            if (not jfirst_N75701):
+            if (not jfirst_N75771):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N75701 = False
+            jfirst_N75771 = False
             if (not (l_index < l_size)):
                 break
             if ((jr_aget(j, ImageCacheBase__uget_widths(j, this), l_index) == l_width) and (jr_aget(j, ImageCacheBase__uget_heights(j, this), l_index) == l_height)):
@@ -164,18 +164,18 @@ def ImageCacheBase__m_createImage_3__pSII(mut j: JS, var this: Int64, var p_call
 def ImageCacheBase__m_createImageFromInputStream_2__pOO(mut j: JS, var this: Int64, var p_key: Int64, var p_inputStream: Int64) -> Int64:
     var l_key: Int64 = p_key
     var l_inputStream: Int64 = p_inputStream
-    return jm_createImageFromInputStream_2__hOO(j, ImageCacheBase__uget_imageFactory(j, this), l_key, l_inputStream)
+    return jm_createImageFromInputStream_2__hOO__xAny_InputStream(j, ImageCacheBase__uget_imageFactory(j, this), l_key, l_inputStream)
 def ImageCacheBase__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     var l_stringBuffer: Int64 = StringMaker__new_0(j)
     if (j.jexc != 0):
         return 0
     if True:
         var l_index: Int64 = ji(j, (ImageCacheBase__uget_nextIndex(j, this) - 1))
-        var jfirst_N76842: Bool = True
+        var jfirst_N76912: Bool = True
         while True:
-            if (not jfirst_N76842):
+            if (not jfirst_N76912):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N76842 = False
+            jfirst_N76912 = False
             if (not (l_index >= 0)):
                 break
             var l_width: Int64 = jr_aget(j, ImageCacheBase__uget_widths(j, this), l_index)

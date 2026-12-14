@@ -90,11 +90,11 @@ def HighScoreUtil__m_saveHighScore_0(mut j: JS, var this: Int64) -> Int64:
     var l_highScoresAsString: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N80081: Bool = True
+        var jfirst_N80167: Bool = True
         while True:
-            if (not jfirst_N80081):
+            if (not jfirst_N80167):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N80081 = False
+            jfirst_N80167 = False
             if (not (l_index < l_size)):
                 break
             l_highScores = jr_aget(j, HighScoreUtil__uget_highScoresArray(j, this), l_index)

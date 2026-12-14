@@ -68,7 +68,7 @@ def HighScoreTextBox__m_initCommands_1__pO(mut j: JS, var this: Int64, var p_cmd
     _ = jm_addCommand_1__hU(j, this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND(j))
     if (j.jexc != 0):
         return 0
-    _ = jm_setCommandListener_1__hO(j, this, l_cmdListener)
+    _ = jm_setCommandListener_1__hO__xCommandListener(j, this, l_cmdListener)
     if (j.jexc != 0):
         return 0
     return 0
@@ -126,10 +126,10 @@ def HighScoreTextBox__m_update_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def HighScoreTextBox__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = CustomTextBox__m_paint_1__hO(j, this, l_graphics)
+    _ = CustomTextBox__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, HighScoreTextBox__uget_paintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, HighScoreTextBox__uget_paintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

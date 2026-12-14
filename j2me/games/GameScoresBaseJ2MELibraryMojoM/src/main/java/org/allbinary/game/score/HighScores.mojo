@@ -47,7 +47,7 @@ def HighScores__m_getTotal_0(mut j: JS, var this: Int64) -> Int64:
     return jm_size_0(j, jm_getList_0(j, this))
 def HighScores__m_addHighScore_1__pO(mut j: JS, var this: Int64, var p_newHighScore: Int64) -> Int64:
     var l_newHighScore: Int64 = p_newHighScore
-    _ = jm_add_1__hO(j, HighScores__uget_orderedHighScoresList(j, this), l_newHighScore)
+    _ = jm_add_1__hO__xHighScore(j, HighScores__uget_orderedHighScoresList(j, this), l_newHighScore)
     if (j.jexc != 0):
         return 0
     return 0

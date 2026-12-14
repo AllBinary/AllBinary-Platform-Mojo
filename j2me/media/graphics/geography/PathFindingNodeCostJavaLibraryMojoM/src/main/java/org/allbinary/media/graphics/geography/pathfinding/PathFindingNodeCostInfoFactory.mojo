@@ -33,7 +33,7 @@ def PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(mut j: JS, var this: Int6
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
     var l_costFromStart: Int64 = p_costFromStart
     var l_costToEnd: Int64 = p_costToEnd
-    _ = jm_getInstance_4__hOOLL(j, this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
+    _ = jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(j, this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
     if (j.jexc != 0):
         return 0
     return 0
@@ -42,7 +42,7 @@ def PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(mut j: JS, var this: 
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
     var l_costFromStart: Int64 = p_costFromStart
     var l_costToEnd: Int64 = p_costToEnd
-    var l_pathFindingNodeCostInfo: Int64 = jm_getInstance_2__hOO(j, this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
+    var l_pathFindingNodeCostInfo: Int64 = jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(j, this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
     if (j.jexc != 0):
         return 0
     if (l_pathFindingNodeCostInfo == 0):
@@ -74,5 +74,5 @@ def PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(mut j: JS, var this: 
     var l_geographicMapInterface: Int64 = p_geographicMapInterface
     var l_comingFromGeographicMapCellPosition: Int64 = p_comingFromGeographicMapCellPosition
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    return jgetf_totalCostP(j, jm_getInstance_2__hOO(j, this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
+    return jgetf_totalCostP(j, jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(j, this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
 

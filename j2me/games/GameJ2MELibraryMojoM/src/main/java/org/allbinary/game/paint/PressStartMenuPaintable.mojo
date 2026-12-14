@@ -61,7 +61,7 @@ def PressStartMenuPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int6
     _ = PressStartMenuPaintable__uset_beginWidth(j, this, (jishr(j, jm_stringWidth_1__hS(j, jm_getFont_0(j, l_graphics), PressStartMenuPaintable__uget_startString(j, this)), 1)))
     if (j.jexc != 0):
         return 0
-    _ = PressStartMenuPaintable__uset_line(j, this, ji(j, ((ji(j, (4 * MyFontProcessor__s_defaultCharWidth_1__hO(j, l_font)))) + (jishr(j, jm_getHeight_0(j, l_font), 1)))))
+    _ = PressStartMenuPaintable__uset_line(j, this, ji(j, ((ji(j, (4 * MyFontProcessor__s_defaultCharWidth_1__hO__xFont(j, l_font)))) + (jishr(j, jm_getHeight_0(j, l_font), 1)))))
     if (j.jexc != 0):
         return 0
     _ = PressStartMenuPaintable__uset_myFontProcessor(j, this, MyFontProcessor__s_getInstance_0(j))
@@ -80,7 +80,7 @@ def PressStartMenuPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_gra
             if (j.jexc != 0):
                 return 0
     if jt(j, jm_isFlash_0(j, this)):
-        _ = jm_process_1__hO(j, PressStartMenuPaintable__uget_myFontProcessor(j, this), l_graphics)
+        _ = jm_process_1__hO__xGraphics(j, PressStartMenuPaintable__uget_myFontProcessor(j, this), l_graphics)
         if (j.jexc != 0):
             return 0
         _ = jm_drawString_4__hSIII(j, l_graphics, PressStartMenuPaintable__uget_startString(j, this), ji(j, (jm_getLastHalfWidth_0(j, PressStartMenuPaintable__uget_displayInfo(j, this)) - PressStartMenuPaintable__uget_beginWidth(j, this))), ji(j, (jm_getLastHeight_0(j, PressStartMenuPaintable__uget_displayInfo(j, this)) - PressStartMenuPaintable__uget_line(j, this))), PressStartMenuPaintable__uget_anchor(j, this))

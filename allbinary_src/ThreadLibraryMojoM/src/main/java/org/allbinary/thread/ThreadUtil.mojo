@@ -49,7 +49,7 @@ def ThreadUtil__m_isRunning_1__pO(mut j: JS, var this: Int64, var p_thread: Int6
     return 0
 def ThreadUtil__m_join_1__pO(mut j: JS, var this: Int64, var p_thread: Int64) -> Int64:
     var l_thread: Int64 = p_thread
-    if jt(j, jm_isRunning_1__hO(j, ThreadUtil__s_getInstance_0(j), l_thread)):
+    if jt(j, jm_isRunning_1__hO__xThread(j, ThreadUtil__s_getInstance_0(j), l_thread)):
         _ = jm_putF_3__hSOS(j, ThreadUtil__uget_logUtil(j, this), jr_str(j, "Waiting for Thread To Join/End"), this, ThreadUtil__uget_JOIN(j, this))
         if (j.jexc != 0):
             return 0

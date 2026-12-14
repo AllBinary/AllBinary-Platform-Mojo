@@ -32,7 +32,7 @@ def SimpleGravityVelocityMovement__m_process_1__pO(mut j: JS, var this: Int64, v
     _ = jm_process_2__hUI(j, SimpleGravityVelocityMovement__uget_gravityUtil(j, this), jm_getVelocityProperties_0(j, this), jgetf_GAME_GRAVITY_VELOCITY(j, SimpleGravityVelocityMovement__uget_gravityUtil(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = BasicConstantVelocityMovement__m_process_1__hO(j, this, l_layer)
+    _ = BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(j, this, l_layer)
     if (j.jexc != 0):
         return 0
     return 0

@@ -77,11 +77,11 @@ def GameFeatureUtil__m_setDefault_1__pO(mut j: JS, var this: Int64, var p_choice
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N75207: Bool = True
+        var jfirst_N75258: Bool = True
         while True:
-            if (not jfirst_N75207):
+            if (not jfirst_N75258):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N75207 = False
+            jfirst_N75258 = False
             if (not (l_index < jr_alen(j, l_selectedArray_return))):
                 break
             var l_isSelected: Int64 = jr_aget(j, l_selectedArray_return, l_index)
@@ -111,15 +111,15 @@ def GameFeatureUtil__m_setDefault_1__pO(mut j: JS, var this: Int64, var p_choice
             var l_gameFeature: Int64 = Feature__s_getInstance_1__hS(j, l_selectedChoiceLabel)
             if (j.jexc != 0):
                 break
-            if jt(j, jm_isDefault_1__hO(j, l_features, l_gameFeature)):
-                _ = jm_add_1__hO(j, l_features, l_gameFeature)
+            if jt(j, jm_isDefault_1__hO__xFeature(j, l_features, l_gameFeature)):
+                _ = jm_add_1__hO__xFeature(j, l_features, l_gameFeature)
                 if (j.jexc != 0):
                     break
                 _ = jm_setSelectedIndex_2__hIZ(j, l_choiceGroup, l_index, 1)
                 if (j.jexc != 0):
                     break
             else:
-                _ = jm_remove_1__hO(j, l_features, l_gameFeature)
+                _ = jm_remove_1__hO__xFeature(j, l_features, l_gameFeature)
                 if (j.jexc != 0):
                     break
                 _ = jm_setSelectedIndex_2__hIZ(j, l_choiceGroup, l_index, 0)
@@ -156,11 +156,11 @@ def GameFeatureUtil__m_updateMultiple_1__pO(mut j: JS, var this: Int64, var p_ch
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N76309: Bool = True
+        var jfirst_N76360: Bool = True
         while True:
-            if (not jfirst_N76309):
+            if (not jfirst_N76360):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N76309 = False
+            jfirst_N76360 = False
             if (not (l_index < jr_alen(j, l_selectedArray_return))):
                 break
             var l_isSelected: Int64 = jr_aget(j, l_selectedArray_return, l_index)
@@ -190,12 +190,12 @@ def GameFeatureUtil__m_updateMultiple_1__pO(mut j: JS, var this: Int64, var p_ch
             var l_gameFeature: Int64 = Feature__s_getInstance_1__hS(j, l_selectedChoiceLabel)
             if (j.jexc != 0):
                 break
-            if (jt(j, jnot(j, l_isSelected)) and jt(j, jm_isFeature_1__hO(j, l_features, l_gameFeature))):
-                _ = jm_remove_1__hO(j, l_features, l_gameFeature)
+            if (jt(j, jnot(j, l_isSelected)) and jt(j, jm_isFeature_1__hO__xFeature(j, l_features, l_gameFeature))):
+                _ = jm_remove_1__hO__xFeature(j, l_features, l_gameFeature)
                 if (j.jexc != 0):
                     break
-            elif (jt(j, l_isSelected) and jt(j, jnot(j, jm_isFeature_1__hO(j, l_features, l_gameFeature)))):
-                _ = jm_add_1__hO(j, l_features, l_gameFeature)
+            elif (jt(j, l_isSelected) and jt(j, jnot(j, jm_isFeature_1__hO__xFeature(j, l_features, l_gameFeature)))):
+                _ = jm_add_1__hO__xFeature(j, l_features, l_gameFeature)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):
@@ -226,11 +226,11 @@ def GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(mut j: JS, var this: 
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N77365: Bool = True
+        var jfirst_N77416: Bool = True
         while True:
-            if (not jfirst_N77365):
+            if (not jfirst_N77416):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N77365 = False
+            jfirst_N77416 = False
             if (not (l_index < jr_alen(j, l_selectedArray_return))):
                 break
             var l_isSelected: Int64 = jr_aget(j, l_selectedArray_return, l_index)
@@ -270,8 +270,8 @@ def GameFeatureUtil__m_isExclusive_1__pS(mut j: JS, var this: Int64, var p_itemL
     if (j.jexc != 0):
         return 0
     var l_name: Int64 = 0
-    while jt(j, jm_hasMoreElements_1__hO(j, GameFeatureUtil__uget_enumerationUtil(j, this), l_enumeration)):
-        l_name = jm_nextElement_1__hO(j, GameFeatureUtil__uget_enumerationUtil(j, this), l_enumeration)
+    while jt(j, jm_hasMoreElements_1__hO__xEnumeration(j, GameFeatureUtil__uget_enumerationUtil(j, this), l_enumeration)):
+        l_name = jm_nextElement_1__hO__xEnumeration(j, GameFeatureUtil__uget_enumerationUtil(j, this), l_enumeration)
         if (j.jexc != 0):
             break
         if (jm_compareTo_2__hSS(j, GameFeatureUtil__uget_tsUtil(j, this), l_itemLabel, l_name) == 0):
@@ -290,7 +290,7 @@ def GameFeatureUtil__m_updateExclusive_1__pS(mut j: JS, var this: Int64, var p_s
     var l_hashtable: Int64 = jm_get_0(j, GameFeatureChoiceGroups__s_getExclusiveInstance_0(j))
     if (j.jexc != 0):
         return 0
-    var l_objectArray: Int64 = jm_getKeysAsArray_1__hO(j, HashtableUtil__s_getInstance_0(j), l_hashtable)
+    var l_objectArray: Int64 = jm_getKeysAsArray_1__hO__xABHashtable(j, HashtableUtil__s_getInstance_0(j), l_hashtable)
     if (j.jexc != 0):
         return 0
     var l_basicArrayList: Int64 = 0
@@ -298,20 +298,20 @@ def GameFeatureUtil__m_updateExclusive_1__pS(mut j: JS, var this: Int64, var p_s
     var l_size: Int64 = jr_alen(j, l_objectArray)
     if True:
         var l_index: Int64 = 0
-        var jfirst_N78590: Bool = True
+        var jfirst_N78641: Bool = True
         while True:
-            if (not jfirst_N78590):
+            if (not jfirst_N78641):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N78590 = False
+            jfirst_N78641 = False
             if (not (l_index < l_size)):
                 break
             l_anyType = jr_aget(j, l_objectArray, l_index)
             if (j.jexc != 0):
                 break
-            l_basicArrayList = jm_get_1__hO(j, l_hashtable, l_anyType)
+            l_basicArrayList = jm_get_1__hO__xAny(j, l_hashtable, l_anyType)
             if (j.jexc != 0):
                 break
-            _ = jm_updateExclusiveList_2__hOO(j, this, l_gameFeature, l_basicArrayList)
+            _ = jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(j, this, l_gameFeature, l_basicArrayList)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -320,11 +320,11 @@ def GameFeatureUtil__m_updateExclusive_1__pS(mut j: JS, var this: Int64, var p_s
 def GameFeatureUtil__m_updateExclusiveList_2__pOO(mut j: JS, var this: Int64, var p_gameFeature: Int64, var p_list: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
     var l_list: Int64 = p_list
-    if jt(j, jm_contains_1__hO(j, l_list, l_gameFeature)):
+    if jt(j, jm_contains_1__hO__xFeature(j, l_list, l_gameFeature)):
         var l_features: Int64 = Features__s_getInstance_0(j)
         if (j.jexc != 0):
             return 0
-        var l_addIndex: Int64 = jm_indexOf_1__hO(j, l_list, l_gameFeature)
+        var l_addIndex: Int64 = jm_indexOf_1__hO__xFeature(j, l_list, l_gameFeature)
         if (j.jexc != 0):
             return 0
         var l_size: Int64 = jm_size_0(j, l_list)
@@ -332,19 +332,19 @@ def GameFeatureUtil__m_updateExclusiveList_2__pOO(mut j: JS, var this: Int64, va
             return 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N79033: Bool = True
+            var jfirst_N79084: Bool = True
             while True:
-                if (not jfirst_N79033):
+                if (not jfirst_N79084):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N79033 = False
+                jfirst_N79084 = False
                 if (not (l_index < l_size)):
                     break
                 if (l_addIndex != l_index):
-                    _ = jm_remove_1__hO(j, l_features, jr_aget(j, jgetf_objectArray(j, l_list), l_index))
+                    _ = jm_remove_1__hO__xFeature(j, l_features, jr_aget(j, jgetf_objectArray(j, l_list), l_index))
                     if (j.jexc != 0):
                         break
                 else:
-                    _ = jm_add_1__hO(j, l_features, jr_aget(j, jgetf_objectArray(j, l_list), l_index))
+                    _ = jm_add_1__hO__xFeature(j, l_features, jr_aget(j, jgetf_objectArray(j, l_list), l_index))
                     if (j.jexc != 0):
                         break
         if (j.jexc != 0):

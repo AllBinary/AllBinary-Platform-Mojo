@@ -26,7 +26,7 @@ def AbFileInputStream__new_1(mut j: JS, var p_name: Int64) -> Int64:
 def AbFileInputStream__s_createFromAbFile_1__pO(mut j: JS, var p_file: Int64) -> Int64:
     _ = AbFileInputStream__clinit(j)
     var l_file: Int64 = p_file
-    return AbFileInputStream__new_1(j, jm_getPath_0(j, AbFileNativeUtil__s_get_1__hO(j, l_file)))
+    return AbFileInputStream__new_1(j, jm_getPath_0(j, AbFileNativeUtil__s_get_1__hO__xAbFile(j, l_file)))
 def AbFileInputStream__s_createFromFile_1__pO(mut j: JS, var p_file: Int64) -> Int64:
     _ = AbFileInputStream__clinit(j)
     var l_file: Int64 = p_file

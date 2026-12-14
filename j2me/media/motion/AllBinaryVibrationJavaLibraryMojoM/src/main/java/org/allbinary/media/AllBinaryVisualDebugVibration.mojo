@@ -59,7 +59,7 @@ def AllBinaryVisualDebugVibration__m_paint_1__pO(mut j: JS, var this: Int64, var
     var l_graphics: Int64 = p_graphics
     if jt(j, jm_isTimeTNT_0(j, AllBinaryVisualDebugVibration__uget_timeDelayHelper(j, this))):
         _ = jsetf_delay(j, AllBinaryVisualDebugVibration__uget_timeDelayHelper(j, this), Integer__sget_MAX_VALUE(j))
-        _ = jm_process_1__hO(j, AllBinaryVisualDebugVibration__uget_myFontProcessor(j, this), l_graphics)
+        _ = jm_process_1__hO__xGraphics(j, AllBinaryVisualDebugVibration__uget_myFontProcessor(j, this), l_graphics)
         if (j.jexc != 0):
             return 0
         _ = jm_drawString_4__hSIII(j, l_graphics, AllBinaryVisualDebugVibration__uget_VIBRATING(j, this), ji(j, (jm_getLastHalfWidth_0(j, AllBinaryVisualDebugVibration__uget_displayInfoSingleton(j, this)) - (jishr(j, AllBinaryVisualDebugVibration__uget_width(j, this), 1)))), 0, AllBinaryVisualDebugVibration__uget_anchor(j, this))

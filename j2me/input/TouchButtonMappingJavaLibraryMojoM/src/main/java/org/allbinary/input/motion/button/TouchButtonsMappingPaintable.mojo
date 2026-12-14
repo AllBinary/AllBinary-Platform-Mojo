@@ -75,20 +75,20 @@ def TouchButtonsMappingPaintable__m_createPaintableTable_0(mut j: JS, var this: 
         return 0
     if True:
         var l_index: Int64 = ji(j, (l_totalColumns - 1))
-        var jfirst_N70377: Bool = True
+        var jfirst_N70404: Bool = True
         while True:
-            if (not jfirst_N70377):
+            if (not jfirst_N70404):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N70377 = False
+            jfirst_N70404 = False
             if (not (l_index >= 0)):
                 break
             if True:
                 var l_rowIndex: Int64 = ji(j, (l_totalRows - 1))
-                var jfirst_N70385: Bool = True
+                var jfirst_N70412: Bool = True
                 while True:
-                    if (not jfirst_N70385):
+                    if (not jfirst_N70412):
                         l_rowIndex = ji(j, (l_rowIndex - 1))
-                    jfirst_N70385 = False
+                    jfirst_N70412 = False
                     if (not (l_rowIndex >= 0)):
                         break
                     _ = jr_aset(j, jr_aget(j, TouchButtonsMappingPaintable__uget_paintableTable(j, this), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(j, jgetf_NONE(j, BasicTouchInputFactory__s_getInstance_0(j)), TouchButtonBlankResource__s_getInstance_0(j), jgetf_NORMAL_BUTTON(j, l_commonButtons), jm_getInstanceColRow_2__hII(j, l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(j, TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(j, this)), jm_getRowsRemainderHalf_0(j, TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(j, this))))
@@ -109,23 +109,23 @@ def TouchButtonsMappingPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var 
         return 0
     if True:
         var l_index: Int64 = ji(j, (l_totalColumns - 1))
-        var jfirst_N70882: Bool = True
+        var jfirst_N70909: Bool = True
         while True:
-            if (not jfirst_N70882):
+            if (not jfirst_N70909):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N70882 = False
+            jfirst_N70909 = False
             if (not (l_index >= 0)):
                 break
             if True:
                 var l_rowIndex: Int64 = ji(j, (l_totalRows - 1))
-                var jfirst_N70890: Bool = True
+                var jfirst_N70917: Bool = True
                 while True:
-                    if (not jfirst_N70890):
+                    if (not jfirst_N70917):
                         l_rowIndex = ji(j, (l_rowIndex - 1))
-                    jfirst_N70890 = False
+                    jfirst_N70917 = False
                     if (not (l_rowIndex >= 0)):
                         break
-                    _ = jm_paint_1__hO(j, jr_aget(j, jr_aget(j, TouchButtonsMappingPaintable__uget_paintableTable(j, this), l_index), l_rowIndex), l_graphics)
+                    _ = jm_paint_1__hO__xGraphics(j, jr_aget(j, jr_aget(j, TouchButtonsMappingPaintable__uget_paintableTable(j, this), l_index), l_rowIndex), l_graphics)
                     if (j.jexc != 0):
                         break
             if (j.jexc != 0):

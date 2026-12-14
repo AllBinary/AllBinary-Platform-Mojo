@@ -77,7 +77,7 @@ def UpGameKeyEventHandler__m_removeAllListeners_0(mut j: JS, var this: Int64) ->
     return 0
 def UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(j, this, l_eventListenerInterface)
+    _ = UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     if True:
@@ -89,7 +89,7 @@ def UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(mut j: JS, var t
             jfirst_N67640 = False
             if (not (l_index >= 0)):
                 break
-            _ = jm_removeListenerSingleThreaded_1__hO(j, jr_aget(j, UpGameKeyEventHandler__sget_instanceArray(j), l_index), l_eventListenerInterface)
+            _ = jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(j, jr_aget(j, UpGameKeyEventHandler__sget_instanceArray(j), l_index), l_eventListenerInterface)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -97,7 +97,7 @@ def UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(mut j: JS, var t
     return 0
 def UpGameKeyEventHandler__m_removeListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = UpGameKeyEventHandlerBase__m_removeListener_1__hO(j, this, l_eventListenerInterface)
+    _ = UpGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     if True:
@@ -109,7 +109,7 @@ def UpGameKeyEventHandler__m_removeListener_1__pO(mut j: JS, var this: Int64, va
             jfirst_N67872 = False
             if (not (l_index >= 0)):
                 break
-            _ = jm_removeListener_1__hO(j, jr_aget(j, UpGameKeyEventHandler__sget_instanceArray(j), l_index), l_eventListenerInterface)
+            _ = jm_removeListener_1__hO__xEventListenerInterface(j, jr_aget(j, UpGameKeyEventHandler__sget_instanceArray(j), l_index), l_eventListenerInterface)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

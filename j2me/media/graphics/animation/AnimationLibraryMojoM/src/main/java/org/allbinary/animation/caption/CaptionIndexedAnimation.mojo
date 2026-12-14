@@ -92,10 +92,10 @@ def CaptionIndexedAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = jm_paintXY_3__hOII(j, CaptionIndexedAnimation__uget_animationInterface(j, this), l_graphics, ji(j, (l_x + CaptionIndexedAnimation__uget_captionDx(j, this))), ji(j, (l_y + CaptionIndexedAnimation__uget_captionDy(j, this))))
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, CaptionIndexedAnimation__uget_animationInterface(j, this), l_graphics, ji(j, (l_x + CaptionIndexedAnimation__uget_captionDx(j, this))), ji(j, (l_y + CaptionIndexedAnimation__uget_captionDy(j, this))))
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(j, this), l_graphics, ji(j, (ji(j, (l_x + CaptionIndexedAnimation__uget_captionDx(j, this))) + CaptionIndexedAnimation__uget_dx(j, this))), ji(j, (ji(j, (l_y + CaptionIndexedAnimation__uget_captionDy(j, this))) + CaptionIndexedAnimation__uget_dy(j, this))))
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(j, this), l_graphics, ji(j, (ji(j, (l_x + CaptionIndexedAnimation__uget_captionDx(j, this))) + CaptionIndexedAnimation__uget_dx(j, this))), ji(j, (ji(j, (l_y + CaptionIndexedAnimation__uget_captionDy(j, this))) + CaptionIndexedAnimation__uget_dy(j, this))))
     if (j.jexc != 0):
         return 0
     return 0
@@ -104,10 +104,10 @@ def CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(mut j: JS, var this: Int6
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
     var l_z: Int64 = p_z
-    _ = jm_paintThreedXYZ_4__hOIII(j, CaptionIndexedAnimation__uget_animationInterface(j, this), l_graphics, ji(j, (l_x + CaptionIndexedAnimation__uget_captionDx(j, this))), ji(j, (l_y + CaptionIndexedAnimation__uget_captionDy(j, this))), l_z)
+    _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, CaptionIndexedAnimation__uget_animationInterface(j, this), l_graphics, ji(j, (l_x + CaptionIndexedAnimation__uget_captionDx(j, this))), ji(j, (l_y + CaptionIndexedAnimation__uget_captionDy(j, this))), l_z)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintThreedXYZ_4__hOIII(j, CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(j, this), l_graphics, ji(j, (ji(j, (l_x + CaptionIndexedAnimation__uget_captionDx(j, this))) + CaptionIndexedAnimation__uget_dx(j, this))), ji(j, (ji(j, (l_y + CaptionIndexedAnimation__uget_captionDy(j, this))) + CaptionIndexedAnimation__uget_dy(j, this))), l_z)
+    _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(j, this), l_graphics, ji(j, (ji(j, (l_x + CaptionIndexedAnimation__uget_captionDx(j, this))) + CaptionIndexedAnimation__uget_dx(j, this))), ji(j, (ji(j, (l_y + CaptionIndexedAnimation__uget_captionDy(j, this))) + CaptionIndexedAnimation__uget_dy(j, this))), l_z)
     if (j.jexc != 0):
         return 0
     return 0

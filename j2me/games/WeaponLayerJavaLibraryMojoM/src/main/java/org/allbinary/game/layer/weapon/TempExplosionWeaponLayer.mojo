@@ -45,7 +45,7 @@ def TempExplosionWeaponLayer__m_processTick_1__pO(mut j: JS, var this: Int64, va
         _ = TempExplosionWeaponLayer__uset_totalDamage(j, this, ji(j, (jm_getInitDamage_0(j, this) + 1)))
         if (j.jexc != 0):
             return 0
-    _ = SimpleWeaponLayer__m_processTick_1__hO(j, this, l_allBinaryLayerManager)
+    _ = SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(j, this, l_allBinaryLayerManager)
     if (j.jexc != 0):
         return 0
     return 0

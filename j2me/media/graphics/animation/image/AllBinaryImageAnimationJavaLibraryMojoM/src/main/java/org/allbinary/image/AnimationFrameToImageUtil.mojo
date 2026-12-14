@@ -48,7 +48,7 @@ def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(mut j: JS, var thi
     _ = jm_translate_2__hII(j, l_graphics, l_tranlateX, l_tranlateY)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, l_animationInterface, l_graphics, 0, 0)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, l_animationInterface, l_graphics, 0, 0)
     if (j.jexc != 0):
         return 0
     _ = jm_translate_2__hII(j, l_graphics, ji(j, (0 - l_tranlateX)), ji(j, (0 - l_tranlateY)))
@@ -65,7 +65,7 @@ def AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(mut j: JS, var this: Int6
     var l_graphics: Int64 = jm_getGraphics_0(j, l_image)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, l_animationInterface, l_graphics, 0, 0)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, l_animationInterface, l_graphics, 0, 0)
     if (j.jexc != 0):
         return 0
     return l_image

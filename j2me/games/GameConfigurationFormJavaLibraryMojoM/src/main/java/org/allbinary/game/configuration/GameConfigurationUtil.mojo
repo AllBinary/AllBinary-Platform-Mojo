@@ -55,7 +55,7 @@ def GameConfigurationUtil__s_getInstance_0(mut j: JS) -> Int64:
 def GameConfigurationUtil__m_change_2__pOO(mut j: JS, var this: Int64, var p_gameOptionsForm: Int64, var p_gauge: Int64) -> Int64:
     var l_gameOptionsForm: Int64 = p_gameOptionsForm
     var l_gauge: Int64 = p_gauge
-    _ = jm_update_1__hO(j, this, l_gauge)
+    _ = jm_update_1__hO__xGameConfigurationGauge(j, this, l_gauge)
     if (j.jexc != 0):
         return 0
     var l_gameConfigurationSingleton: Int64 = GameConfigurationSingleton__s_getInstance_0(j)
@@ -64,7 +64,7 @@ def GameConfigurationUtil__m_change_2__pOO(mut j: JS, var this: Int64, var p_gam
     var l_gameConfiguration: Int64 = jm_getInstanceByName_1__hS(j, l_gameConfigurationSingleton, jm_getLabel_0(j, l_gauge))
     if (j.jexc != 0):
         return 0
-    _ = jm_updateChallange_2__hOO(j, this, l_gameOptionsForm, l_gameConfiguration)
+    _ = jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(j, this, l_gameOptionsForm, l_gameConfiguration)
     if (j.jexc != 0):
         return 0
     return 0
@@ -106,7 +106,7 @@ def GameConfigurationUtil__m_update_1__pO(mut j: JS, var this: Int64, var p_gaug
     _ = jm_putF_3__hSOS(j, GameConfigurationUtil__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jgetf_UPDATE(j, GameConfigurationUtil__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_setValue_1__hO(j, l_gameConfiguration, l_value)
+    _ = jm_setValue_1__hO__xInteger(j, l_gameConfiguration, l_value)
     if (j.jexc != 0):
         return 0
     return 0
@@ -173,11 +173,11 @@ def GameConfigurationUtil__m_updateChallange_2__pOO(mut j: JS, var this: Int64, 
             return 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N79827: Bool = True
+            var jfirst_N81035: Bool = True
             while True:
-                if (not jfirst_N79827):
+                if (not jfirst_N81035):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N79827 = False
+                jfirst_N81035 = False
                 if (not (l_index < l_size)):
                     break
                 var l_item: Int64 = jm_get_1__hI(j, l_gameOptionsForm, l_index)

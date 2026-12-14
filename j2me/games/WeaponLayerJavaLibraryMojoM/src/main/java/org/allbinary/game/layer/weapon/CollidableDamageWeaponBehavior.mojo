@@ -38,21 +38,21 @@ def CollidableDamageWeaponBehavior__m_init_1__pO(mut j: JS, var this: Int64, var
     _ = jm_setCollided_1__hZ(j, this, 0)
     if (j.jexc != 0):
         return 0
-    _ = jm_setOwnerLayerInterface_1__hO(j, CollidableDamageWeaponBehavior__uget_collisionHelper(j, this), l_sourceLayerInterface)
+    _ = jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(j, CollidableDamageWeaponBehavior__uget_collisionHelper(j, this), l_sourceLayerInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def CollidableDamageWeaponBehavior__m_isCollision_2__pOO(mut j: JS, var this: Int64, var p_ownerLayer: Int64, var p_collisionLayer: Int64) -> Int64:
     var l_ownerLayer: Int64 = p_ownerLayer
     var l_collisionLayer: Int64 = p_collisionLayer
-    if jt(j, jm_isCollidable_1__hO(j, CollidableDamageWeaponBehavior__uget_collisionHelper(j, this), l_collisionLayer)):
+    if jt(j, jm_isCollidable_1__hO__xCollidableCompositeLayer(j, CollidableDamageWeaponBehavior__uget_collisionHelper(j, this), l_collisionLayer)):
         if (jr_aget(j, jm_getGroupInterface_0(j, l_ownerLayer), 0) != jr_aget(j, jm_getGroupInterface_0(j, l_collisionLayer), 0)):
-            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(j, this, l_ownerLayer, l_collisionLayer)
+            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, this, l_ownerLayer, l_collisionLayer)
     return 0
 def CollidableDamageWeaponBehavior__m_collide_2__pOO(mut j: JS, var this: Int64, var p_ownerLayer: Int64, var p_collisionLayer: Int64) -> Int64:
     var l_ownerLayer: Int64 = p_ownerLayer
     var l_collisionLayer: Int64 = p_collisionLayer
-    _ = CollidableDestroyableDamageableBehavior__m_collide_2__hOO(j, this, l_ownerLayer, l_collisionLayer)
+    _ = CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, this, l_ownerLayer, l_collisionLayer)
     if (j.jexc != 0):
         return 0
     _ = CollidableDamageWeaponBehavior__uset_collided(j, this, 1)
@@ -60,16 +60,16 @@ def CollidableDamageWeaponBehavior__m_collide_2__pOO(mut j: JS, var this: Int64,
 def CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO(mut j: JS, var this: Int64, var p_ownerLayer: Int64, var p_collidableInterfaceCompositeInterface: Int64) -> Int64:
     var l_ownerLayer: Int64 = p_ownerLayer
     var l_collidableInterfaceCompositeInterface: Int64 = p_collidableInterfaceCompositeInterface
-    if jt(j, jm_isCollidable_1__hO(j, CollidableDamageWeaponBehavior__uget_collisionHelper(j, this), l_collidableInterfaceCompositeInterface)):
+    if jt(j, jm_isCollidable_1__hO__xCollidableCompositeLayer(j, CollidableDamageWeaponBehavior__uget_collisionHelper(j, this), l_collidableInterfaceCompositeInterface)):
         var l_layerInterface: Int64 = l_collidableInterfaceCompositeInterface
         if (jr_aget(j, jm_getGroupInterface_0(j, l_ownerLayer), 0) != jr_aget(j, jm_getGroupInterface_0(j, l_layerInterface), 0)):
-            if jt(j, jm_isCollision_2__hOO(j, CollidableDamageWeaponBehavior__uget_layerCollisionUtil(j, this), l_ownerLayer, l_layerInterface)):
+            if jt(j, jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(j, CollidableDamageWeaponBehavior__uget_layerCollisionUtil(j, this), l_ownerLayer, l_layerInterface)):
                 return 1
     return 0
 def CollidableDamageWeaponBehavior__m_collideInterface_2__pOO(mut j: JS, var this: Int64, var p_ownerLayer: Int64, var p_collidableInterfaceCompositeInterface: Int64) -> Int64:
     var l_ownerLayer: Int64 = p_ownerLayer
     var l_collidableInterfaceCompositeInterface: Int64 = p_collidableInterfaceCompositeInterface
-    _ = jm_process_2__hOO(j, CollidableDamageWeaponBehavior__uget_damageUtil(j, this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    _ = jm_process_2__hOO__xDamageableInterface_DamageableInterface(j, CollidableDamageWeaponBehavior__uget_damageUtil(j, this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
     if (j.jexc != 0):
         return 0
     _ = CollidableDamageWeaponBehavior__uset_collided(j, this, 1)

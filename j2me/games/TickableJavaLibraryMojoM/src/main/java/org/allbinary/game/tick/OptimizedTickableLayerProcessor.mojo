@@ -27,7 +27,7 @@ def OptimizedTickableLayerProcessor__m_processAt_3__pOOI(mut j: JS, var this: In
     var l_layerInterface: Int64 = p_layerInterface
     var l_index: Int64 = p_index
     var l_tickableInterface: Int64 = l_layerInterface
-    _ = jm_processTick_1__hO(j, l_tickableInterface, l_allBinaryLayerManager)
+    _ = jm_processTick_1__hO__xAllBinaryLayerManager(j, l_tickableInterface, l_allBinaryLayerManager)
     if (j.jexc != 0):
         return 0
     return 0

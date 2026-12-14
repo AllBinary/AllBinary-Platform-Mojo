@@ -33,6 +33,6 @@ def BasicArrayListResetablePool__m_remove_1__pO(mut j: JS, var this: Int64, var 
     if (l_size > 0):
         return jm_removeAt_1__hI(j, BasicArrayListResetablePool__uget_buffers(j, this), ji(j, (l_size - 1)))
     else:
-        return jm_getInstance_1__hO(j, BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(j, this), l_key)
+        return jm_getInstance_1__hO__xAny(j, BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(j, this), l_key)
     return 0
 

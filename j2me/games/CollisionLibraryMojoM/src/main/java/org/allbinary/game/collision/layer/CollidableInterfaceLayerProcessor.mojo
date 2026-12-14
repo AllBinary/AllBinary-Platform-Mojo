@@ -27,7 +27,7 @@ def CollidableInterfaceLayerProcessor__m_processAt_3__pOOI(mut j: JS, var this: 
     var l_layerInterface: Int64 = p_layerInterface
     var l_index: Int64 = p_index
     var l_collidableInterfaceCompositeInterface: Int64 = l_layerInterface
-    if jt(j, jm_isCollidable_1__hO(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface)):
+    if jt(j, jm_isCollidable_1__hO__xCollidableCompositeLayer(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface)):
         _ = jm_process_3__hUOI(j, AllBinaryCollisionManager__s_getInstance_0(j), jm_getLayerManager_0(j, this), l_collidableInterfaceCompositeInterface, l_index)
         if (j.jexc != 0):
             return 0

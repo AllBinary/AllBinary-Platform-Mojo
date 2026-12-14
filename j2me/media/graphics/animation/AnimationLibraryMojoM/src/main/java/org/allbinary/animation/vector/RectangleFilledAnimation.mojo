@@ -20,7 +20,7 @@ def RectangleFilledAnimation__init_3(mut j: JS, var this: Int64, var p_width: In
     _ = RectangleFilledAnimation__initFields(j, this)
     _ = RectangleFilledAnimation__uset_widthP(j, this, l_width)
     _ = RectangleFilledAnimation__uset_heightP(j, this, l_height)
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0
@@ -56,7 +56,7 @@ def RectangleFilledAnimation__m_getBasicColorP_0(mut j: JS, var this: Int64) -> 
     return Animation__m_getBasicColorP_0(j, this)
 def RectangleFilledAnimation__m_setBasicColorP_1__pO(mut j: JS, var this: Int64, var p_basicColor: Int64) -> Int64:
     var l_basicColor: Int64 = p_basicColor
-    _ = Animation__m_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = Animation__m_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0

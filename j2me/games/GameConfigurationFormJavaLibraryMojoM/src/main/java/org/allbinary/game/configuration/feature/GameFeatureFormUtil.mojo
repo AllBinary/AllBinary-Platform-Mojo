@@ -50,7 +50,7 @@ def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(mut j: JS, var this: Int64, va
     var l_choiceGroup: Int64 = ChoiceGroup__new_4(j, l_name, l_option, jm_getArrayInstance_0(j, StringUtil__s_getInstance_0(j)), NullImage__sget_NULL_IMAGE_ARRAY(j))
     if (j.jexc != 0):
         return 0
-    var l_list: Int64 = jm_get_1__hO(j, l_hashtable, l_name)
+    var l_list: Int64 = jm_get_1__hO__xAny(j, l_hashtable, l_name)
     if (j.jexc != 0):
         return 0
     var l_features: Int64 = Features__s_getInstance_0(j)
@@ -63,11 +63,11 @@ def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(mut j: JS, var this: Int64, va
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N80676: Bool = True
+        var jfirst_N81198: Bool = True
         while True:
-            if (not jfirst_N80676):
+            if (not jfirst_N81198):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N80676 = False
+            jfirst_N81198 = False
             if (not (l_index < l_size)):
                 break
             var l_gameFeature: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -82,7 +82,7 @@ def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(mut j: JS, var this: Int64, va
             _ = jm_append_2__hSU(j, l_choiceGroup, jm_toString_0(j, l_gameFeature), NullImage__sget_NULL_IMAGE(j))
             if (j.jexc != 0):
                 break
-            if jt(j, jm_isFeature_1__hO(j, l_features, l_gameFeature)):
+            if jt(j, jm_isFeature_1__hO__xFeature(j, l_features, l_gameFeature)):
                 _ = jm_setSelectedIndex_2__hIZ(j, l_choiceGroup, l_index, 1)
                 if (j.jexc != 0):
                     break
@@ -101,17 +101,17 @@ def GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(mut j: JS, var this: Int64, va
     var l_size: Int64 = jm_size_0(j, l_hashtable)
     if (j.jexc != 0):
         return 0
-    var l_objectArray: Int64 = jm_getKeysAsArray_1__hO(j, HashtableUtil__s_getInstance_0(j), l_hashtable)
+    var l_objectArray: Int64 = jm_getKeysAsArray_1__hO__xABHashtable(j, HashtableUtil__s_getInstance_0(j), l_hashtable)
     if (j.jexc != 0):
         return 0
     var l_name: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N81493: Bool = True
+        var jfirst_N82015: Bool = True
         while True:
-            if (not jfirst_N81493):
+            if (not jfirst_N82015):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N81493 = False
+            jfirst_N82015 = False
             if (not (l_index < l_size)):
                 break
             l_name = jr_aget(j, l_objectArray, l_index)
@@ -123,7 +123,7 @@ def GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(mut j: JS, var this: Int64, va
             _ = jm_putF_3__hSOS(j, GameFeatureFormUtil__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, l_stringMaker, l_ADDING_CHOICE_GROUP), l_name)), this, l_ADD_CHOICE_GROUP)
             if (j.jexc != 0):
                 break
-            _ = jm_appendItem_2__hOO(j, GameFeatureFormUtil__uget_meUtil(j, this), l_form, jm_getChoiceGroup_3__hOSI(j, this, l_hashtable, l_name, l_option))
+            _ = jm_appendItem_2__hOO(j, GameFeatureFormUtil__uget_meUtil(j, this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(j, this, l_hashtable, l_name, l_option))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -136,22 +136,22 @@ def GameFeatureFormUtil__m_setDefault_1__pO(mut j: JS, var this: Int64, var p_fo
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N81983: Bool = True
+        var jfirst_N82505: Bool = True
         while True:
-            if (not jfirst_N81983):
+            if (not jfirst_N82505):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N81983 = False
+            jfirst_N82505 = False
             if (not (l_index < l_size)):
                 break
             var l_item: Int64 = jm_get_1__hI(j, l_form, l_index)
             if (j.jexc != 0):
                 break
             if jisa(j, jclass(j, l_item), jcid_GameConfigurationGauge):
-                _ = jm_setDefault_1__hO(j, GameConfigurationUtil__s_getInstance_0(j), l_item)
+                _ = jm_setDefault_1__hO__xGameConfigurationGauge(j, GameConfigurationUtil__s_getInstance_0(j), l_item)
                 if (j.jexc != 0):
                     break
             elif jisa(j, jclass(j, l_item), jcid_ChoiceGroup):
-                _ = jm_setDefault_1__hO(j, GameFeatureUtil__s_getInstance_0(j), l_item)
+                _ = jm_setDefault_1__hO__xChoiceGroup(j, GameFeatureUtil__s_getInstance_0(j), l_item)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):

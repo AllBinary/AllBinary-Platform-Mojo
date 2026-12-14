@@ -73,7 +73,7 @@ def ImageArraySpecialAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, va
     if (j.jexc != 0):
         return 0
     l_y = 5
-    _ = ImageArrayAnimation__m_paintXY_3__hOII(j, this, l_graphics, l_x, l_y)
+    _ = ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     return 0

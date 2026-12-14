@@ -42,7 +42,7 @@ def ScoreHudWidget__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_
     _ = ScoreHudWidget__uset_updateMaxWidth(j, this, ji(j, (jm_getSize_0(j, l_font) * 5)))
     if (j.jexc != 0):
         return 0
-    _ = NumberStringHud__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = NumberStringHud__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

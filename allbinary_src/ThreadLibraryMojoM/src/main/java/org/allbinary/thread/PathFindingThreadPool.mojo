@@ -39,13 +39,13 @@ def PathFindingThreadPool__new_3(mut j: JS, var p_poolName: Int64, var p_numThre
     return this
 def PathFindingThreadPool__m_runTaskWithPriority_1__pO(mut j: JS, var this: Int64, var p_task: Int64) -> Int64:
     var l_task: Int64 = p_task
-    _ = ThreadPool__m_runTaskWithPriority_1__hO(j, this, l_task)
+    _ = ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(j, this, l_task)
     if (j.jexc != 0):
         return 0
     return 0
 def PathFindingThreadPool__m_runTask_1__pO(mut j: JS, var this: Int64, var p_task: Int64) -> Int64:
     var l_task: Int64 = p_task
-    _ = ThreadPool__m_runTask_1__hO(j, this, l_task)
+    _ = ThreadPool__m_runTask_1__hO__xRunnable(j, this, l_task)
     if (j.jexc != 0):
         return 0
     return 0

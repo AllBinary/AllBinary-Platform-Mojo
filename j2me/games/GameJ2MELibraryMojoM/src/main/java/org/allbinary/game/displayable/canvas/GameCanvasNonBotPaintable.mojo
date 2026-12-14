@@ -27,7 +27,7 @@ def GameCanvasNonBotPaintable__new_1(mut j: JS, var p_gameCanvas: Int64) -> Int6
     return this
 def GameCanvasNonBotPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_nonBotPaint_1__hO(j, GameCanvasNonBotPaintable__uget_gameCanvas(j, this), l_graphics)
+    _ = jm_nonBotPaint_1__hO__xGraphics(j, GameCanvasNonBotPaintable__uget_gameCanvas(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

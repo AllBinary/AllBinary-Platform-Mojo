@@ -34,10 +34,10 @@ def PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(mut j: JS, var this: 
     var l_geographicMapInterface: Int64 = p_geographicMapInterface
     var l_comingFromGeographicMapCellPosition: Int64 = p_comingFromGeographicMapCellPosition
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    var l_geographicMapCellType: Int64 = jm_getCellTypeAt_1__hO(j, l_geographicMapInterface, l_comingFromGeographicMapCellPosition)
+    var l_geographicMapCellType: Int64 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(j, l_geographicMapInterface, l_comingFromGeographicMapCellPosition)
     if (j.jexc != 0):
         return 0
-    var l_geographicMapCellType2: Int64 = jm_getCellTypeAt_1__hO(j, l_geographicMapInterface, l_geographicMapCellPosition)
+    var l_geographicMapCellType2: Int64 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(j, l_geographicMapInterface, l_geographicMapCellPosition)
     if (j.jexc != 0):
         return 0
     var l_raceTrackGeographicMapCellType: Int64 = l_geographicMapCellType

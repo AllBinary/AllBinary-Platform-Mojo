@@ -46,7 +46,7 @@ def GameNotificationEventHandler__m_removeAllListeners_0(mut j: JS, var this: In
     if (j.jexc != 0):
         return 0
     if (l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER(j)):
-        _ = jm_addListenerInterface_1__hO(j, this, l_eventListenerInterface)
+        _ = jm_addListenerInterface_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
         if (j.jexc != 0):
             return 0
     return 0
@@ -59,7 +59,7 @@ def GameNotificationEventHandler__m_process_2__pOO(mut j: JS, var this: Int64, v
     if jt(j, jnot(j, GameNotificationEventHandler__uget_enabled(j, this))):
         return 0
     var l_gameNotificationListenerInterface: Int64 = l_eventListenerInterface
-    _ = jm_onGameNotificationEvent_1__hO(j, l_gameNotificationListenerInterface, l_eventObject)
+    _ = jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(j, l_gameNotificationListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

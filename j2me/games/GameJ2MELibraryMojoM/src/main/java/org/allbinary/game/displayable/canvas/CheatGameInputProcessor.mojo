@@ -53,17 +53,17 @@ def CheatGameInputProcessor__m_update_0(mut j: JS, var this: Int64) -> Int64:
             break
         if True:
             var l_index: Int64 = 0
-            var jfirst_N83136: Bool = True
+            var jfirst_N83214: Bool = True
             while True:
-                if (not jfirst_N83136):
+                if (not jfirst_N83214):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N83136 = False
+                jfirst_N83214 = False
                 if (not (l_index < l_size)):
                     break
                 var l_anyType: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
                 if (j.jexc != 0):
                     break
-                var l_key: Int64 = GameKeyEventUtil__s_getKey_1__hO(j, l_anyType)
+                var l_key: Int64 = GameKeyEventUtil__s_getKey_1__hO__xAny(j, l_anyType)
                 if (j.jexc != 0):
                     break
                 if (l_key == jm_getId_0(j, jgetf_LEVEL_DOWN(j, CheatGameInputProcessor__uget_gameKeyFactory(j, this)))):

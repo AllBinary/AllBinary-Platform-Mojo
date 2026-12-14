@@ -85,8 +85,8 @@ def AllBinaryMediaManager__s_shutdown_1__pO(mut j: JS, var p_soundsFactoryInterf
 def AllBinaryMediaManager__s_createPlayer_1__pS(mut j: JS, var p_resource: Int64) -> Int64:
     _ = AllBinaryMediaManager__clinit(j)
     var l_resource: Int64 = p_resource
-    if jt(j, jm_startsWith_1__hS(j, l_resource, Manager__sget_TONE_DEVICE_LOCATOR(j))):
-        return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(j, ByteArrayInputStream__new_1(j, jgetf_NULL_BYTE_ARRAY(j, NullUtil__s_getInstance_0(j))), jm_getName_0(j, jgetf_MIME_AUDIO_TONE(j, AudioContentTypeDataFactory__s_getInstance_0(j))))
+    if (((l_resource != 0) and (Manager__sget_TONE_DEVICE_LOCATOR(j) != 0)) and jt(j, jm_startsWith_1__hS(j, l_resource, Manager__sget_TONE_DEVICE_LOCATOR(j)))):
+        return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(j, ByteArrayInputStream__new_1(j, jgetf_NULL_BYTE_ARRAY(j, NullUtil__s_getInstance_0(j))), jm_getName_0(j, jgetf_MIME_AUDIO_TONE(j, AudioContentTypeDataFactory__s_getInstance_0(j))))
     elif jt(j, jm_isFeature_1__hU(j, Features__s_getInstance_0(j), jgetf_SOUND(j, GameFeatureFactory__s_getInstance_0(j)))):
         while True:
             var l_inputStream: Int64 = jm_getResourceAsStream_1__hS(j, ResourceUtil__s_getInstance_0(j), l_resource)

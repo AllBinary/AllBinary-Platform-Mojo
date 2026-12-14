@@ -19,6 +19,17 @@
 #   every static initializer of the program runs in class order; one that leaves a Java exception is reported ("Mojo static
 #   initializer X left exception E") and reset, and the final "Mojo static initializers run: N (K left an exception)" line
 #   is required (mojo.log); a mojo build error, a runtime error or a nonzero exit fails.
+# - Mojo integration s1 (2026-12-14, Kit s1 / Hare s1 / Never s1 / Wave s1 / ASM / C3 / Teal check standard): the generator
+#   prints "Mojo static initializers to run: N" and a key line with a random key per generation; the last two non-empty
+#   lines of the run (CR stripped, copied back by mojo_wsl_check.sh) must be exactly that key line and "Mojo static
+#   initializers run: N (K left an exception)" with K = the exception reports printed (a fake count line printed by
+#   converted code, output after the count line, a crash, a timeout, a nonzero exit or System.exit in an initializer
+#   fails). The generator's exit status is checked, no retries, no sed/awk.
+# - Mojo integration s1 (Wave s1 / Kit s1 / Hare s1 large-program precedent): a pruned program of more kept functions than
+#   MojoProgramGenerator's SPLIT_ABOVE (MOJO_SPLIT_ABOVE / MOJO_PART_SIZE override) is written as the run program (main and
+#   what the static initializers reach: built and run as above) + check parts jpart_1.mojo .. jpart_P.mojo (every other kept
+#   function with its body, stubs of what it calls, P in jpart.count); the WSL half builds every part first, a failing part
+#   fails the module.
 # mojo build and the program run in WSL (wsl.exe -d Ubuntu-26.04, mojo_wsl_check.sh); the generator runs here (Windows Java).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
@@ -39,7 +50,8 @@ read -r -a compiler_flags <<< "$7"
 artifact="$8"
 fail_on_error="${9:-true}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/mojo/MojoProgramGenerator.java"
-wsl_check="/mnt/g/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/mojo/mojo_wsl_check.sh"
+# MOJO_WSL_CHECK: another WSL half (a WSL path; the probes of a new check use it), else the live one
+wsl_check="${MOJO_WSL_CHECK:-/mnt/g/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/mojo/mojo_wsl_check.sh}"
 wsl="/cygdrive/c/Windows/System32/wsl.exe"
 distribution="${MOJO_WSL_DISTRIBUTION:-Ubuntu-26.04}"
 
@@ -117,22 +129,70 @@ folders+=("$(cygpath -m "$source_dir")")
 
 # -own: a program of more than 6000 functions keeps the module's own functions, every static initializer and what they reach
 # (MojoProgramGenerator.prune, the F* Tier 3 precedent): big root programs stay small enough for mojo build in the shared WSL VM
-generated="$(java -Xmx2g "$generator" "-program=$(cygpath -m "$object_dir/jprogram.mojo")" -clinits "-own=$(cygpath -m "$source_dir")" "${folders[@]}")" || { echo "$generated"; exit 1; }
+# Mojo integration s1 (Kit s1 / Hare s1 / Never s1 / ASM s1 / C3 / Teal check standard): the generator's exit status is its
+# own (not a pipe stage's), its output CR-stripped; it prints "Mojo static initializers to run: N" and "Mojo static
+# initializers key: R" (R random per generation)
+: > "$object_dir/generator.out"
+java -Xmx2g "$generator" "-program=$(cygpath -m "$object_dir/jprogram.mojo")" -clinits "-own=$(cygpath -m "$source_dir")" "${folders[@]}" > "$object_dir/generator.out" 2>&1
+generator_status=$?
+generated="$(tr -d '\r' < "$object_dir/generator.out")"
+if [ "$generator_status" != "0" ]; then
+    echo "$generated" | tail -40
+    echo "Mojo generator failed: exit $generator_status"
+    echo "Mojo build failed: $artifact" >&2
+    exit 1
+fi
 echo "$generated" | grep -v '^Mojo program: same name interface'
+to_run="$(echo "$generated" | grep -E '^Mojo static initializers to run: [0-9]+$' | grep -o -E '[0-9]+$')"
+key_line="$(echo "$generated" | grep -E '^Mojo static initializers key: [0-9a-f]+$' | head -1)"
+if [ -z "$to_run" ] || [ -z "$key_line" ]; then
+    echo "Mojo generator printed no to-run/key line"
+    echo "Mojo build failed: $artifact" >&2
+    exit 1
+fi
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^# j(class|interface) [A-Za-z0-9_]+" "$object_dir/jprogram.mojo" | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^# j(class|interface) [A-Za-z0-9_]+" "$object_dir/jprogram.mojo" | grep -o -E '[A-Za-z0-9_]+$' | sort -u > "$object_dir/defined.txt"
 
 # mojo build and the run in WSL: the object dir as a WSL path (G:/x -> /mnt/g/x)
 windows_object_dir="$(cygpath -m "$object_dir")"
 drive="$(echo "${windows_object_dir:0:1}" | tr 'A-Z' 'a-z')"
 wsl_object_dir="/mnt/$drive${windows_object_dir:2}"
 # A bounded wait: a WSL that stops answering (its VM restarted) fails the module instead of blocking the build
-timeout "${MOJO_WSL_TIMEOUT:-900}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
+# MOJO_RUN_TIMEOUT / MOJO_COMPILE_TIMEOUT (seconds, defaults 300 / 900 in the WSL half) reach WSL through WSLENV when set
+if [ -n "${MOJO_RUN_TIMEOUT:-}" ]; then
+    export WSLENV="MOJO_RUN_TIMEOUT/u${WSLENV:+:$WSLENV}"
+fi
+if [ -n "${MOJO_COMPILE_TIMEOUT:-}" ]; then
+    export WSLENV="MOJO_COMPILE_TIMEOUT/u${WSLENV:+:$WSLENV}"
+fi
+# The run output the WSL half copies back (emptied first: an old one never counts)
+: > "$object_dir/run.out"
+timeout -k 30 "${MOJO_WSL_TIMEOUT:-1500}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
 status=$?
-tr -d '\000' < "$object_dir/wsl.out" | grep -v -i -E 'hyper-v|mirrored|dns tunn|^wsl:|Falling back to NAT'
+tr -d '\000' < "$object_dir/wsl.out" | tr -d '\r' | grep -v -i -E 'hyper-v|mirrored|dns tunn|^wsl:|Falling back to NAT'
 errors=0
 if [ "$status" != "0" ]; then
     errors=$((errors + 1))
+else
+    # The last two non-empty run lines (CR stripped) must be exactly this generation's key line and
+    # "Mojo static initializers run: N (K left an exception)" with the generator's N and K = the exception reports printed
+    tr -d '\r' < "$object_dir/run.out" | grep -v -E '^[[:space:]]*$' > "$object_dir/run.lines"
+    reports="$(grep -c -E '^Mojo static initializer .* left exception ' "$object_dir/run.lines")"
+    last_line="$(tail -1 "$object_dir/run.lines")"
+    before_last="$(tail -2 "$object_dir/run.lines" | head -1)"
+    expected="Mojo static initializers run: $to_run ($reports left an exception)"
+    if [ "$(wc -l < "$object_dir/run.lines")" -lt 2 ]; then
+        echo "Mojo the run printed fewer than two lines"
+        errors=$((errors + 1))
+    elif [ "$last_line" != "$expected" ]; then
+        echo "Mojo the last run line is not \"$expected\": \"$last_line\""
+        errors=$((errors + 1))
+    elif [ "$before_last" != "$key_line" ]; then
+        echo "Mojo the line before the count line is not this build's key line: \"$before_last\""
+        errors=$((errors + 1))
+    else
+        echo "Mojo run checked: $to_run static initializers, $reports left an exception, key line ok"
+    fi
 fi
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member the program does not have, or a function defined twice: the module fails, so the dependency is
@@ -143,7 +203,7 @@ if [ "$errors" = "0" ]; then
     echo "Mojo compiled: $artifact"
     exit 0
 fi
-echo "Mojo errors: $errors (mojo/run exit $status)"
+echo "Mojo errors: $errors (mojo/run exit $status, generator findings $stubbed)"
 echo "Mojo build failed: $artifact" >&2
 if [ "$fail_on_error" = "true" ]; then
     exit 1

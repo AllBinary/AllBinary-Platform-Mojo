@@ -52,7 +52,7 @@ def BasicGameDemoPaintable__m_setState_1__pI(mut j: JS, var this: Int64, var p_s
     return 0
 def BasicGameDemoPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, jm_getCurrentStatePaintable_0(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, jm_getCurrentStatePaintable_0(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

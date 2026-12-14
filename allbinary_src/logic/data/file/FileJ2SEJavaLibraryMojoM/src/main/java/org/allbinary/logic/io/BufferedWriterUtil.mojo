@@ -84,7 +84,7 @@ def BufferedWriterUtil__m_overwrite_2__pSS(mut j: JS, var this: Int64, var p_pat
             _ = jm_putF_3__hSOS(j, BufferedWriterUtil__uget_logUtil(j, this), jm_toString_0(j, jm_appendboolean_1__hZ(j, jm_append_1__hS(j, l_stringBuilder, jgetf_RESULT_(j, BufferedWriterUtil__uget_commonLabels(j, this))), l_result)), this, jgetf_CREATE(j, BufferedWriterUtil__uget_commonStrings(j, this)))
             if (j.jexc != 0):
                 return 0
-    _ = jm_write_2__hOS(j, this, l_abFile, l_data)
+    _ = jm_write_2__hOS__xAbFile_String(j, this, l_abFile, l_data)
     if (j.jexc != 0):
         return 0
     return 0
@@ -123,14 +123,14 @@ def BufferedWriterUtil__m_overwrite_2__pOS(mut j: JS, var this: Int64, var p_abF
             _ = jm_putF_3__hSOS(j, BufferedWriterUtil__uget_logUtil(j, this), jm_toString_0(j, jm_appendboolean_1__hZ(j, jm_append_1__hS(j, l_stringBuilder, jgetf_RESULT_(j, BufferedWriterUtil__uget_commonLabels(j, this))), l_result)), this, jgetf_CREATE(j, BufferedWriterUtil__uget_commonStrings(j, this)))
             if (j.jexc != 0):
                 return 0
-    _ = jm_write_2__hOS(j, this, l_abFile, l_data)
+    _ = jm_write_2__hOS__xAbFile_String(j, this, l_abFile, l_data)
     if (j.jexc != 0):
         return 0
     return 0
 def BufferedWriterUtil__m_write_2__pOS(mut j: JS, var this: Int64, var p_abFile: Int64, var p_data: Int64) -> Int64:
     var l_abFile: Int64 = p_abFile
     var l_data: Int64 = p_data
-    var l_fileOut: Int64 = BufferedWriter__new_1(j, FileWriter__new_1(j, AbFileNativeUtil__s_get_1__hO(j, l_abFile)))
+    var l_fileOut: Int64 = BufferedWriter__new_1(j, FileWriter__new_1(j, AbFileNativeUtil__s_get_1__hO__xAbFile(j, l_abFile)))
     if (j.jexc != 0):
         return 0
     _ = jm_write_3__hSII(j, l_fileOut, l_data, 0, jm_length_0(j, l_data))

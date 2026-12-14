@@ -37,7 +37,7 @@ def PickupLayer__init_7(mut j: JS, var this: Int64, var p_name: Int64, var p_rem
     _ = jm_setLayerHeight_1__hI(j, this, 10)
     if (j.jexc != 0):
         return 0
-    _ = jm_init_2__hOO(j, this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
+    _ = jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(j, this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -76,7 +76,7 @@ def PickupLayer__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64
     var l_viewY: Int64 = jm_getY_0(j, l_viewPosition)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, PickupLayer__uget_animationInterface(j, this), l_graphics, l_viewX, l_viewY)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, PickupLayer__uget_animationInterface(j, this), l_graphics, l_viewX, l_viewY)
     if (j.jexc != 0):
         return 0
     return 0
@@ -91,7 +91,7 @@ def PickupLayer__m_paintThreed_1__pO(mut j: JS, var this: Int64, var p_graphics:
     var l_viewY: Int64 = jm_getY_0(j, l_viewPosition)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintThreedXYZ_4__hOIII(j, PickupLayer__uget_animationInterface(j, this), l_graphics, l_viewX, l_viewY, 3)
+    _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, PickupLayer__uget_animationInterface(j, this), l_graphics, l_viewX, l_viewY, 3)
     if (j.jexc != 0):
         return 0
     return 0
@@ -122,7 +122,7 @@ def PickupLayer__m_getDamage_1__pI(mut j: JS, var this: Int64, var p_damageType:
 def PickupLayer__m_set_1__pO(mut j: JS, var this: Int64, var p_gl: Int64) -> Int64:
     var l_gl: Int64 = p_gl
     var l_openGLSurfaceChangedInterface: Int64 = PickupLayer__uget_animationInterface(j, this)
-    _ = jm_set_1__hO(j, l_openGLSurfaceChangedInterface, l_gl)
+    _ = jm_set_1__hO__xGL(j, l_openGLSurfaceChangedInterface, l_gl)
     if (j.jexc != 0):
         return 0
     return 0

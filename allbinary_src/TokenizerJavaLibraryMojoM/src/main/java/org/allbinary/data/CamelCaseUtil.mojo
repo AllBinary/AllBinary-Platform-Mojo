@@ -52,7 +52,7 @@ def CamelCaseUtil__m_getAsCamelCase_2__pSO(mut j: JS, var this: Int64, var p_str
     var l_tokenizer: Int64 = Tokenizer__new_1(j, jgetf_UNDERSCORE(j, CamelCaseUtil__uget_commonSeps(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_getTokensFromString_2__hSO(j, l_tokenizer, l_string, l_list)
+    _ = jm_getTokensFromString_2__hSO__xString_BasicArrayList(j, l_tokenizer, l_string, l_list)
     if (j.jexc != 0):
         return 0
     var l_size: Int64 = jm_size_0(j, l_list)
@@ -61,11 +61,11 @@ def CamelCaseUtil__m_getAsCamelCase_2__pSO(mut j: JS, var this: Int64, var p_str
     var l_word: Int64 = 0
     if True:
         var l_i: Int64 = 0
-        var jfirst_N68086: Bool = True
+        var jfirst_N69269: Bool = True
         while True:
-            if (not jfirst_N68086):
+            if (not jfirst_N69269):
                 l_i = ji(j, (l_i + 1))
-            jfirst_N68086 = False
+            jfirst_N69269 = False
             if (not (l_i < l_size)):
                 break
             l_word = jm_get_1__hI(j, l_list, l_i)

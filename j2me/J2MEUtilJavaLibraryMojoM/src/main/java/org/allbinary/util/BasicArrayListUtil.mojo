@@ -45,7 +45,7 @@ def BasicArrayListUtil__s_getInstance_0(mut j: JS) -> Int64:
     return BasicArrayListUtil__sget_instance(j)
 def BasicArrayListUtil__m_getRandom_1__pO(mut j: JS, var this: Int64, var p_list: Int64) -> Int64:
     var l_list: Int64 = p_list
-    var l_i_random: Int64 = jm_getRandomIndex_1__hO(j, this, l_list)
+    var l_i_random: Int64 = jm_getRandomIndex_1__hO__xBasicArrayList(j, this, l_list)
     if (j.jexc != 0):
         return 0
     return jr_aget(j, jgetf_objectArray(j, l_list), l_i_random)
@@ -76,7 +76,7 @@ def BasicArrayListUtil__m_reverse_1__pO(mut j: JS, var this: Int64, var p_list: 
             _ = jm_addAt_2__hIU(j, l_list, l_index, jm_removeAt_1__hI(j, l_list, l_secondSwapIndex))
             if (j.jexc != 0):
                 break
-            _ = jm_addAt_2__hIO(j, l_list, ji(j, (l_secondSwapIndex + 1)), l_temp)
+            _ = jm_addAt_2__hIO__xint_Any(j, l_list, ji(j, (l_secondSwapIndex + 1)), l_temp)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -156,7 +156,7 @@ def BasicArrayListUtil__s_main_1__pA(mut j: JS, var p_args: Int64) -> Int64:
     _ = jm_add_1__hS(j, l_list, jgetf_NINE(j, l_commonPhoneStrings))
     if (j.jexc != 0):
         return 0
-    _ = jm_reverse_1__hO(j, BasicArrayListUtil__s_getInstance_0(j), l_list)
+    _ = jm_reverse_1__hO__xBasicArrayList(j, BasicArrayListUtil__s_getInstance_0(j), l_list)
     if (j.jexc != 0):
         return 0
     _ = jr_println(j, jm_toString_0(j, l_list))

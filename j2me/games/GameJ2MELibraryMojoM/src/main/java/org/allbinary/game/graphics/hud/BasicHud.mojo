@@ -58,7 +58,7 @@ def BasicHud__init_4(mut j: JS, var this: Int64, var p_location: Int64, var p_di
     _ = jm_onDisplayChangeEvent_1__hU(j, this, jgetf_displayChangeEvent(j, DisplayInfoSingleton__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     _ = BasicHud__uset_color(j, this, jm_intValue_0(j, l_basicColor))
@@ -203,7 +203,7 @@ def BasicHud__m_paintSSO_4__pOSSI(mut j: JS, var this: Int64, var p_graphics: In
     var l_string: Int64 = p_string
     var l_string2: Int64 = p_string2
     var l_offset: Int64 = p_offset
-    _ = jm_process_1__hO(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setBasicColorP_2__hOO(j, BasicHud__uget_basicSetColorUtil(j, this), l_graphics, jm_getBasicColorP_0(j, this))
@@ -222,7 +222,7 @@ def BasicHud__m_paintSSOO_5__pOSSII(mut j: JS, var this: Int64, var p_graphics: 
     var l_string2: Int64 = p_string2
     var l_offset: Int64 = p_offset
     var l_offset2: Int64 = p_offset2
-    _ = jm_process_1__hO(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setColor_1__hI(j, l_graphics, jm_getColor_0(j, this))
@@ -245,7 +245,7 @@ def BasicHud__m_paintDXY_9__pOAIIAIIII(mut j: JS, var this: Int64, var p_graphic
     var l_len2: Int64 = p_len2
     var l_xOffset: Int64 = p_xOffset
     var l_xOffset2: Int64 = p_xOffset2
-    _ = jm_process_1__hO(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setBasicColorP_2__hOO(j, BasicHud__uget_basicSetColorUtil(j, this), l_graphics, jm_getBasicColorP_0(j, this))
@@ -270,7 +270,7 @@ def BasicHud__m_paintDX_8__pOAIIAIII(mut j: JS, var this: Int64, var p_graphics:
     var l_offset2: Int64 = p_offset2
     var l_len2: Int64 = p_len2
     var l_xOffset: Int64 = p_xOffset
-    _ = jm_process_1__hO(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setBasicColorP_2__hOO(j, BasicHud__uget_basicSetColorUtil(j, this), l_graphics, jm_getBasicColorP_0(j, this))
@@ -291,7 +291,7 @@ def BasicHud__m_paintOffsetAndLength_4__pOAII(mut j: JS, var this: Int64, var p_
     var l_charArray: Int64 = p_charArray
     var l_offset: Int64 = p_offset
     var l_len: Int64 = p_len
-    _ = jm_process_1__hO(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setBasicColorP_2__hOO(j, BasicHud__uget_basicSetColorUtil(j, this), l_graphics, jm_getBasicColorP_0(j, this))
@@ -307,7 +307,7 @@ def BasicHud__m_paintOffsetAndLength_4__pOAII(mut j: JS, var this: Int64, var p_
 def BasicHud__m_paintString_2__pOS(mut j: JS, var this: Int64, var p_graphics: Int64, var p_string: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     var l_string: Int64 = p_string
-    _ = jm_process_1__hO(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, BasicHud__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setBasicColorP_2__hOO(j, BasicHud__uget_basicSetColorUtil(j, this), l_graphics, jm_getBasicColorP_0(j, this))

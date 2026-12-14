@@ -22,7 +22,7 @@ def VectorAnimationInterfaceFactory__init_3(mut j: JS, var this: Int64, var p_cu
         return 0
     _ = VectorAnimationInterfaceFactory__initFields(j, this)
     _ = VectorAnimationInterfaceFactory__uset_currentPoints(j, this, l_currentPoints)
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     _ = VectorAnimationInterfaceFactory__uset_animationBehaviorFactory(j, this, l_animationBehaviorFactory)

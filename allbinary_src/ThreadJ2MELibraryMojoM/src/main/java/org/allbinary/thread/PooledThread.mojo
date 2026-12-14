@@ -51,7 +51,7 @@ def PooledThread__m_run_0(mut j: JS, var this: Int64) -> Int64:
             if (j.jexc != 0):
                 break
             _ = jsetf_runningTask(j, PooledThread__uget_threadPool(j, this), 1)
-            _ = jm_startTask_1__hO(j, PooledThread__uget_threadPool(j, this), l_task2)
+            _ = jm_startTask_1__hO__xRunnable(j, PooledThread__uget_threadPool(j, this), l_task2)
             if (j.jexc != 0):
                 break
             break
@@ -73,7 +73,7 @@ def PooledThread__m_run_0(mut j: JS, var this: Int64) -> Int64:
             _ = jm_run_0(j, l_task2)
             if (j.jexc != 0):
                 break
-            _ = jm_completedTask_1__hO(j, PooledThread__uget_threadPool(j, this), l_task2)
+            _ = jm_completedTask_1__hO__xRunnable(j, PooledThread__uget_threadPool(j, this), l_task2)
             if (j.jexc != 0):
                 break
             _ = jsetf_runningTask(j, PooledThread__uget_threadPool(j, this), 0)
@@ -84,7 +84,7 @@ def PooledThread__m_run_0(mut j: JS, var this: Int64) -> Int64:
             var l_logUtil_d1: Int64 = LogUtil__s_getInstance_0(j)
             if (j.jexc != 0):
                 break
-            _ = jm_put_4__hSOSU(j, l_logUtil_d1, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_EXCEPTION_LABEL(j, PooledThread__uget_commonStrings(j, this))), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_task2))), this, jgetf_RUN(j, PooledThread__uget_commonStrings(j, this)), l_e)
+            _ = jm_put_4__hSOSU(j, l_logUtil_d1, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_EXCEPTION_LABEL(j, PooledThread__uget_commonStrings(j, this))), jm_toString_1__hO__xRunnable(j, StringUtil__s_getInstance_0(j), l_task2))), this, jgetf_RUN(j, PooledThread__uget_commonStrings(j, this)), l_e)
             if (j.jexc != 0):
                 break
         if (j.jexc != 0):

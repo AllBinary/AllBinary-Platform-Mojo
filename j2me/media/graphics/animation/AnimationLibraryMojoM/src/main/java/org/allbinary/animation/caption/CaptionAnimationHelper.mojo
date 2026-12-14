@@ -55,7 +55,7 @@ def CaptionAnimationHelper__m_tick_0(mut j: JS, var this: Int64) -> Int64:
 def CaptionAnimationHelper__m_update_2__pSO(mut j: JS, var this: Int64, var p_message: Int64, var p_basicColor: Int64) -> Int64:
     var l_message: Int64 = p_message
     var l_basicColor: Int64 = p_basicColor
-    _ = jm_setBasicColorP_1__hO(j, CaptionAnimationHelper__uget_textAnimation(j, this), l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, CaptionAnimationHelper__uget_textAnimation(j, this), l_basicColor)
     if (j.jexc != 0):
         return 0
     _ = jm_setText_1__hS(j, CaptionAnimationHelper__uget_textAnimation(j, this), l_message)
@@ -70,7 +70,7 @@ def CaptionAnimationHelper__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = jm_paintXY_3__hOII(j, CaptionAnimationHelper__uget_animation(j, this), l_graphics, l_x, l_y)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, CaptionAnimationHelper__uget_animation(j, this), l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     return 0

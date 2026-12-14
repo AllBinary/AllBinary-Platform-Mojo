@@ -25,7 +25,7 @@ def DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(mut j: JS, var th
     var l_hashtable: Int64 = p_hashtable
     var l_ownerLayerInterface: Int64 = p_ownerLayerInterface
     var l_gameInput: Int64 = p_gameInput
-    var l_visitorCanBeNull: Int64 = jm_get_1__hO(j, l_hashtable, BasicAI__sget_AI_VISITOR(j))
+    var l_visitorCanBeNull: Int64 = jm_get_1__hO__xAny(j, l_hashtable, BasicAI__sget_AI_VISITOR(j))
     if (j.jexc != 0):
         return 0
     if (l_visitorCanBeNull == 0):
@@ -38,7 +38,7 @@ def DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(mut j: JS, var th
     _ = jm_put_2__hUU(j, l_hashtable2, BasicAI__sget_AI_VISITOR(j), LastKeyAIVisitorFactory__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
-    var l_artificialIntelligenceInterface: Int64 = jm_getInstance_3__hOOO(j, BasicRandomAIFactory__new_0(j), l_hashtable2, l_ownerLayerInterface, l_gameInput)
+    var l_artificialIntelligenceInterface: Int64 = jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput(j, BasicRandomAIFactory__new_0(j), l_hashtable2, l_ownerLayerInterface, l_gameInput)
     if (j.jexc != 0):
         return 0
     return DiveAndDirectionalTrackingAI__new_4(j, l_ownerLayerInterface, l_artificialIntelligenceInterface, l_gameInput, l_visitorCanBeNull)

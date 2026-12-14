@@ -54,13 +54,13 @@ def BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(mut j: JS, var t
     return 0
 def BaseChangedGameFeatureListener__m_add_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
-    _ = jm_add_1__hO(j, BaseChangedGameFeatureListener__uget_list(j, this), l_gameFeature)
+    _ = jm_add_1__hO__xFeature(j, BaseChangedGameFeatureListener__uget_list(j, this), l_gameFeature)
     if (j.jexc != 0):
         return 0
     return 0
 def BaseChangedGameFeatureListener__m_remove_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
-    _ = jm_remove_1__hO(j, BaseChangedGameFeatureListener__uget_list(j, this), l_gameFeature)
+    _ = jm_remove_1__hO__xFeature(j, BaseChangedGameFeatureListener__uget_list(j, this), l_gameFeature)
     if (j.jexc != 0):
         return 0
     return 0
@@ -74,7 +74,7 @@ def BaseChangedGameFeatureListener__m_setChanged_1__pZ(mut j: JS, var this: Int6
     return 0
 def BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
-    var l_isChanged: Int64 = jm_contains_1__hO(j, BaseChangedGameFeatureListener__uget_list(j, this), l_gameFeature)
+    var l_isChanged: Int64 = jm_contains_1__hO__xFeature(j, BaseChangedGameFeatureListener__uget_list(j, this), l_gameFeature)
     if (j.jexc != 0):
         return 0
     var l_stringBuffer: Int64 = StringMaker__new_0(j)
@@ -83,13 +83,13 @@ def BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(mut j: JS, var this
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, "GameFeature: "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_gameFeature))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xFeature(j, StringUtil__s_getInstance_0(j), l_gameFeature))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " isFeature: "))
     if (j.jexc != 0):
         return 0
-    _ = jm_appendboolean_1__hZ(j, l_stringBuffer, jm_isFeature_1__hO(j, Features__s_getInstance_0(j), l_gameFeature))
+    _ = jm_appendboolean_1__hZ(j, l_stringBuffer, jm_isFeature_1__hO__xFeature(j, Features__s_getInstance_0(j), l_gameFeature))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " isChanged: "))

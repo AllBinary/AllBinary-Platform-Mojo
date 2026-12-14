@@ -59,7 +59,7 @@ def LogUtil__m_putL_1__pO(mut j: JS, var this: Int64, var p_log: Int64) -> Int64
     var l_functionName: Int64 = jm_getFunctionName_0(j, l_log)
     if (j.jexc != 0):
         return 0
-    _ = jm_put_4__hSOSO(j, this, l_specialMessage, l_anyType, l_functionName, l_exception)
+    _ = jm_put_4__hSOSO__xString_Any_String_Any(j, this, l_specialMessage, l_anyType, l_functionName, l_exception)
     if (j.jexc != 0):
         return 0
     return 0
@@ -85,7 +85,7 @@ def LogUtil__m_put_4__pSOSO(mut j: JS, var this: Int64, var p_specialMessage: In
         l_className = jr_newString1(j, jr_classNameOf(j, l_anyType))
         if (j.jexc != 0):
             return 0
-    var l_message: Int64 = jm_get_4__hSSSO(j, LogUtil__uget_logFormatUtil(j, this), l_className, l_functionName, l_specialMessage, l_exception)
+    var l_message: Int64 = jm_get_4__hSSSO__xString_String_String_Any(j, LogUtil__uget_logFormatUtil(j, this), l_className, l_functionName, l_specialMessage, l_exception)
     if (j.jexc != 0):
         return 0
     _ = jr_print(j, LogUtil__uget_LOG_SUCCESS(j, this))

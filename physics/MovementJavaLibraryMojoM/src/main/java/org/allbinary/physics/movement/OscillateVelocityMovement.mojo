@@ -30,7 +30,7 @@ def OscillateVelocityMovement__new_3(mut j: JS, var p_speedBasicDecimal: Int64, 
     return this
 def OscillateVelocityMovement__m_process_1__pO(mut j: JS, var this: Int64, var p_layer: Int64) -> Int64:
     var l_layer: Int64 = p_layer
-    _ = BasicConstantVelocityMovement__m_process_1__hO(j, this, l_layer)
+    _ = BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(j, this, l_layer)
     if (j.jexc != 0):
         return 0
     if (OscillateVelocityMovement__uget_oscillate(j, this) < OscillateVelocityMovement__uget_oscillateMin(j, this)):

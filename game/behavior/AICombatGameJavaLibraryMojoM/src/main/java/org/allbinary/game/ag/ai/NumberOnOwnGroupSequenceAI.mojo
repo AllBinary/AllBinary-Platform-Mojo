@@ -37,14 +37,14 @@ def NumberOnOwnGroupSequenceAI__m_processAI_1__pO(mut j: JS, var this: Int64, va
     if (j.jexc != 0):
         return 0
     if (jr_alen(j, NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(j, this)) > l_index):
-        var l_size: Int64 = jm_getGroupSizeFromInterface_1__hO(j, GroupLayerManagerListener__s_getInstance_0(j), l_layerInterface)
+        var l_size: Int64 = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(j, GroupLayerManagerListener__s_getInstance_0(j), l_layerInterface)
         if (j.jexc != 0):
             return 0
         if (jm_intValue_0(j, jr_aget(j, NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(j, this), l_index)) > l_size):
             _ = jm_next_0(j, this)
             if (j.jexc != 0):
                 return 0
-    _ = SequenceAI__m_processAI_1__hO(j, this, l_allBinaryLayerManager)
+    _ = SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(j, this, l_allBinaryLayerManager)
     if (j.jexc != 0):
         return 0
     return 0

@@ -70,21 +70,21 @@ def RecordStoreHighScores__s_getInstance_6__pOOSSSO(mut j: JS, var p_abeClientIn
     var l_heading: Int64 = p_heading
     var l_columnTwoHeading: Int64 = p_columnTwoHeading
     var l_recordComparatorInterface: Int64 = p_recordComparatorInterface
-    var l_highScoresCanBeNull: Int64 = jm_get_1__hO(j, RecordStoreHighScores__sget_hashTable(j), l_highScoreName)
+    var l_highScoresCanBeNull: Int64 = jm_get_1__hO__xAny(j, RecordStoreHighScores__sget_hashTable(j), l_highScoreName)
     if (j.jexc != 0):
         return 0
     if (l_highScoresCanBeNull == 0):
         var l_highScores: Int64 = RecordStoreHighScores__new_6(j, l_abeClientInformation, l_gameInfo, l_highScoreName, l_heading, l_columnTwoHeading, l_recordComparatorInterface)
         if (j.jexc != 0):
             return 0
-        _ = jm_put_2__hSO(j, RecordStoreHighScores__sget_hashTable(j), jm_getName_0(j, l_highScores), l_highScores)
+        _ = jm_put_2__hSO__xString_HighScores(j, RecordStoreHighScores__sget_hashTable(j), jm_getName_0(j, l_highScores), l_highScores)
         if (j.jexc != 0):
             return 0
         return l_highScores
     return l_highScoresCanBeNull
 def RecordStoreHighScores__m_getRecordId_1__pO(mut j: JS, var this: Int64, var p_abeClientInformation: Int64) -> Int64:
     var l_abeClientInformation: Int64 = p_abeClientInformation
-    return jm_getRecordId_2__hOS(j, RecordStoreHighScores__uget_platformRecordIdUtil(j, this), l_abeClientInformation, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_UNDERSCORE(j, CommonSeps__s_getInstance_0(j))), jm_getName_0(j, this)), RecordStoreHighScores__uget_RECORD_ID(j, this))))
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(j, RecordStoreHighScores__uget_platformRecordIdUtil(j, this), l_abeClientInformation, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_UNDERSCORE(j, CommonSeps__s_getInstance_0(j))), jm_getName_0(j, this)), RecordStoreHighScores__uget_RECORD_ID(j, this))))
 def RecordStoreHighScores__m_addHighScore_1__pO(mut j: JS, var this: Int64, var p_newHighScore: Int64) -> Int64:
     var l_newHighScore: Int64 = p_newHighScore
     var l_recordStore: Int64 = NullRecordStore__sget_NULL_RECORD_STORE(j)
@@ -131,7 +131,7 @@ def RecordStoreHighScores__m_addHighScore_1__pO(mut j: JS, var this: Int64, var 
         if (j.jexc != 0):
             return 0
     if True:
-        var jsave_N74206: Int64 = j.jexc
+        var jsave_N74249: Int64 = j.jexc
         j.jexc = 0
         while True:
             if (l_recordStore != 0):
@@ -151,7 +151,7 @@ def RecordStoreHighScores__m_addHighScore_1__pO(mut j: JS, var this: Int64, var 
         if (j.jexc != 0):
             return 0
         if (j.jexc == 0):
-            j.jexc = jsave_N74206
+            j.jexc = jsave_N74249
     if (j.jexc != 0):
         return 0
     return 0
@@ -175,7 +175,7 @@ def RecordStoreHighScores__m_removeLowestHighScore_0(mut j: JS, var this: Int64)
             var l_id: Int64 = jm_nextRecordId_0(j, l_recordEnum)
             if (j.jexc != 0):
                 break
-            l_recordAsBytes = jm_getRecord_2__hOI(j, RecordStoreHighScores__uget_tsUtil(j, this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(j, RecordStoreHighScores__uget_tsUtil(j, this), l_recordStore, l_id)
             if (j.jexc != 0):
                 break
             if (l_recordAsBytes != 0):
@@ -219,7 +219,7 @@ def RecordStoreHighScores__m_removeLowestHighScore_0(mut j: JS, var this: Int64)
         if (j.jexc != 0):
             return 0
     if True:
-        var jsave_N75288: Int64 = j.jexc
+        var jsave_N75331: Int64 = j.jexc
         j.jexc = 0
         while True:
             if (l_recordStore != 0):
@@ -239,7 +239,7 @@ def RecordStoreHighScores__m_removeLowestHighScore_0(mut j: JS, var this: Int64)
         if (j.jexc != 0):
             return 0
         if (j.jexc == 0):
-            j.jexc = jsave_N75288
+            j.jexc = jsave_N75331
     if (j.jexc != 0):
         return 0
     return 0
@@ -249,7 +249,7 @@ def RecordStoreHighScores__m_load_0(mut j: JS, var this: Int64) -> Int64:
         l_recordStore = RecordStore__s_openRecordStore_2__hOZ(j, jm_getRecordId_1__hO(j, this, RecordStoreHighScores__uget_abeClientInformation(j, this)), 1)
         if (j.jexc != 0):
             break
-        _ = jm_setList_1__hO(j, this, BasicArrayListD__new_0(j))
+        _ = jm_setList_1__hO__xBasicArrayListD(j, this, BasicArrayListD__new_0(j))
         if (j.jexc != 0):
             break
         var l_recordEnum: Int64 = jm_enumerateRecords_3__hUUZ(j, l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(j), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(j), 1)
@@ -262,7 +262,7 @@ def RecordStoreHighScores__m_load_0(mut j: JS, var this: Int64) -> Int64:
             var l_id: Int64 = jm_nextRecordId_0(j, l_recordEnum)
             if (j.jexc != 0):
                 break
-            l_recordAsBytes = jm_getRecord_2__hOI(j, RecordStoreHighScores__uget_tsUtil(j, this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(j, RecordStoreHighScores__uget_tsUtil(j, this), l_recordStore, l_id)
             if (j.jexc != 0):
                 break
             if (l_recordAsBytes != 0):
@@ -291,11 +291,11 @@ def RecordStoreHighScores__m_load_0(mut j: JS, var this: Int64) -> Int64:
                     var l_lastIndex: Int64 = l_size
                     if True:
                         var l_index: Int64 = 0
-                        var jfirst_N77882: Bool = True
+                        var jfirst_N77925: Bool = True
                         while True:
-                            if (not jfirst_N77882):
+                            if (not jfirst_N77925):
                                 l_index = ji(j, (l_index + 1))
-                            jfirst_N77882 = False
+                            jfirst_N77925 = False
                             if (not (l_index < l_size)):
                                 break
                             var l_highScore: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -306,7 +306,7 @@ def RecordStoreHighScores__m_load_0(mut j: JS, var this: Int64) -> Int64:
                                 break
                     if (j.jexc != 0):
                         break
-                    _ = jm_addAt_2__hIO(j, l_list, l_lastIndex, l_newHighScore)
+                    _ = jm_addAt_2__hIO__xint_HighScore(j, l_list, l_lastIndex, l_newHighScore)
                     if (j.jexc != 0):
                         break
                     break
@@ -349,7 +349,7 @@ def RecordStoreHighScores__m_load_0(mut j: JS, var this: Int64) -> Int64:
         if (j.jexc != 0):
             return 0
     if True:
-        var jsave_N76851: Int64 = j.jexc
+        var jsave_N76894: Int64 = j.jexc
         j.jexc = 0
         while True:
             if (l_recordStore != 0):
@@ -369,7 +369,7 @@ def RecordStoreHighScores__m_load_0(mut j: JS, var this: Int64) -> Int64:
         if (j.jexc != 0):
             return 0
         if (j.jexc == 0):
-            j.jexc = jsave_N76851
+            j.jexc = jsave_N76894
     if (j.jexc != 0):
         return 0
     return 0
@@ -399,11 +399,11 @@ def RecordStoreHighScores__m_isBestScore_1__pO(mut j: JS, var this: Int64, var p
                 break
             if True:
                 var l_index: Int64 = 0
-                var jfirst_N79105: Bool = True
+                var jfirst_N79148: Bool = True
                 while True:
-                    if (not jfirst_N79105):
+                    if (not jfirst_N79148):
                         l_index = ji(j, (l_index + 1))
-                    jfirst_N79105 = False
+                    jfirst_N79148 = False
                     if (not (l_index < l_size)):
                         break
                     var l_highScore: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -447,11 +447,11 @@ def RecordStoreHighScores__m_toString_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N79856: Bool = True
+        var jfirst_N79899: Bool = True
         while True:
-            if (not jfirst_N79856):
+            if (not jfirst_N79899):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N79856 = False
+            jfirst_N79899 = False
             if (not (l_index < l_size)):
                 break
             var l_highScore: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)

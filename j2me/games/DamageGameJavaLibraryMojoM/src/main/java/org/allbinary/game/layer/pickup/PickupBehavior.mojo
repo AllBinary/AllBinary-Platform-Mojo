@@ -80,19 +80,19 @@ def PickupBehavior__m_doPickupLayer_1__pO(mut j: JS, var this: Int64, var p_pick
         if (j.jexc != 0):
             break
         if ((((l_pickedUpLayerType == jgetf_BEAM(j, l_pickedUpLayerTypeFactory)) or (l_pickedUpLayerType == jgetf_MINE(j, l_pickedUpLayerTypeFactory))) or (l_pickedUpLayerType == jgetf_PROJECTILE(j, l_pickedUpLayerTypeFactory))) or (l_pickedUpLayerType == jgetf_ENHANCEMENT(j, l_pickedUpLayerTypeFactory))):
-            _ = jm_add_1__hO(j, this, l_pickedUpLayerInterfaceFactoryInterface)
+            _ = jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(j, this, l_pickedUpLayerInterfaceFactoryInterface)
             if (j.jexc != 0):
                 break
         elif (jm_getPickedUpLayerType_0(j, l_pickedUpLayerInterfaceFactoryInterface) == jgetf_PART(j, l_pickedUpLayerTypeFactory)):
             var l_collidableDestroyableDamageableLayer: Int64 = PickupBehavior__uget_ownerLayerInterface(j, this)
-            _ = jm_addPart_1__hO(j, l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
+            _ = jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(j, l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
             if (j.jexc != 0):
                 break
         elif (l_pickedUpLayerType == jgetf_NONE(j, l_pickedUpLayerTypeFactory)):
             pass
         else:
             var l_pickupProcessorInterface: Int64 = l_pickedUpLayerInterfaceFactoryInterface
-            _ = jm_doPickup_1__hO(j, this, l_pickupProcessorInterface)
+            _ = jm_doPickup_1__hO__xPickupProcessorInterface(j, this, l_pickupProcessorInterface)
             if (j.jexc != 0):
                 break
         _ = jm_setPickedUp_0(j, l_pickupLayerInterface)
@@ -116,7 +116,7 @@ def PickupBehavior__m_add_1__pO(mut j: JS, var this: Int64, var p_countedPickedU
     var l_partIndex: Int64 = ji(j, (jm_getId_0(j, l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_addAt_2__hOI(j, this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
+    _ = jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(j, this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
     if (j.jexc != 0):
         return 0
     return 0
@@ -142,11 +142,11 @@ def PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(mut j:
     var l_countedPickedUpLayerInterfaceFactory: Int64 = 0
     if True:
         var l_index: Int64 = PickupBehavior__uget_countedIndex(j, this)
-        var jfirst_N74677: Bool = True
+        var jfirst_N74692: Bool = True
         while True:
-            if (not jfirst_N74677):
+            if (not jfirst_N74692):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N74677 = False
+            jfirst_N74692 = False
             if (not (l_index < l_size)):
                 break
             l_nextCountedLayerInterfaceFactory = jr_aget(j, jm_getPartInterfaceArray_0(j, l_collidableDestroyableDamageableLayer), l_index)
@@ -157,9 +157,9 @@ def PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(mut j:
                 break
             if True:
                 var l_index2: Int64 = jr_alen(j, l_pickedUpLayerTypeArray)
-                var jfirst_N74775: Bool = True
+                var jfirst_N74790: Bool = True
                 while True:
-                    jfirst_N74775 = False
+                    jfirst_N74790 = False
                     if (not (jr_predec(l_index2) >= 0)):
                         break
                     if (jm_getPickedUpLayerType_0(j, l_countedPickedUpLayerInterfaceFactory) == jr_aget(j, l_pickedUpLayerTypeArray, l_index2)):
@@ -181,11 +181,11 @@ def PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(mut j: JS, va
     var l_nextCountedLayerInterfaceFactory: Int64 = 0
     if True:
         var l_index: Int64 = PickupBehavior__uget_countedIndex(j, this)
-        var jfirst_N75310: Bool = True
+        var jfirst_N75325: Bool = True
         while True:
-            if (not jfirst_N75310):
+            if (not jfirst_N75325):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N75310 = False
+            jfirst_N75325 = False
             if (not (l_index < l_size)):
                 break
             l_nextCountedLayerInterfaceFactory = jr_aget(j, jm_getPartInterfaceArray_0(j, l_collidableDestroyableDamageableLayer), l_index)

@@ -52,7 +52,7 @@ def TouchButton__new_6(mut j: JS, var p_touchButtonInput: Int64, var p_animation
     return this
 def TouchButton__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paintXY_3__hOII(j, TouchButton__uget_animationInterface(j, this), l_graphics, TouchButton__uget_animationX(j, this), TouchButton__uget_animationY(j, this))
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, TouchButton__uget_animationInterface(j, this), l_graphics, TouchButton__uget_animationX(j, this), TouchButton__uget_animationY(j, this))
     if (j.jexc != 0):
         return 0
     return 0

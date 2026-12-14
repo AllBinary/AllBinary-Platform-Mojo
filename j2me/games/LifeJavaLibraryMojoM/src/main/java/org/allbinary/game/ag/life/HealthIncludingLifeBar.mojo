@@ -53,13 +53,13 @@ def HealthIncludingLifeBar__m_onHealthChange_0(mut j: JS, var this: Int64) -> In
     return 0
 def HealthIncludingLifeBar__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paintXY_3__hOII(j, HealthIncludingLifeBar__uget_animationInterface(j, this), l_graphics, 0, 0)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, HealthIncludingLifeBar__uget_animationInterface(j, this), l_graphics, 0, 0)
     if (j.jexc != 0):
         return 0
     return 0
 def HealthIncludingLifeBar__m_paintThreed_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paintThreedXYZ_4__hOIII(j, HealthIncludingLifeBar__uget_animationInterface(j, this), l_graphics, 0, 0, 0)
+    _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, HealthIncludingLifeBar__uget_animationInterface(j, this), l_graphics, 0, 0, 0)
     if (j.jexc != 0):
         return 0
     return 0

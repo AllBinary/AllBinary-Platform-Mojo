@@ -53,7 +53,7 @@ def PreLogUtil__s_putOE_4__pSOSO(mut j: JS, var p_specialMessage: Int64, var p_a
         l_className = jr_newString1(j, jr_classNameOf(j, l_anyType))
         if (j.jexc != 0):
             return 0
-    var l_message: Int64 = jm_get_4__hSSSO(j, LogFormatUtil__s_getInstance_0(j), l_className, l_functionName, l_specialMessage, l_exception)
+    var l_message: Int64 = jm_get_4__hSSSO__xString_String_String_Any(j, LogFormatUtil__s_getInstance_0(j), l_className, l_functionName, l_specialMessage, l_exception)
     if (j.jexc != 0):
         return 0
     _ = jr_print(j, PreLogUtil__sget_LOG_SUCCESS(j))
@@ -78,7 +78,7 @@ def PreLogUtil__s_putSE_4__pSSSO(mut j: JS, var p_specialMessage: Int64, var p_c
     var l_className: Int64 = p_className
     var l_functionName: Int64 = p_functionName
     var l_exception: Int64 = p_exception
-    var l_message: Int64 = jm_get_4__hSSSO(j, LogFormatUtil__s_getInstance_0(j), l_className, l_functionName, l_specialMessage, l_exception)
+    var l_message: Int64 = jm_get_4__hSSSO__xString_String_String_Any(j, LogFormatUtil__s_getInstance_0(j), l_className, l_functionName, l_specialMessage, l_exception)
     if (j.jexc != 0):
         return 0
     _ = jr_print(j, PreLogUtil__sget_LOG_SUCCESS(j))

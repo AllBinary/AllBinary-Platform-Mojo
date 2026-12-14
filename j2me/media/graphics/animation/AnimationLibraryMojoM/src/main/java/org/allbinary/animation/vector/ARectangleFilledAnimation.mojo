@@ -29,7 +29,7 @@ def ARectangleFilledAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var
     var l_graphics: Int64 = p_graphics
     var l_unusedX: Int64 = p_unusedX
     var l_unusedY: Int64 = p_unusedY
-    _ = RectangleFilledAnimation__m_paintXY_3__hOII(j, this, l_graphics, ARectangleFilledAnimation__uget_x(j, this), ARectangleFilledAnimation__uget_y(j, this))
+    _ = RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, ARectangleFilledAnimation__uget_x(j, this), ARectangleFilledAnimation__uget_y(j, this))
     if (j.jexc != 0):
         return 0
     return 0

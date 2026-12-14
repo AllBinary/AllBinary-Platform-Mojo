@@ -39,14 +39,14 @@ def OpenGLESDeviceImageTranslate__m_translate_4__pOODD(mut j: JS, var this: Int6
     var l_openGLESImage: Int64 = p_openGLESImage
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = jm_translate_3__hODD(j, jgetf_imageProcessor(j, l_openGLESImage), l_gl, jd2f(j, jd(j, (jf(j, OpenGLESDeviceImageTranslate__uget_translateX(j, this)) + jf(j, (jd2f(j, jd(j, (jf(j, jgetf_scaleX(j, jgetf_openGLESImageProperties(j, l_openGLESImage))) * jf(j, l_x))))))))), jd2f(j, jd(j, (jf(j, OpenGLESDeviceImageTranslate__uget_translateY(j, this)) + jf(j, (jd2f(j, jd(j, (jf(j, jgetf_scaleY(j, jgetf_openGLESImageProperties(j, l_openGLESImage))) * jf(j, l_y))))))))))
+    _ = jm_translate_3__hODD__xGL10_float_float(j, jgetf_imageProcessor(j, l_openGLESImage), l_gl, jd2f(j, jd(j, (jf(j, OpenGLESDeviceImageTranslate__uget_translateX(j, this)) + jf(j, (jd2f(j, jd(j, (jf(j, jgetf_scaleX(j, jgetf_openGLESImageProperties(j, l_openGLESImage))) * jf(j, l_x))))))))), jd2f(j, jd(j, (jf(j, OpenGLESDeviceImageTranslate__uget_translateY(j, this)) + jf(j, (jd2f(j, jd(j, (jf(j, jgetf_scaleY(j, jgetf_openGLESImageProperties(j, l_openGLESImage))) * jf(j, l_y))))))))))
     if (j.jexc != 0):
         return 0
     return 0
 def OpenGLESDeviceImageTranslate__m_translate2_2__pOO(mut j: JS, var this: Int64, var p_gl: Int64, var p_openGLESImage: Int64) -> Int64:
     var l_gl: Int64 = p_gl
     var l_openGLESImage: Int64 = p_openGLESImage
-    _ = jm_translate_3__hODD(j, jgetf_imageProcessor(j, l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(j, this), OpenGLESDeviceImageTranslate__uget_translateY2(j, this))
+    _ = jm_translate_3__hODD__xGL10_float_float(j, jgetf_imageProcessor(j, l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(j, this), OpenGLESDeviceImageTranslate__uget_translateY2(j, this))
     if (j.jexc != 0):
         return 0
     return 0

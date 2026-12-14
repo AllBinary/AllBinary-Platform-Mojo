@@ -34,7 +34,7 @@ def InputPersistance__m_loadAll_1__pO(mut j: JS, var this: Int64, var p_abeClien
     var l_abeClientInformation: Int64 = p_abeClientInformation
     var l_recordStore: Int64 = NullRecordStore__sget_NULL_RECORD_STORE(j)
     while True:
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(j, jm_getRecordId_1__hO(j, this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(j, jm_getRecordId_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation), 1)
         if (j.jexc != 0):
             break
         var l_recordEnum: Int64 = jm_enumerateRecords_3__hUUZ(j, l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(j), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(j), 1)
@@ -73,7 +73,7 @@ def InputPersistance__m_loadAll_1__pO(mut j: JS, var this: Int64, var p_abeClien
             _ = jm_putF_3__hSOS(j, InputPersistance__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, l_stringBuffer, jgetf_LOADING_ID(j, InputPersistance__uget_persistanceStrings(j, this))), l_id)), this, jgetf_LOAD_ALL(j, InputPersistance__uget_persistanceStrings(j, this)))
             if (j.jexc != 0):
                 break
-            l_recordAsBytes = jm_getRecord_2__hOI(j, InputPersistance__uget_tsUtil(j, this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(j, InputPersistance__uget_tsUtil(j, this), l_recordStore, l_id)
             if (j.jexc != 0):
                 break
             if (l_recordAsBytes != 0):
@@ -149,12 +149,12 @@ def InputPersistance__m_loadAll_1__pO(mut j: JS, var this: Int64, var p_abeClien
                                 break
                     else:
                         pass
-                    _ = jm_put_2__hOO(j, l_hashtable, l_input, l_gameActionInput)
+                    _ = jm_put_2__hOO__xInput_Input(j, l_hashtable, l_input, l_gameActionInput)
                     if (j.jexc != 0):
                         break
                 if (j.jexc != 0):
                     break
-                _ = jm_add_1__hO(j, InputPersistance__uget_valueList(j, this), l_hashtable)
+                _ = jm_add_1__hO__xABHashtable(j, InputPersistance__uget_valueList(j, this), l_hashtable)
                 if (j.jexc != 0):
                     break
                 _ = jm_add_1__hU(j, InputPersistance__uget_idList(j, this), jm_getAt_1__hI(j, l_smallIntegerSingletonFactory, l_id))
@@ -172,7 +172,7 @@ def InputPersistance__m_loadAll_1__pO(mut j: JS, var this: Int64, var p_abeClien
         if (j.jexc != 0):
             return 0
     if True:
-        var jsave_N72849: Int64 = j.jexc
+        var jsave_N72892: Int64 = j.jexc
         j.jexc = 0
         if (l_recordStore != 0):
             _ = PreLogUtil__s_put_3__hSOS(j, jgetf_CLOSING_RECORDSTORE(j, InputPersistance__uget_persistanceStrings(j, this)), this, jgetf_LOAD_ALL(j, InputPersistance__uget_persistanceStrings(j, this)))
@@ -182,7 +182,7 @@ def InputPersistance__m_loadAll_1__pO(mut j: JS, var this: Int64, var p_abeClien
             if (j.jexc != 0):
                 return 0
         if (j.jexc == 0):
-            j.jexc = jsave_N72849
+            j.jexc = jsave_N72892
     if (j.jexc != 0):
         return 0
     return 0
@@ -194,10 +194,10 @@ def InputPersistance__m_save_2__pOO(mut j: JS, var this: Int64, var p_abeClientI
         var l_stringBuffer: Int64 = StringMaker__new_0(j)
         if (j.jexc != 0):
             break
-        _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, l_stringBuffer, jgetf_SAVING(j, InputPersistance__uget_persistanceStrings(j, this))), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_hashtable))), this, jgetf_SAVE(j, InputPersistance__uget_commonStrings(j, this)))
+        _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, l_stringBuffer, jgetf_SAVING(j, InputPersistance__uget_persistanceStrings(j, this))), jm_toString_1__hO__xABHashtable(j, StringUtil__s_getInstance_0(j), l_hashtable))), this, jgetf_SAVE(j, InputPersistance__uget_commonStrings(j, this)))
         if (j.jexc != 0):
             break
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(j, jm_getRecordId_1__hO(j, this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(j, jm_getRecordId_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation), 1)
         if (j.jexc != 0):
             break
         var l_byteArrayOutputStream: Int64 = ByteArrayOutputStream__new_0(j)
@@ -216,32 +216,32 @@ def InputPersistance__m_save_2__pOO(mut j: JS, var this: Int64, var p_abeClientI
         var l_smallIntegerSingletonFactory: Int64 = SmallIntegerSingletonFactory__s_getInstance_0(j)
         if (j.jexc != 0):
             break
-        var l_inputObjectArray: Int64 = jm_getKeysAsArray_1__hO(j, InputPersistance__uget_hashtableUtil(j, this), l_hashtable)
+        var l_inputObjectArray: Int64 = jm_getKeysAsArray_1__hO__xABHashtable(j, InputPersistance__uget_hashtableUtil(j, this), l_hashtable)
         if (j.jexc != 0):
             break
         var l_size: Int64 = jr_alen(j, l_inputObjectArray)
         if True:
             var l_index: Int64 = 0
-            var jfirst_N76155: Bool = True
+            var jfirst_N76198: Bool = True
             while True:
-                if (not jfirst_N76155):
+                if (not jfirst_N76198):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N76155 = False
+                jfirst_N76198 = False
                 if (not (l_index < l_size)):
                     break
                 l_gameActionInput = jr_aget(j, l_inputObjectArray, l_index)
                 if (j.jexc != 0):
                     break
-                l_list = jm_get_1__hO(j, l_hashtable, jr_aget(j, l_inputObjectArray, l_index))
+                l_list = jm_get_1__hO__xAny(j, l_hashtable, jr_aget(j, l_inputObjectArray, l_index))
                 if (j.jexc != 0):
                     break
                 if True:
                     var l_index2: Int64 = 0
-                    var jfirst_N76292: Bool = True
+                    var jfirst_N76335: Bool = True
                     while True:
-                        if (not jfirst_N76292):
+                        if (not jfirst_N76335):
                             l_index2 = ji(j, (l_index2 + 1))
-                        jfirst_N76292 = False
+                        jfirst_N76335 = False
                         if (not (l_index2 < jm_size_0(j, l_list))):
                             break
                         var l_gameActionInputIdAsString: Int64 = jm_toString_0(j, jm_getAt_1__hI(j, l_smallIntegerSingletonFactory, jm_getId_0(j, l_gameActionInput)))
@@ -280,7 +280,7 @@ def InputPersistance__m_save_2__pOO(mut j: JS, var this: Int64, var p_abeClientI
         if (j.jexc != 0):
             return 0
     if True:
-        var jsave_N75367: Int64 = j.jexc
+        var jsave_N75410: Int64 = j.jexc
         j.jexc = 0
         if (l_recordStore != 0):
             _ = PreLogUtil__s_put_3__hSOS(j, jgetf_CLOSING_RECORDSTORE(j, InputPersistance__uget_persistanceStrings(j, this)), this, jgetf_SAVE(j, InputPersistance__uget_commonStrings(j, this)))
@@ -290,7 +290,7 @@ def InputPersistance__m_save_2__pOO(mut j: JS, var this: Int64, var p_abeClientI
             if (j.jexc != 0):
                 return 0
         if (j.jexc == 0):
-            j.jexc = jsave_N75367
+            j.jexc = jsave_N75410
     if (j.jexc != 0):
         return 0
     return 0

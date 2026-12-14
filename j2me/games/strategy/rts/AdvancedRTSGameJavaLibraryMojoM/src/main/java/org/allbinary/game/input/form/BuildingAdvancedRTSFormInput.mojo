@@ -36,7 +36,7 @@ def BuildingAdvancedRTSFormInput__new_2(mut j: JS, var p_groupInterface: Int64, 
     return this
 def BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, var p_allBinaryGameLayerManager: Int64) -> Int64:
     var l_allBinaryGameLayerManager: Int64 = p_allBinaryGameLayerManager
-    _ = BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(j, this, l_allBinaryGameLayerManager)
+    _ = BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, this, l_allBinaryGameLayerManager)
     if (j.jexc != 0):
         return 0
     var l_geographicMapCompositeInterface: Int64 = l_allBinaryGameLayerManager
@@ -72,12 +72,12 @@ def BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(mut j: JS, var th
             if (j.jexc != 0):
                 return 0
         return 0
-    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(j, this, l_rtsPlayerLayerInterface, l_layerInterface)
+    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(j, this, l_rtsPlayerLayerInterface, l_layerInterface)
 def BuildingAdvancedRTSFormInput__m_add_3__pOOO(mut j: JS, var this: Int64, var p_rtsPlayerLayerInterface: Int64, var p_layerManager: Int64, var p_layerInterface: Int64) -> Int64:
     var l_rtsPlayerLayerInterface: Int64 = p_rtsPlayerLayerInterface
     var l_layerManager: Int64 = p_layerManager
     var l_layerInterface: Int64 = p_layerInterface
-    _ = jm_setRtsLayer_1__hO(j, BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(j, this), l_layerInterface)
+    _ = jm_setRtsLayer_1__hO__xRTSLayer(j, BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(j, this), l_layerInterface)
     if (j.jexc != 0):
         return 0
     _ = jm_fireEvent_1__hO(j, BuildingEventHandler__s_getInstance_0(j), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(j, this))
@@ -87,7 +87,7 @@ def BuildingAdvancedRTSFormInput__m_add_3__pOOO(mut j: JS, var this: Int64, var 
         _ = jm_fireEvent_1__hO(j, LocalPlayerBuildingEventHandler__s_getInstance_0(j), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(j, this))
         if (j.jexc != 0):
             return 0
-    _ = BuildingRTSFormInput__m_add_3__hOOO(j, this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+    _ = BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(j, this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
     if (j.jexc != 0):
         return 0
     return 0

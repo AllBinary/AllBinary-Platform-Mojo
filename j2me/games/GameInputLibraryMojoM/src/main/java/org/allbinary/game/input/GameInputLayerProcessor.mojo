@@ -27,7 +27,7 @@ def GameInputLayerProcessor__m_processAt_3__pOOI(mut j: JS, var this: Int64, var
     var l_layerInterface: Int64 = p_layerInterface
     var l_index: Int64 = p_index
     var l_gameInputInterface: Int64 = l_layerInterface
-    _ = jm_processInput_1__hO(j, l_gameInputInterface, l_allBinaryLayerManager)
+    _ = jm_processInput_1__hO__xAllBinaryLayerManager(j, l_gameInputInterface, l_allBinaryLayerManager)
     if (j.jexc != 0):
         return 0
     return 0

@@ -25,7 +25,7 @@ def VectorRotationAnimationInterfaceFactory__init_3(mut j: JS, var this: Int64, 
         return 0
     _ = VectorRotationAnimationInterfaceFactory__initFields(j, this)
     _ = VectorRotationAnimationInterfaceFactory__uset_currentPoints(j, this, l_currentPoints)
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     _ = VectorRotationAnimationInterfaceFactory__uset_animationBehaviorFactory(j, this, l_animationBehaviorFactory)

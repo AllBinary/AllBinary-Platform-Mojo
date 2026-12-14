@@ -37,7 +37,7 @@ def AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(mut j: JS, var t
     _ = jm_setPosition_2__hII(j, AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(j, this), ji(j, (l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(j, this))), ji(j, (l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(j, this))))
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, this, l_g)
+    _ = jm_paint_1__hO__xGraphics(j, this, l_g)
     if (j.jexc != 0):
         return 0
     return 0

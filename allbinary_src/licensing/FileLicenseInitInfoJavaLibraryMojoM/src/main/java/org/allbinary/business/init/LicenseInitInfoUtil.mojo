@@ -84,11 +84,11 @@ def LicenseInitInfoUtil__m_write_1__pO(mut j: JS, var this: Int64, var p_initDat
         var l_licenseServerCrypted: Int64 = 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N71528: Bool = True
+            var jfirst_N71648: Bool = True
             while True:
-                if (not jfirst_N71528):
+                if (not jfirst_N71648):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N71528 = False
+                jfirst_N71648 = False
                 if (not (l_index < l_numberOfLicenseServers)):
                     break
                 l_licenseServerCrypted = jm_getByteArray_1__hU(j, l_tsUtil, jm_encrypt_1__hS(j, WeakCrypt__new_1(j, 3), jm_getServer_1__hI(j, l_initData, l_index)))
@@ -159,11 +159,11 @@ def LicenseInitInfoUtil__m_readAgain_1__pI(mut j: JS, var this: Int64, var p_ini
             var l_licenseServerDecoded: Int64 = 0
             if True:
                 var l_index: Int64 = 0
-                var jfirst_N72911: Bool = True
+                var jfirst_N73031: Bool = True
                 while True:
-                    if (not jfirst_N72911):
+                    if (not jfirst_N73031):
                         l_index = ji(j, (l_index + 1))
-                    jfirst_N72911 = False
+                    jfirst_N73031 = False
                     if (not (l_index < l_numberOfLicenseServers)):
                         break
                     l_decodedByteArray = DatabaseEncoder__s_decode_1__hS(j, jm_readUTF_0(j, l_iData))

@@ -34,7 +34,7 @@ def TileLayerPositionIntoViewPositionUtil__s_init_2__pOO(mut j: JS, var p_gameCa
     var l_tiledLayer: Int64 = jm_getAllBinaryTiledLayer_0(j, l_geographicMapInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_setTiledLayer_1__hO(j, l_viewPosition, l_tiledLayer)
+    _ = jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(j, l_viewPosition, l_tiledLayer)
     if (j.jexc != 0):
         return 0
     return 0

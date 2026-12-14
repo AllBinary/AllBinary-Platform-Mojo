@@ -49,7 +49,7 @@ def AnalogLocationInputFactory__m_addPlayer_1__pI(mut j: JS, var this: Int64, va
         l_analogLocationInput = AnalogLocationInput__new_1(j, l_playerInputId)
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, AnalogLocationInputFactory__uget_list(j, this), l_analogLocationInput)
+        _ = jm_add_1__hO__xAnalogLocationInput(j, AnalogLocationInputFactory__uget_list(j, this), l_analogLocationInput)
         if (j.jexc != 0):
             return 0
     return 0

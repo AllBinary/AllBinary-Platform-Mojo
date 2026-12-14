@@ -27,7 +27,7 @@ def MultipleScrollSelectionFormRectPaintable__new_1(mut j: JS, var p_multipleScr
     return this
 def MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_fillRect_1__hO(j, MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(j, this), l_graphics)
+    _ = jm_fillRect_1__hO__xGraphics(j, MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

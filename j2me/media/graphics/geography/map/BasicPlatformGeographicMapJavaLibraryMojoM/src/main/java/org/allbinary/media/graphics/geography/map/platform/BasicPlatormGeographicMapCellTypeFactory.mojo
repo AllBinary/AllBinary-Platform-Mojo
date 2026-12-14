@@ -44,8 +44,8 @@ def BasicPlatormGeographicMapCellTypeFactory__init_2(mut j: JS, var this: Int64,
     var l_idsWithTypeList: Int64 = 0
     var l_key: Int64 = 0
     var l_basicPlatormGeographicMapCellType: Int64 = 0
-    while jt(j, jm_hasMoreElements_1__hO(j, BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(j, this), l_enumeration)):
-        l_key = jm_nextElement_1__hO(j, BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(j, this), l_enumeration)
+    while jt(j, jm_hasMoreElements_1__hO__xEnumeration(j, BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(j, this), l_enumeration)):
+        l_key = jm_nextElement_1__hO__xEnumeration(j, BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(j, this), l_enumeration)
         if (j.jexc != 0):
             break
         _ = jm_putF_3__hSOS(j, BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(j, this), l_key, this, jgetf_INIT(j, l_commonStrings))

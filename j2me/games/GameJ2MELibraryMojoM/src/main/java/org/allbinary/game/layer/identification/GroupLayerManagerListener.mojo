@@ -51,11 +51,11 @@ def GroupLayerManagerListener__m_clear_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_index: Int64 = ji(j, (l_size - 1))
-        var jfirst_N71357: Bool = True
+        var jfirst_N72567: Bool = True
         while True:
-            if (not jfirst_N71357):
+            if (not jfirst_N72567):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N71357 = False
+            jfirst_N72567 = False
             if (not (l_index >= 0)):
                 break
             l_groupList = jr_aget(j, jgetf_objectArray(j, GroupLayerManagerListener__uget_list(j, this)), l_index)
@@ -110,11 +110,11 @@ def GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(mut j: JS, var thi
         return 0
     if True:
         var l_index: Int64 = ji(j, (l_size - 1))
-        var jfirst_N72390: Bool = True
+        var jfirst_N73600: Bool = True
         while True:
-            if (not jfirst_N72390):
+            if (not jfirst_N73600):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N72390 = False
+            jfirst_N73600 = False
             if (not (l_index >= 0)):
                 break
             if (l_id != l_index):
@@ -140,11 +140,11 @@ def GroupLayerManagerListener__m_isIdInList_2__pIO(mut j: JS, var this: Int64, v
     var l_groupId: Int64 = 0
     if True:
         var l_index: Int64 = ji(j, (l_size - 1))
-        var jfirst_N72862: Bool = True
+        var jfirst_N74072: Bool = True
         while True:
-            if (not jfirst_N72862):
+            if (not jfirst_N74072):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N72862 = False
+            jfirst_N74072 = False
             if (not (l_index >= 0)):
                 break
             l_groupInterfaceArray = jr_aget(j, jgetf_objectArray(j, l_excludeGroupList), l_index)
@@ -153,11 +153,11 @@ def GroupLayerManagerListener__m_isIdInList_2__pIO(mut j: JS, var this: Int64, v
             var l_size2: Int64 = jr_alen(j, l_groupInterfaceArray)
             if True:
                 var l_index2: Int64 = 0
-                var jfirst_N72978: Bool = True
+                var jfirst_N74188: Bool = True
                 while True:
-                    if (not jfirst_N72978):
+                    if (not jfirst_N74188):
                         l_index2 = ji(j, (l_index2 + 1))
-                    jfirst_N72978 = False
+                    jfirst_N74188 = False
                     if (not (l_index2 < l_size2)):
                         break
                     l_groupInterface = jr_aget(j, l_groupInterfaceArray, l_index2)
@@ -181,14 +181,14 @@ def GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(mut j: JS, var
         return 0
     if True:
         var l_index: Int64 = ji(j, (l_size - 1))
-        var jfirst_N73379: Bool = True
+        var jfirst_N74589: Bool = True
         while True:
-            if (not jfirst_N73379):
+            if (not jfirst_N74589):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N73379 = False
+            jfirst_N74589 = False
             if (not (l_index >= 0)):
                 break
-            if jt(j, jnot(j, jm_isIdInList_2__hIO(j, this, l_index, l_excludeGroupList))):
+            if jt(j, jnot(j, jm_isIdInList_2__hIO__xint_BasicArrayList(j, this, l_index, l_excludeGroupList))):
                 var l_groupSize: Int64 = jm_getGroupSizeById_1__hI(j, this, l_index)
                 if (j.jexc != 0):
                     break
@@ -200,7 +200,7 @@ def GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(mut j: JS, var
 def GroupLayerManagerListener__m_init_1__pI(mut j: JS, var this: Int64, var p_total: Int64) -> Int64:
     var l_total: Int64 = p_total
     while (jm_size_0(j, GroupLayerManagerListener__uget_list(j, this)) <= ji(j, (l_total + 1))):
-        _ = jm_add_1__hO(j, GroupLayerManagerListener__uget_list(j, this), BasicArrayListD__new_0(j))
+        _ = jm_add_1__hO__xBasicArrayListD(j, GroupLayerManagerListener__uget_list(j, this), BasicArrayListD__new_0(j))
         if (j.jexc != 0):
             break
     if (j.jexc != 0):
@@ -225,11 +225,11 @@ def GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(mut j: JS, var 
     var l_groupList: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N74131: Bool = True
+        var jfirst_N75341: Bool = True
         while True:
-            if (not jfirst_N74131):
+            if (not jfirst_N75341):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N74131 = False
+            jfirst_N75341 = False
             if (not (l_index < l_size)):
                 break
             l_id = jm_getGroupId_0(j, jr_aget(j, l_groupInterfaceArray, l_index))
@@ -242,8 +242,8 @@ def GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(mut j: JS, var 
                 _ = jm_putF_3__hSOS(j, GroupLayerManagerListener__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "id: ")), l_id)), this, jr_str(j, "onCreateLayerManagerEvent"))
                 if (j.jexc != 0):
                     break
-            if jt(j, jnot(j, jm_contains_1__hO(j, l_groupList, l_layerInterface))):
-                _ = jm_add_1__hO(j, l_groupList, l_layerInterface)
+            if jt(j, jnot(j, jm_contains_1__hO__xAllBinaryLayer(j, l_groupList, l_layerInterface))):
+                _ = jm_add_1__hO__xAllBinaryLayer(j, l_groupList, l_layerInterface)
                 if (j.jexc != 0):
                     break
             else:
@@ -264,11 +264,11 @@ def GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(mut j: JS, var 
     var l_groupList: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N74796: Bool = True
+        var jfirst_N76006: Bool = True
         while True:
-            if (not jfirst_N74796):
+            if (not jfirst_N76006):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N74796 = False
+            jfirst_N76006 = False
             if (not (l_index < l_size)):
                 break
             l_id = jm_getGroupId_0(j, jr_aget(j, l_groupInterfaceArray, l_index))
@@ -277,7 +277,7 @@ def GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(mut j: JS, var 
             l_groupList = jr_aget(j, jgetf_objectArray(j, GroupLayerManagerListener__uget_list(j, this)), l_id)
             if (j.jexc != 0):
                 break
-            _ = jm_remove_1__hO(j, l_groupList, l_layerInterface)
+            _ = jm_remove_1__hO__xAllBinaryLayer(j, l_groupList, l_layerInterface)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -299,11 +299,11 @@ def GroupLayerManagerListener__m_log_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_index: Int64 = ji(j, (l_size - 1))
-        var jfirst_N75334: Bool = True
+        var jfirst_N76544: Bool = True
         while True:
-            if (not jfirst_N75334):
+            if (not jfirst_N76544):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N75334 = False
+            jfirst_N76544 = False
             if (not (l_index >= 0)):
                 break
             var l_groupList: Int64 = jr_aget(j, jgetf_objectArray(j, GroupLayerManagerListener__uget_list(j, this)), l_index)

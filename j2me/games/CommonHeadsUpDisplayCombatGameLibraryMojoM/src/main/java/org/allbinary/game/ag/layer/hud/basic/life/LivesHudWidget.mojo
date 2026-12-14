@@ -41,7 +41,7 @@ def LivesHudWidget__new_4(mut j: JS, var p_animationInterface: Int64, var p_life
     return this
 def LivesHudWidget__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = BasicHud__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = BasicHud__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     var l_maxLives: Int64 = jm_getMaxlives_0(j, jm_getLifeInterface_0(j, this))
@@ -64,7 +64,7 @@ def LivesHudWidget__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_
     return 0
 def LivesHudWidget__m_onDisplayChangeEvent_1__pO(mut j: JS, var this: Int64, var p_displayChangeEvent: Int64) -> Int64:
     var l_displayChangeEvent: Int64 = p_displayChangeEvent
-    _ = BasicHud__m_onDisplayChangeEvent_1__hO(j, this, l_displayChangeEvent)
+    _ = BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(j, this, l_displayChangeEvent)
     if (j.jexc != 0):
         return 0
     _ = LivesHudWidget__uset_myFontProcessor(j, this, LivesHudWidget__uget_updateMyFontProcessor(j, this))
@@ -78,7 +78,7 @@ def LivesHudWidget__m_setX_1__pI(mut j: JS, var this: Int64, var p_x: Int64) -> 
     return 0
 def LivesHudWidget__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, LivesHudWidget__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, LivesHudWidget__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     if True:
@@ -88,7 +88,7 @@ def LivesHudWidget__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: In
             jfirst_N70275 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_paintXY_3__hOII(j, LivesHudWidget__uget_animationInterface(j, this), l_graphics, jr_aget(j, LivesHudWidget__uget_xArray(j, this), l_index), jm_getY_0(j, this))
+            _ = jm_paintXY_3__hOII__xGraphics_int_int(j, LivesHudWidget__uget_animationInterface(j, this), l_graphics, jr_aget(j, LivesHudWidget__uget_xArray(j, this), l_index), jm_getY_0(j, this))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

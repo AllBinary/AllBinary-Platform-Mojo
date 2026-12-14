@@ -45,7 +45,7 @@ def BasicPersitance__new_1(mut j: JS, var p_recordId: Int64) -> Int64:
     return this
 def BasicPersitance__m_deleteRecoreStore_1__pO(mut j: JS, var this: Int64, var p_abeClientInformation: Int64) -> Int64:
     var l_abeClientInformation: Int64 = p_abeClientInformation
-    _ = RecordStore__s_deleteRecordStore_1__hO(j, jm_getRecordId_1__hO(j, this, l_abeClientInformation))
+    _ = RecordStore__s_deleteRecordStore_1__hO(j, jm_getRecordId_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation))
     if (j.jexc != 0):
         return 0
     return 0
@@ -66,7 +66,7 @@ def BasicPersitance__m_deleteAll_1__pO(mut j: JS, var this: Int64, var p_abeClie
             var l_integer: Int64 = jr_aget(j, jgetf_objectArray(j, BasicPersitance__uget_idList(j, this)), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_delete_2__hOI(j, this, l_abeClientInformation, jm_intValue_0(j, l_integer))
+            _ = jm_delete_2__hOI__xAbeClientInformationInterface_int(j, this, l_abeClientInformation, jm_intValue_0(j, l_integer))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -83,7 +83,7 @@ def BasicPersitance__m_delete_2__pOI(mut j: JS, var this: Int64, var p_abeClient
         _ = jm_putF_3__hSOS(j, BasicPersitance__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_DELETING_WITH_ID(j, BasicPersitance__uget_persistanceStrings(j, this))), l_deleteId)), this, jgetf_delete(j, BasicPersitance__uget_commonStrings(j, this)))
         if (j.jexc != 0):
             break
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(j, jm_getRecordId_1__hO(j, this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(j, jm_getRecordId_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation), 1)
         if (j.jexc != 0):
             break
         _ = jm_deleteRecord_1__hI(j, l_recordStore, l_deleteId)
@@ -113,7 +113,7 @@ def BasicPersitance__m_delete_2__pOI(mut j: JS, var this: Int64, var p_abeClient
     return 0
 def BasicPersitance__m_getRecordId_1__pO(mut j: JS, var this: Int64, var p_abeClientInformation: Int64) -> Int64:
     var l_abeClientInformation: Int64 = p_abeClientInformation
-    return jm_getRecordId_2__hOS(j, BasicPersitance__uget_platformRecordIdUtil(j, this), l_abeClientInformation, BasicPersitance__uget_recordId(j, this))
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(j, BasicPersitance__uget_platformRecordIdUtil(j, this), l_abeClientInformation, BasicPersitance__uget_recordId(j, this))
 def BasicPersitance__m_getList_0(mut j: JS, var this: Int64) -> Int64:
     return BasicPersitance__uget_valueList(j, this)
 def BasicPersitance__m_getIds_0(mut j: JS, var this: Int64) -> Int64:

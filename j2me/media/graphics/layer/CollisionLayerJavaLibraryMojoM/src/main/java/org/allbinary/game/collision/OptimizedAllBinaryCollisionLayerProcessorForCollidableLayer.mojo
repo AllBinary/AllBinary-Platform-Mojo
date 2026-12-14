@@ -30,7 +30,7 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
     var l_collidableBase: Int64 = jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface)
     if (j.jexc != 0):
         return 0
-    if jt(j, jm_isCollidable_1__hO(j, l_collidableBase, l_collidableInterfaceCompositeInterface)):
+    if jt(j, jm_isCollidable_1__hO__xCollidableCompositeLayer(j, l_collidableBase, l_collidableInterfaceCompositeInterface)):
         var l_layerManager: Int64 = jm_getLayerManager_0(j, this)
         if (j.jexc != 0):
             return 0
@@ -41,11 +41,11 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
         var l_collidableBase2: Int64 = 0
         if True:
             var l_index: Int64 = ji(j, (l_startIndex + 1))
-            var jfirst_N70569: Bool = True
+            var jfirst_N70584: Bool = True
             while True:
-                if (not jfirst_N70569):
+                if (not jfirst_N70584):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N70569 = False
+                jfirst_N70584 = False
                 if (not (l_index < l_size)):
                     break
                 l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(j, l_layerManager, l_index)
@@ -54,11 +54,11 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
                 l_collidableBase2 = jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface2)
                 if (j.jexc != 0):
                     break
-                if (jt(j, jm_isCollidable_1__hO(j, l_collidableBase2, l_collidableInterfaceCompositeInterface)) and jt(j, jm_isCollision_2__hOO(j, l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))):
-                    _ = jm_collide_2__hOO(j, l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+                if (jt(j, jm_isCollidable_1__hO__xCollidableCompositeLayer(j, l_collidableBase2, l_collidableInterfaceCompositeInterface)) and jt(j, jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))):
+                    _ = jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
                     if (j.jexc != 0):
                         break
-                    _ = jm_collide_2__hOO(j, l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
+                    _ = jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
                     if (j.jexc != 0):
                         break
         if (j.jexc != 0):

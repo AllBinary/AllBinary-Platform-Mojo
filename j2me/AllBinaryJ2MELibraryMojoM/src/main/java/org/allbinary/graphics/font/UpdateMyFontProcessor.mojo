@@ -27,7 +27,7 @@ def UpdateMyFontProcessor__new_1(mut j: JS, var p_keyValueDrawCharArray: Int64) 
     return this
 def UpdateMyFontProcessor__m_process_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_updateMeasurement_1__hO(j, UpdateMyFontProcessor__uget_updateMeasurementProcessor(j, this), l_graphics)
+    _ = jm_updateMeasurement_1__hO__xGraphics(j, UpdateMyFontProcessor__uget_updateMeasurementProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

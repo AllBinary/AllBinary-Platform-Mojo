@@ -44,17 +44,17 @@ def FileStreamFactory__m_getFileInputStreamInstance_2__pSS(mut j: JS, var this: 
     var l_FILEABPATH: Int64 = AbPath__new_2(j, l_path, l_fileName)
     if (j.jexc != 0):
         return 0
-    var l_file: Int64 = AbFile__s_createAbFileFromAbPath_1__hO(j, l_FILEABPATH)
+    var l_file: Int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(j, l_FILEABPATH)
     if (j.jexc != 0):
         return 0
-    return AbFileInputStream__s_createFromAbFile_1__hO(j, l_file)
+    return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(j, l_file)
 def FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(mut j: JS, var this: Int64, var p_path: Int64, var p_fileName: Int64) -> Int64:
     var l_path: Int64 = p_path
     var l_fileName: Int64 = p_fileName
     var l_FILEABPATH: Int64 = AbPath__new_2(j, l_path, l_fileName)
     if (j.jexc != 0):
         return 0
-    var l_file: Int64 = AbFile__s_createAbFileFromAbPath_1__hO(j, l_FILEABPATH)
+    var l_file: Int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(j, l_FILEABPATH)
     if (j.jexc != 0):
         return 0
     if jt(j, jm_exists_0(j, l_file)):
@@ -64,14 +64,14 @@ def FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(mut j: JS, var this:
         _ = jm_createNewFile_0(j, l_file)
         if (j.jexc != 0):
             return 0
-    return AbFileOutputStream__s_createFromAbFile_1__hO(j, l_file)
+    return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(j, l_file)
 def FileStreamFactory__m_delete_2__pSS(mut j: JS, var this: Int64, var p_path: Int64, var p_fileName: Int64) -> Int64:
     var l_path: Int64 = p_path
     var l_fileName: Int64 = p_fileName
     var l_FILEABPATH: Int64 = AbPath__new_2(j, l_path, l_fileName)
     if (j.jexc != 0):
         return 0
-    var l_file: Int64 = AbFile__s_createAbFileFromAbPath_1__hO(j, l_FILEABPATH)
+    var l_file: Int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(j, l_FILEABPATH)
     if (j.jexc != 0):
         return 0
     _ = jm_delete_0(j, l_file)

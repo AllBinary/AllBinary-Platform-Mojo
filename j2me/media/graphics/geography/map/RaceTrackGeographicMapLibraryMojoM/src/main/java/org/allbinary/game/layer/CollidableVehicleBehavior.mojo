@@ -33,20 +33,20 @@ def CollidableVehicleBehavior__m_collide_2__pOO(mut j: JS, var this: Int64, var 
     var l_collisionTypeFactory: Int64 = CollisionTypeFactory__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    var l_collisionType: Int64 = jm_getCollisionTypeWith_1__hO(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    var l_collisionType: Int64 = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_ownerLayer)
     if (j.jexc != 0):
         return 0
     if (l_collisionType == jgetf_PICKUP(j, l_collisionTypeFactory)):
         var l_collidableDestroyableDamageableLayer: Int64 = (l_ownerLayer)
-        _ = jm_doPickupLayer_1__hO(j, jm_getPickupBehavior_0(j, l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
+        _ = jm_doPickupLayer_1__hO__xPickedUpLayerInterface(j, jm_getPickupBehavior_0(j, l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
         if (j.jexc != 0):
             return 0
     elif (l_collisionType == jgetf_COLLISION(j, l_collisionTypeFactory)):
-        _ = CollidableDestroyableDamageableBehavior__m_collide_2__hOO(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        _ = CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         if (j.jexc != 0):
             return 0
     else:
-        _ = jm_collideVehicle_2__hOO(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        _ = jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(j, this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         if (j.jexc != 0):
             return 0
     return 0
@@ -93,10 +93,10 @@ def CollidableVehicleBehavior__m_collideVehicle_2__pOO(mut j: JS, var this: Int6
             return 0
     else:
         pass
-    _ = jm_collideFriction_1__hO(j, this, l_ownerVehicleLayerInterface)
+    _ = jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(j, this, l_ownerVehicleLayerInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_collideFriction_1__hO(j, this, l_vehiclePropertiesCompositeInterface)
+    _ = jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(j, this, l_vehiclePropertiesCompositeInterface)
     if (j.jexc != 0):
         return 0
     _ = CollidableVehicleBehavior__uset_totalImpactVelocity(j, this, jladd(j, l_impactVelocityX, l_impactVelocityY))

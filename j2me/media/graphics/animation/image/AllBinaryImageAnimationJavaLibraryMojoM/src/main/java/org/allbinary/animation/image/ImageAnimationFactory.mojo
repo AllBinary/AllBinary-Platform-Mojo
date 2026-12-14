@@ -40,7 +40,7 @@ def ImageAnimationFactory__m_getInstance_1__pI(mut j: JS, var this: Int64, var p
     var l_openGLUtil: Int64 = OpenGLUtil__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    l_scaledImage = jm_addImage_1__hO(j, l_openGLUtil, l_scaledImage)
+    l_scaledImage = jm_addImage_1__hO__xImage(j, l_openGLUtil, l_scaledImage)
     if (j.jexc != 0):
         return 0
     if ((jgetf_dx(j, ImageAnimationFactory__uget_animationFactoryInitializationVisitor(j, this)) != 0) or (jgetf_dy(j, ImageAnimationFactory__uget_animationFactoryInitializationVisitor(j, this)) != 0)):

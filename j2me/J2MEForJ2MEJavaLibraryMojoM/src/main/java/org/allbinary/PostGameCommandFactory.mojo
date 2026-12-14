@@ -35,7 +35,7 @@ def PostGameCommandFactory__s_getInstance_0(mut j: JS) -> Int64:
     return PostGameCommandFactory__sget_instance(j)
 def PostGameCommandFactory__m_addCommands_1__pO(mut j: JS, var this: Int64, var p_canvas: Int64) -> Int64:
     var l_canvas: Int64 = p_canvas
-    _ = jm_addCommands_1__hO(j, MultiPlayerGameFeatureFactory__s_getInstance_0(j), l_canvas)
+    _ = jm_addCommands_1__hO__xMyCanvas(j, MultiPlayerGameFeatureFactory__s_getInstance_0(j), l_canvas)
     if (j.jexc != 0):
         return 0
     return 0

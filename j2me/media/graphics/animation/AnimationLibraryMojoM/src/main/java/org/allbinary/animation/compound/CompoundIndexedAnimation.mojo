@@ -70,7 +70,7 @@ def CompoundIndexedAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var 
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = jm_paintXY_3__hOII(j, jr_aget(j, CompoundIndexedAnimation__uget_animationInterfaceArray(j, this), jm_getIndex_0(j, CompoundIndexedAnimation__uget_circularIndexUtil(j, this))), l_graphics, l_x, l_y)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, jr_aget(j, CompoundIndexedAnimation__uget_animationInterfaceArray(j, this), jm_getIndex_0(j, CompoundIndexedAnimation__uget_circularIndexUtil(j, this))), l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     return 0
@@ -79,7 +79,7 @@ def CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(mut j: JS, var this: Int
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
     var l_z: Int64 = p_z
-    _ = jm_paintThreedXYZ_4__hOIII(j, jr_aget(j, CompoundIndexedAnimation__uget_animationInterfaceArray(j, this), jm_getIndex_0(j, CompoundIndexedAnimation__uget_circularIndexUtil(j, this))), l_graphics, l_x, l_y, l_z)
+    _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, jr_aget(j, CompoundIndexedAnimation__uget_animationInterfaceArray(j, this), jm_getIndex_0(j, CompoundIndexedAnimation__uget_circularIndexUtil(j, this))), l_graphics, l_x, l_y, l_z)
     if (j.jexc != 0):
         return 0
     return 0
@@ -134,7 +134,7 @@ def CompoundIndexedAnimation__m_set_1__pO(mut j: JS, var this: Int64, var p_gl: 
             jfirst_N70214 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_set_1__hO(j, jr_aget(j, CompoundIndexedAnimation__uget_animationInterfaceArray(j, this), l_index), l_gl)
+            _ = jm_set_1__hO__xGL(j, jr_aget(j, CompoundIndexedAnimation__uget_animationInterfaceArray(j, this), l_index), l_gl)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

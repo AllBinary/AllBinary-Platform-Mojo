@@ -46,13 +46,13 @@ def PathCacheFactory__m_getSize_0(mut j: JS, var this: Int64) -> Int64:
 def PathCacheFactory__m_add_2__pOO(mut j: JS, var this: Int64, var p_pathId: Int64, var p_list: Int64) -> Int64:
     var l_pathId: Int64 = p_pathId
     var l_list: Int64 = p_list
-    _ = jm_put_2__hOO(j, PathCacheFactory__uget_hashtable(j, this), l_pathId, l_list)
+    _ = jm_put_2__hOO__xInteger_BasicArrayList(j, PathCacheFactory__uget_hashtable(j, this), l_pathId, l_list)
     if (j.jexc != 0):
         return 0
     return 0
 def PathCacheFactory__m_remove_1__pO(mut j: JS, var this: Int64, var p_pathId: Int64) -> Int64:
     var l_pathId: Int64 = p_pathId
-    _ = jm_remove_1__hO(j, PathCacheFactory__uget_hashtable(j, this), l_pathId)
+    _ = jm_remove_1__hO__xInteger(j, PathCacheFactory__uget_hashtable(j, this), l_pathId)
     if (j.jexc != 0):
         return 0
     return 0
@@ -67,7 +67,7 @@ def PathCacheFactory__m_removeAll_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def PathCacheFactory__m_getOrCreate_1__pO(mut j: JS, var this: Int64, var p_pathIdInteger: Int64) -> Int64:
     var l_pathIdInteger: Int64 = p_pathIdInteger
-    var l_listCanBeNull: Int64 = jm_get_1__hO(j, PathCacheFactory__uget_hashtable(j, this), l_pathIdInteger)
+    var l_listCanBeNull: Int64 = jm_get_1__hO__xInteger(j, PathCacheFactory__uget_hashtable(j, this), l_pathIdInteger)
     if (j.jexc != 0):
         return 0
     if (l_listCanBeNull == 0):

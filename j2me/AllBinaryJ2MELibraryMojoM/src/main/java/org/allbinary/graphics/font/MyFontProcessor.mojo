@@ -38,7 +38,7 @@ def MyFontProcessor__s_defaultStringWidth_2__pOI(mut j: JS, var p_font: Int64, v
     _ = MyFontProcessor__clinit(j)
     var l_font: Int64 = p_font
     var l_size: Int64 = p_size
-    return ji(j, (MyFontProcessor__s_defaultCharWidth_1__hO(j, l_font) * l_size))
+    return ji(j, (MyFontProcessor__s_defaultCharWidth_1__hO__xFont(j, l_font) * l_size))
 def MyFontProcessor__s_getInstance_0(mut j: JS) -> Int64:
     _ = MyFontProcessor__clinit(j)
     return MyFontProcessor__sget_instance(j)

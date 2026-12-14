@@ -107,7 +107,7 @@ def GeographicMapCellHistory__m_trackAll_1__pO(mut j: JS, var this: Int64, var p
             l_geographicMapCellPosition = jm_get_1__hI(j, l_list, l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_track_1__hO(j, this, l_geographicMapCellPosition)
+            _ = jm_track_1__hO__xGeographicMapCellPosition(j, this, l_geographicMapCellPosition)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -115,8 +115,8 @@ def GeographicMapCellHistory__m_trackAll_1__pO(mut j: JS, var this: Int64, var p
     return 0
 def GeographicMapCellHistory__m_track_1__pO(mut j: JS, var this: Int64, var p_geographicMapCellPosition: Int64) -> Int64:
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    if jt(j, jnot(j, jm_contains_1__hO(j, GeographicMapCellHistory__uget_list(j, this), l_geographicMapCellPosition))):
-        _ = jm_add_1__hO(j, GeographicMapCellHistory__uget_list(j, this), l_geographicMapCellPosition)
+    if jt(j, jnot(j, jm_contains_1__hO__xGeographicMapCellPosition(j, GeographicMapCellHistory__uget_list(j, this), l_geographicMapCellPosition))):
+        _ = jm_add_1__hO__xGeographicMapCellPosition(j, GeographicMapCellHistory__uget_list(j, this), l_geographicMapCellPosition)
         if (j.jexc != 0):
             return 0
         _ = jm_add_1__hU(j, GeographicMapCellHistory__uget_visitedList(j, this), jgetf_FALSE(j, GeographicMapCellHistory__uget_booleanFactory(j, this)))
@@ -130,7 +130,7 @@ def GeographicMapCellHistory__m_getVisited_0(mut j: JS, var this: Int64) -> Int6
 def GeographicMapCellHistory__m_getAfterIfNotLast_1__pO(mut j: JS, var this: Int64, var p_geographicMapCellPosition: Int64) -> Int64:
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
     var l_localList: Int64 = GeographicMapCellHistory__uget_list(j, this)
-    var l_index: Int64 = jm_indexOf_1__hO(j, l_localList, l_geographicMapCellPosition)
+    var l_index: Int64 = jm_indexOf_1__hO__xGeographicMapCellPosition(j, l_localList, l_geographicMapCellPosition)
     if (j.jexc != 0):
         return 0
     if (jm_size_0(j, l_localList) > ji(j, (l_index + 1))):
@@ -205,8 +205,8 @@ def GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(mut j: JS, var this
             l_geographicMapCellPosition = jm_get_1__hI(j, l_pathList, l_index)
             if (j.jexc != 0):
                 break
-            if jt(j, jnot(j, jm_contains_1__hO(j, l_localList, l_geographicMapCellPosition))):
-                _ = jm_add_1__hO(j, l_inPathButNotTrackedList, l_geographicMapCellPosition)
+            if jt(j, jnot(j, jm_contains_1__hO__xGeographicMapCellPosition(j, l_localList, l_geographicMapCellPosition))):
+                _ = jm_add_1__hO__xGeographicMapCellPosition(j, l_inPathButNotTrackedList, l_geographicMapCellPosition)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):
@@ -214,7 +214,7 @@ def GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(mut j: JS, var this
     return l_inPathButNotTrackedList
 def GeographicMapCellHistory__m_isVisited_1__pO(mut j: JS, var this: Int64, var p_geographicMapCellPosition: Int64) -> Int64:
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    var l_index: Int64 = jm_indexOf_1__hO(j, GeographicMapCellHistory__uget_list(j, this), l_geographicMapCellPosition)
+    var l_index: Int64 = jm_indexOf_1__hO__xGeographicMapCellPosition(j, GeographicMapCellHistory__uget_list(j, this), l_geographicMapCellPosition)
     if (j.jexc != 0):
         return 0
     if (l_index != (-1)):
@@ -228,7 +228,7 @@ def GeographicMapCellHistory__m_isVisited_1__pO(mut j: JS, var this: Int64, var 
     return 0
 def GeographicMapCellHistory__m_visit_1__pO(mut j: JS, var this: Int64, var p_geographicMapCellPosition: Int64) -> Int64:
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    var l_index: Int64 = jm_indexOf_1__hO(j, GeographicMapCellHistory__uget_list(j, this), l_geographicMapCellPosition)
+    var l_index: Int64 = jm_indexOf_1__hO__xGeographicMapCellPosition(j, GeographicMapCellHistory__uget_list(j, this), l_geographicMapCellPosition)
     if (j.jexc != 0):
         return 0
     var l_value: Int64 = 0
@@ -238,7 +238,7 @@ def GeographicMapCellHistory__m_visit_1__pO(mut j: JS, var this: Int64, var p_ge
             return 0
         var l_TRUE: Int64 = jgetf_TRUE(j, GeographicMapCellHistory__uget_booleanFactory(j, this))
         if (l_value != l_TRUE):
-            _ = jm_set_2__hIO(j, GeographicMapCellHistory__uget_visitedList(j, this), l_index, l_TRUE)
+            _ = jm_set_2__hIO__xint_Boolean(j, GeographicMapCellHistory__uget_visitedList(j, this), l_index, l_TRUE)
             if (j.jexc != 0):
                 return 0
             _ = GeographicMapCellHistory__uset_totalVisited(j, this, ji(j, (GeographicMapCellHistory__uget_totalVisited(j, this) + 1)))
@@ -289,7 +289,7 @@ def GeographicMapCellHistory__m_reset_0(mut j: JS, var this: Int64) -> Int64:
             jfirst_N77356 = False
             if (not (l_index >= 0)):
                 break
-            _ = jm_set_2__hIO(j, l_localVisitedList, l_index, l_localFalseBoolean)
+            _ = jm_set_2__hIO__xint_Boolean(j, l_localVisitedList, l_index, l_localFalseBoolean)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -311,7 +311,7 @@ def GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(mut j: JS
         if (j.jexc != 0):
             return 0
     var l_height: Int64 = ji(j, (2 * GeographicMapCellHistory__uget_fontHeight(j, this)))
-    _ = jm_paintXY_3__hOII(j, GeographicMapCellHistory__uget_animation(j, this), l_graphics, ji(j, (l_x + GeographicMapCellHistory__uget_halfWidth(j, this))), ji(j, (l_y + (l_height))))
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, GeographicMapCellHistory__uget_animation(j, this), l_graphics, ji(j, (l_x + GeographicMapCellHistory__uget_halfWidth(j, this))), ji(j, (l_y + (l_height))))
     if (j.jexc != 0):
         return 0
     return 0
@@ -319,7 +319,7 @@ def GeographicMapCellHistory__m_paintNotVisited_2__pOO(mut j: JS, var this: Int6
     var l_graphics: Int64 = p_graphics
     var l_geographicMapInterface: Int64 = p_geographicMapInterface
     while True:
-        _ = jm_process_1__hO(j, GeographicMapCellHistory__uget_myFontProcessor(j, this), l_graphics)
+        _ = jm_process_1__hO__xGraphics(j, GeographicMapCellHistory__uget_myFontProcessor(j, this), l_graphics)
         if (j.jexc != 0):
             break
         _ = jm_setColor_1__hI(j, l_graphics, GeographicMapCellHistory__uget_RED(j, this))

@@ -152,7 +152,7 @@ def TitleAnimation__m_paintFrameXY_4__pOIII(mut j: JS, var this: Int64, var p_gr
     _ = jm_setFrame_1__hI(j, this, l_frame)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, this, l_graphics, l_x, l_y)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     return 0
@@ -186,7 +186,7 @@ def TitleAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_graphics
                 _ = jm_setBasicColorP_2__hOO(j, TitleAnimation__uget_basicSetColorUtil(j, this), l_graphics, jr_aget(j, TitleAnimation__uget_basicColorArray(j, this), l_index))
                 if (j.jexc != 0):
                     break
-            _ = jm_paintXY_3__hOII(j, jr_aget(j, TitleAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_deltaX, l_deltaY)
+            _ = jm_paintXY_3__hOII__xGraphics_int_int(j, jr_aget(j, TitleAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_deltaX, l_deltaY)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

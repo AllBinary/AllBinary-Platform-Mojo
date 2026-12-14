@@ -46,16 +46,16 @@ def AllBinarySpriteRotationAnimation__m_previousRotation_0(mut j: JS, var this: 
     return 0
 def AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(mut j: JS, var this: Int64, var p_direction: Int64) -> Int64:
     var l_direction: Int64 = p_direction
-    var l_angle: Int64 = jm_getFrameAngle_1__hO(j, AllBinarySpriteRotationAnimation__uget_directionUtil(j, this), l_direction)
+    var l_angle: Int64 = jm_getFrameAngle_1__hO__xDirection(j, AllBinarySpriteRotationAnimation__uget_directionUtil(j, this), l_direction)
     if (j.jexc != 0):
         return 0
-    _ = jm_adjustFrameToAngle_1__hO(j, this, l_angle)
+    _ = jm_adjustFrameToAngle_1__hO__xAngle(j, this, l_angle)
     if (j.jexc != 0):
         return 0
     return 0
 def AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(mut j: JS, var this: Int64, var p_angle: Int64) -> Int64:
     var l_angle: Int64 = p_angle
-    _ = jm_adjustFrameToAngle_1__hO(j, this, l_angle)
+    _ = jm_adjustFrameToAngle_1__hO__xAngle(j, this, l_angle)
     if (j.jexc != 0):
         return 0
     return 0

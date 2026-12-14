@@ -21,10 +21,10 @@ def Line__init_2(mut j: JS, var this: Int64, var p_p1: Int64, var p_p2: Int64) -
     if (j.jexc != 0):
         return 0
     _ = Line__uset_p2(j, this, Line__uget_p1(j, this))
-    _ = jm_setP1_1__hO(j, this, l_p1)
+    _ = jm_setP1_1__hO__xGPoint(j, this, l_p1)
     if (j.jexc != 0):
         return 0
-    _ = jm_setP2_1__hO(j, this, l_p2)
+    _ = jm_setP2_1__hO__xGPoint(j, this, l_p2)
     if (j.jexc != 0):
         return 0
     return 0

@@ -33,8 +33,8 @@ def Advertisements__new_0(mut j: JS) -> Int64:
     return this
 def Advertisements__m_addPage_1__pO(mut j: JS, var this: Int64, var p_advertisementProcessorInterface: Int64) -> Int64:
     var l_advertisementProcessorInterface: Int64 = p_advertisementProcessorInterface
-    if jt(j, jnot(j, jm_contains_1__hO(j, Advertisements__uget_pageList(j, this), l_advertisementProcessorInterface))):
-        _ = jm_add_1__hO(j, Advertisements__uget_pageList(j, this), l_advertisementProcessorInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xAdvertisementProcessorInterface(j, Advertisements__uget_pageList(j, this), l_advertisementProcessorInterface))):
+        _ = jm_add_1__hO__xAdvertisementProcessorInterface(j, Advertisements__uget_pageList(j, this), l_advertisementProcessorInterface)
         if (j.jexc != 0):
             return 0
     return 0
@@ -88,8 +88,8 @@ def Advertisements__m_stopAllPage_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def Advertisements__m_addBanner_1__pO(mut j: JS, var this: Int64, var p_advertisementProcessorInterface: Int64) -> Int64:
     var l_advertisementProcessorInterface: Int64 = p_advertisementProcessorInterface
-    if jt(j, jnot(j, jm_contains_1__hO(j, Advertisements__uget_bannerList(j, this), l_advertisementProcessorInterface))):
-        _ = jm_add_1__hO(j, Advertisements__uget_bannerList(j, this), l_advertisementProcessorInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xAdvertisementProcessorInterface(j, Advertisements__uget_bannerList(j, this), l_advertisementProcessorInterface))):
+        _ = jm_add_1__hO__xAdvertisementProcessorInterface(j, Advertisements__uget_bannerList(j, this), l_advertisementProcessorInterface)
         if (j.jexc != 0):
             return 0
     return 0

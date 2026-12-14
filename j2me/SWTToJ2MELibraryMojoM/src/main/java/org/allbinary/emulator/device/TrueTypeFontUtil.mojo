@@ -71,7 +71,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(mut j: JS, var this: Int64, var
                 _ = jm_setName_1__hS(j, l_image, jgetf_FONT_ATLAS(j, l_canvasStrings))
                 if (j.jexc != 0):
                     break
-                _ = TrueTypeFontUtil__uset_fontImage(j, this, jm_encapsulate_1__hO(j, TrueTypeFontUtil__uget_preResourceImageUtil(j, this), l_image))
+                _ = TrueTypeFontUtil__uset_fontImage(j, this, jm_encapsulate_1__hO__xImage(j, TrueTypeFontUtil__uget_preResourceImageUtil(j, this), l_image))
                 if (j.jexc != 0):
                     break
             elif jt(j, jm_isTextureSizeValid_1__hI(j, l_openGLCapabilities, 512)):
@@ -82,7 +82,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(mut j: JS, var this: Int64, var
                 _ = jm_setName_1__hS(j, l_image_d1, jgetf_FONT_ATLAS(j, l_canvasStrings))
                 if (j.jexc != 0):
                     break
-                _ = TrueTypeFontUtil__uset_fontImage(j, this, jm_encapsulate_1__hO(j, TrueTypeFontUtil__uget_preResourceImageUtil(j, this), l_image_d1))
+                _ = TrueTypeFontUtil__uset_fontImage(j, this, jm_encapsulate_1__hO__xImage(j, TrueTypeFontUtil__uget_preResourceImageUtil(j, this), l_image_d1))
                 if (j.jexc != 0):
                     break
             else:
@@ -93,7 +93,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(mut j: JS, var this: Int64, var
                 _ = jm_setName_1__hS(j, l_image_d2, jgetf_FONT_ATLAS(j, l_canvasStrings))
                 if (j.jexc != 0):
                     break
-                _ = TrueTypeFontUtil__uset_fontImage(j, this, jm_encapsulate_1__hO(j, TrueTypeFontUtil__uget_preResourceImageUtil(j, this), l_image_d2))
+                _ = TrueTypeFontUtil__uset_fontImage(j, this, jm_encapsulate_1__hO__xImage(j, TrueTypeFontUtil__uget_preResourceImageUtil(j, this), l_image_d2))
                 if (j.jexc != 0):
                     break
             return TrueTypeFontUtil__uget_fontImage(j, this)
@@ -139,11 +139,11 @@ def TrueTypeFontUtil__m_saveFontAtlasAsFile_0(mut j: JS, var this: Int64) -> Int
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N81788: Bool = True
+        var jfirst_N81920: Bool = True
         while True:
-            if (not jfirst_N81788):
+            if (not jfirst_N81920):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N81788 = False
+            jfirst_N81920 = False
             if (not (l_index < jr_alen(j, l_pixels))):
                 break
             _ = jr_aset(j, l_pixels, l_index, (jr_aget(j, l_pixels, l_index) & 16777215))
@@ -153,11 +153,11 @@ def TrueTypeFontUtil__m_saveFontAtlasAsFile_0(mut j: JS, var this: Int64) -> Int
         return 0
     if True:
         var l_row: Int64 = 0
-        var jfirst_N81903: Bool = True
+        var jfirst_N82035: Bool = True
         while True:
-            if (not jfirst_N81903):
+            if (not jfirst_N82035):
                 l_row = ji(j, (l_row + 1))
-            jfirst_N81903 = False
+            jfirst_N82035 = False
             if (not (l_row < l_height)):
                 break
             _ = jm_setPixels_5__hIIIAI(j, l_imageData, 0, l_row, l_width, l_pixels, ji(j, (l_row * l_width)))
@@ -202,11 +202,11 @@ def TrueTypeFontUtil__m_getFontBitmap_3__pSIO(mut j: JS, var this: Int64, var p_
     var l_y: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N82923: Bool = True
+        var jfirst_N83055: Bool = True
         while True:
-            if (not jfirst_N82923):
+            if (not jfirst_N83055):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N82923 = False
+            jfirst_N83055 = False
             if (not (l_index < TrueTypeFontUtil__uget_size(j, this))):
                 break
             _ = jr_aset(j, TrueTypeFontUtil__uget_characterArray(j, this), 0, jm_charAt_1__hI(j, TrueTypeFontUtil__uget_pattern(j, this), l_index))
@@ -255,11 +255,11 @@ def TrueTypeFontUtil__m_getFontWidths_2__pSI(mut j: JS, var this: Int64, var p_f
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N84071: Bool = True
+        var jfirst_N84203: Bool = True
         while True:
-            if (not jfirst_N84071):
+            if (not jfirst_N84203):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N84071 = False
+            jfirst_N84203 = False
             if (not (l_index < TrueTypeFontUtil__uget_size(j, this))):
                 break
             _ = jr_aset(j, TrueTypeFontUtil__uget_characterArray(j, this), 0, jm_charAt_1__hI(j, TrueTypeFontUtil__uget_pattern(j, this), l_index))

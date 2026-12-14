@@ -32,11 +32,11 @@ def DatabaseEncoder__s_encode_1__pA(mut j: JS, var p_value: Int64) -> Int64:
             break
         if True:
             var l_index: Int64 = 0
-            var jfirst_N67942: Bool = True
+            var jfirst_N69125: Bool = True
             while True:
-                if (not jfirst_N67942):
+                if (not jfirst_N69125):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N67942 = False
+                jfirst_N69125 = False
                 if (not (l_index < jr_alen(j, l_array))):
                     break
                 _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_0(j, Byte__new_1(j, jr_aget(j, l_array, l_index))))
@@ -69,7 +69,7 @@ def DatabaseEncoder__s_decode_1__pS(mut j: JS, var p_value: Int64) -> Int64:
         var l_tokenizer: Int64 = Tokenizer__new_1(j, jgetf_SPACE(j, CommonSeps__s_getInstance_0(j)))
         if (j.jexc != 0):
             break
-        var l_vector: Int64 = jm_getTokensFromString_2__hSO(j, l_tokenizer, l_value, BasicArrayListD__new_0(j))
+        var l_vector: Int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(j, l_tokenizer, l_value, BasicArrayListD__new_0(j))
         if (j.jexc != 0):
             break
         var l_size: Int64 = jm_size_0(j, l_vector)
@@ -81,11 +81,11 @@ def DatabaseEncoder__s_decode_1__pS(mut j: JS, var p_value: Int64) -> Int64:
         var l_byteOfData: Int64 = 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N68725: Bool = True
+            var jfirst_N69908: Bool = True
             while True:
-                if (not jfirst_N68725):
+                if (not jfirst_N69908):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N68725 = False
+                jfirst_N69908 = False
                 if (not (l_index < l_size)):
                     break
                 l_byteOfData = jr_aget(j, jgetf_objectArray(j, l_vector), l_index)

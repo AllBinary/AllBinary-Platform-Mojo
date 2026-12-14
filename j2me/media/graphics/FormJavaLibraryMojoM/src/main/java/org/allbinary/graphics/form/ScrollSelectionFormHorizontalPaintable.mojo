@@ -31,5 +31,5 @@ def ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII(mut j: JS, var thi
     var l_item: Int64 = p_item
     var l_dx: Int64 = p_dx
     var l_dy: Int64 = p_dy
-    return jm_paintItemHorizontal_5__hOIOII(j, ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(j, this), l_graphics, l_index, l_item, l_dx, l_dy)
+    return jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(j, ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(j, this), l_graphics, l_index, l_item, l_dx, l_dy)
 

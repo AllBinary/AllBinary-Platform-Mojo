@@ -31,7 +31,7 @@ def SingleAnalogControllerVisitor__m_process_2__pOO(mut j: JS, var this: Int64, 
     var l_analogLocationInput: Int64 = jm_getInstanceForPlayer_1__hI(j, AnalogLocationInputFactory__s_getInstance_0(j), SingleAnalogControllerVisitor__uget_playerInputId(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_process_2__hOO(j, l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+    _ = jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(j, l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
     if (j.jexc != 0):
         return 0
     return 0

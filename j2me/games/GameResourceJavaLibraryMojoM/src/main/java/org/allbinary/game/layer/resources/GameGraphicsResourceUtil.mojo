@@ -83,7 +83,7 @@ def GameGraphicsResourceUtil__m_getString_0(mut j: JS, var this: Int64) -> Int64
         l_graphicsFeature = jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(j, l_graphicsFeatureFactory)
     elif jt(j, jm_isFeature_1__hU(j, l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(j, l_graphicsFeatureFactory))):
         l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(j, l_graphicsFeatureFactory)
-    return jm_getStringForFeature_1__hO(j, this, l_graphicsFeature)
+    return jm_getStringForFeature_1__hO__xGraphicsFeature(j, this, l_graphicsFeature)
 def GameGraphicsResourceUtil__m_getStringForFeature_1__pO(mut j: JS, var this: Int64, var p_graphicsFeature: Int64) -> Int64:
     var l_graphicsFeature: Int64 = p_graphicsFeature
     var l_stringBuffer: Int64 = StringMaker__new_0(j)

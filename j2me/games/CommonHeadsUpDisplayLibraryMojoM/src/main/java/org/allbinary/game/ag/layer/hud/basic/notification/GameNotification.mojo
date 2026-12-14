@@ -48,10 +48,10 @@ def GameNotification__m_add_3__pSOO(mut j: JS, var this: Int64, var p_string: In
         _ = jm_add_1__hS(j, GameNotification__uget_stringList(j, this), l_string)
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, GameNotification__uget_timeList(j, this), l_seconds)
+        _ = jm_add_1__hO__xInteger(j, GameNotification__uget_timeList(j, this), l_seconds)
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, GameNotification__uget_colorList(j, this), l_basicColor)
+        _ = jm_add_1__hO__xBasicColor(j, GameNotification__uget_colorList(j, this), l_basicColor)
         if (j.jexc != 0):
             return 0
     return 0

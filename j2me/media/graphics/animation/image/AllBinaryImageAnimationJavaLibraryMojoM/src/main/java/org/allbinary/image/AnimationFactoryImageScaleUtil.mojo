@@ -52,7 +52,7 @@ def AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(mut j: JS, var this:
         else:
             var l_scaledWidth: Int64 = jr_d2i(j, (jd2f(j, jd(j, (jf(j, l_scaleX) * jf(j, jd2f(j, jl2d(j, l_width))))))))
             var l_scaledHeight: Int64 = jr_d2i(j, (jd2f(j, jd(j, (jf(j, l_scaleY) * jf(j, jd2f(j, jl2d(j, l_height))))))))
-            l_scaledImage = jm_scale_3__hOII(j, AnimationFactoryImageScaleUtil__uget_imageScaleUtil(j, this), l_image, l_scaledWidth, l_scaledHeight)
+            l_scaledImage = jm_scale_3__hOII__xImage_int_int(j, AnimationFactoryImageScaleUtil__uget_imageScaleUtil(j, this), l_image, l_scaledWidth, l_scaledHeight)
             if (j.jexc != 0):
                 return 0
     else:

@@ -30,13 +30,13 @@ def PathFinderGraphHackVisitor__m_visit_3__pOOO(mut j: JS, var this: Int64, var 
     var l_graph: Int64 = p_graph
     var l_startPathFindingNodeList: Int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList: Int64 = p_endPathFindingNodeList
-    _ = jm_fixStart_2__hOO(j, this, l_graph, l_startPathFindingNodeList)
+    _ = jm_fixStart_2__hOO__xAny_BasicArrayList(j, this, l_graph, l_startPathFindingNodeList)
     if (j.jexc != 0):
         return 0
-    _ = jm_fixEnd_2__hOO(j, this, l_graph, l_endPathFindingNodeList)
+    _ = jm_fixEnd_2__hOO__xAny_BasicArrayList(j, this, l_graph, l_endPathFindingNodeList)
     if (j.jexc != 0):
         return 0
-    _ = jm_fixOverPassEdges_1__hO(j, this, l_graph)
+    _ = jm_fixOverPassEdges_1__hO__xAny(j, this, l_graph)
     if (j.jexc != 0):
         return 0
     return 0

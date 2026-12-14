@@ -30,7 +30,7 @@ def DefaultGameInitializationListener__init_0(mut j: JS, var this: Int64) -> Int
     _ = jm_removeAllListeners_0(j, l_gameInitializedEventHandler)
     if (j.jexc != 0):
         return 0
-    _ = jm_addListenerInterface_1__hO(j, l_gameInitializedEventHandler, this)
+    _ = jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(j, l_gameInitializedEventHandler, this)
     if (j.jexc != 0):
         return 0
     return 0

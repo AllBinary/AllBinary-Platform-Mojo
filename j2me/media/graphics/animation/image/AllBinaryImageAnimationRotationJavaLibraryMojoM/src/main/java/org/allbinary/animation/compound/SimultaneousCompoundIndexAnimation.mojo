@@ -91,7 +91,7 @@ def SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(mut j: JS, var this: I
             jfirst_N68965 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_paintXY_3__hOII(j, jr_aget(j, SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_x, l_y)
+            _ = jm_paintXY_3__hOII__xGraphics_int_int(j, jr_aget(j, SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_x, l_y)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -109,7 +109,7 @@ def SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(mut j: JS, var
             jfirst_N69204 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_paintThreedXYZ_4__hOIII(j, jr_aget(j, SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_x, l_y, l_z)
+            _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, jr_aget(j, SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_x, l_y, l_z)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -124,7 +124,7 @@ def SimultaneousCompoundIndexAnimation__m_set_1__pO(mut j: JS, var this: Int64, 
             jfirst_N69471 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_set_1__hO(j, jr_aget(j, SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(j, this), l_index), l_gl)
+            _ = jm_set_1__hO__xGL(j, jr_aget(j, SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(j, this), l_index), l_gl)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

@@ -43,7 +43,7 @@ def DisposalUtil__m_disposeImage_1__pO(mut j: JS, var this: Int64, var p_image: 
         return 0
     if jt(j, jm_isMutable_0(j, l_image)):
         var l_mutableImage: Int64 = l_image
-        _ = jm_disposeResource_1__hO(j, this, jm_getImage_0(j, l_mutableImage))
+        _ = jm_disposeResource_1__hO__xResource(j, this, jm_getImage_0(j, l_mutableImage))
         if (j.jexc != 0):
             return 0
     else:

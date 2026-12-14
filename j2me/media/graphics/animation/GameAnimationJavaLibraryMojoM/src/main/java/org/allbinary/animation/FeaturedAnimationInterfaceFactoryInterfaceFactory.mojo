@@ -55,11 +55,11 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII(
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N69182: Bool = True
+        var jfirst_N69194: Bool = True
         while True:
-            if (not jfirst_N69182):
+            if (not jfirst_N69194):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N69182 = False
+            jfirst_N69194 = False
             if (not (l_index < l_size)):
                 break
             var l_featureInterface: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -98,18 +98,18 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
     var l_animationInterfaceFactoryInterface: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70174: Bool = True
+        var jfirst_N70186: Bool = True
         while True:
-            if (not jfirst_N70174):
+            if (not jfirst_N70186):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70174 = False
+            jfirst_N70186 = False
             if (not (l_index < l_size)):
                 break
             l_featureInterface = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
             if (j.jexc != 0):
                 break
             if jt(j, jm_isFeature_0(j, l_featureInterface)):
-                _ = jm_add_1__hO(j, l_resourceTypeAvailableList, l_featureInterface)
+                _ = jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(j, l_resourceTypeAvailableList, l_featureInterface)
                 if (j.jexc != 0):
                     break
                 l_animationInterfaceFactoryInterface = jm_getBasicAnimationInterfaceFactoryInstance_1__hS(j, l_featureInterface, l_resource)
@@ -148,11 +148,11 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
             return 0
         if True:
             var l_index_d1: Int64 = 0
-            var jfirst_N71419: Bool = True
+            var jfirst_N71431: Bool = True
             while True:
-                if (not jfirst_N71419):
+                if (not jfirst_N71431):
                     l_index_d1 = ji(j, (l_index_d1 + 1))
-                jfirst_N71419 = False
+                jfirst_N71431 = False
                 if (not (l_index_d1 < l_size2)):
                     break
                 _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_0(j, jm_get_1__hI(j, l_resourceTypeAvailableList, l_index_d1)))
@@ -171,11 +171,11 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
             return 0
         if True:
             var l_index_d2: Int64 = 0
-            var jfirst_N71660: Bool = True
+            var jfirst_N71672: Bool = True
             while True:
-                if (not jfirst_N71660):
+                if (not jfirst_N71672):
                     l_index_d2 = ji(j, (l_index_d2 + 1))
-                jfirst_N71660 = False
+                jfirst_N71672 = False
                 if (not (l_index_d2 < l_size)):
                     break
                 _ = jm_append_1__hS(j, l_stringBuffer, jgetf_NEW_LINE(j, CommonSeps__s_getInstance_0(j)))
@@ -185,7 +185,7 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
                 if (j.jexc != 0):
                     break
                 if jt(j, jm_isFeature_0(j, l_featureInterface)):
-                    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_featureInterface))
+                    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(j, StringUtil__s_getInstance_0(j), l_featureInterface))
                     if (j.jexc != 0):
                         break
                     _ = jm_append_1__hS(j, l_stringBuffer, l_HAS_KEY)
@@ -208,11 +208,11 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
             return 0
         if True:
             var l_index_d3: Int64 = 0
-            var jfirst_N70538: Bool = True
+            var jfirst_N70550: Bool = True
             while True:
-                if (not jfirst_N70538):
+                if (not jfirst_N70550):
                     l_index_d3 = ji(j, (l_index_d3 + 1))
-                jfirst_N70538 = False
+                jfirst_N70550 = False
                 if (not (l_index_d3 < l_size)):
                     break
                 l_featureInterface = jr_aget(j, jgetf_objectArray(j, l_list), l_index_d3)

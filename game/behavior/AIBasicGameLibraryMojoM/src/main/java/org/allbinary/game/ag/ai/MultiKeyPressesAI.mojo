@@ -47,11 +47,11 @@ def MultiKeyPressesAI__m_update_0(mut j: JS, var this: Int64) -> Int64:
     if jt(j, jm_isOn_0(j, this)):
         if True:
             var l_index: Int64 = 0
-            var jfirst_N71785: Bool = True
+            var jfirst_N71843: Bool = True
             while True:
-                if (not jfirst_N71785):
+                if (not jfirst_N71843):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N71785 = False
+                jfirst_N71843 = False
                 if (not (l_index < l_size)):
                     break
                 var l_key: Int64 = jm_intValue_0(j, jr_aget(j, l_keys, l_index))
@@ -66,11 +66,11 @@ def MultiKeyPressesAI__m_update_0(mut j: JS, var this: Int64) -> Int64:
     else:
         if True:
             var l_index_d1: Int64 = 0
-            var jfirst_N71564: Bool = True
+            var jfirst_N71622: Bool = True
             while True:
-                if (not jfirst_N71564):
+                if (not jfirst_N71622):
                     l_index_d1 = ji(j, (l_index_d1 + 1))
-                jfirst_N71564 = False
+                jfirst_N71622 = False
                 if (not (l_index_d1 < l_size)):
                     break
                 var l_key_d1: Int64 = jm_intValue_0(j, jr_aget(j, l_keys, l_index_d1))

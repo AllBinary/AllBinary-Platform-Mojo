@@ -66,7 +66,7 @@ def HighScoresHelper2__m_selectHighScores_0(mut j: JS, var this: Int64) -> Int64
         l_index = ji(j, (l_index + 1))
     if (j.jexc != 0):
         return 0
-    _ = jm_setSelectedHighScores_1__hO(j, this, l_highScores)
+    _ = jm_setSelectedHighScores_1__hO__xHighScores(j, this, l_highScores)
     if (j.jexc != 0):
         return 0
     return 0

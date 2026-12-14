@@ -41,13 +41,13 @@ def PlayerComposite__new_2(mut j: JS, var p_player: Int64, var p_repeatTime: Int
     return this
 def PlayerComposite__m_addPlayerListener_1__pO(mut j: JS, var this: Int64, var p_playerListener: Int64) -> Int64:
     var l_playerListener: Int64 = p_playerListener
-    _ = jm_addPlayerListener_1__hO(j, PlayerComposite__uget_player(j, this), l_playerListener)
+    _ = jm_addPlayerListener_1__hO__xPlayerListener(j, PlayerComposite__uget_player(j, this), l_playerListener)
     if (j.jexc != 0):
         return 0
     return 0
 def PlayerComposite__m_removePlayerListener_1__pO(mut j: JS, var this: Int64, var p_playerListener: Int64) -> Int64:
     var l_playerListener: Int64 = p_playerListener
-    _ = jm_removePlayerListener_1__hO(j, PlayerComposite__uget_player(j, this), l_playerListener)
+    _ = jm_removePlayerListener_1__hO__xPlayerListener(j, PlayerComposite__uget_player(j, this), l_playerListener)
     if (j.jexc != 0):
         return 0
     return 0
@@ -71,7 +71,7 @@ def PlayerComposite__m_getTimeBase_0(mut j: JS, var this: Int64) -> Int64:
     return jm_getTimeBase_0(j, (PlayerComposite__uget_player(j, this)))
 def PlayerComposite__m_setTimeBase_1__pO(mut j: JS, var this: Int64, var p_timeBase: Int64) -> Int64:
     var l_timeBase: Int64 = p_timeBase
-    _ = jm_setTimeBase_1__hO(j, (PlayerComposite__uget_player(j, this)), l_timeBase)
+    _ = jm_setTimeBase_1__hO__xTimeBase(j, (PlayerComposite__uget_player(j, this)), l_timeBase)
     if (j.jexc != 0):
         return 0
     return 0

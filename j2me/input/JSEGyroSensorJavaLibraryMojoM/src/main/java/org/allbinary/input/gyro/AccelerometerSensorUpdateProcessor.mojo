@@ -26,11 +26,11 @@ def AccelerometerSensorUpdateProcessor__m_process_0(mut j: JS, var this: Int64) 
     if (j.jexc != 0):
         return 0
     if jt(j, jm_isFeature_1__hU(j, Features__s_getInstance_0(j), jgetf_ORIENTATION_SENSORS(j, l_sensorFeatureFactory))):
-        _ = jm_setCompleteMotionGestureInputEventListener_1__hO(j, AccelerometerSensorFactory__s_getInstance_0(j), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0(j))
+        _ = jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(j, AccelerometerSensorFactory__s_getInstance_0(j), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0(j))
         if (j.jexc != 0):
             return 0
     elif jt(j, jm_isFeature_1__hU(j, Features__s_getInstance_0(j), jgetf_SIMULATED_ORIENTATION_SENSORS(j, l_sensorFeatureFactory))):
-        _ = jm_setCompleteMotionGestureInputEventListener_1__hO(j, AccelerometerSensorFactory__s_getInstance_0(j), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0(j))
+        _ = jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(j, AccelerometerSensorFactory__s_getInstance_0(j), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0(j))
         if (j.jexc != 0):
             return 0
     elif jt(j, jm_isFeature_1__hU(j, Features__s_getInstance_0(j), jgetf_NO_ORIENTATION(j, l_sensorFeatureFactory))):

@@ -27,7 +27,7 @@ def SingleLayerLayerProcessor__m_process_1__pO(mut j: JS, var this: Int64, var p
     var l_layerManager: Int64 = jm_getLayerManager_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_processAt_3__hOOI(j, this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(j, l_layerManager, 0), 0)
+    _ = jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(j, this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(j, l_layerManager, 0), 0)
     if (j.jexc != 0):
         return 0
     return 0

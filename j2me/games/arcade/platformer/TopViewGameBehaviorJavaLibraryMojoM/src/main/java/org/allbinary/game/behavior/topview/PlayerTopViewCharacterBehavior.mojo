@@ -32,7 +32,7 @@ def PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(mut j: JS, var thi
     var l_y: Int64 = p_y
     var l_geographicMapInterfaceArray: Int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    _ = jm_fireEvent_1__hU(j, TrackingEventHandler__s_getInstance_0(j), jm_getNextInstance_1__hO(j, TrackingEventCircularStaticPool__s_getInstance_0(j), l_layer))
+    _ = jm_fireEvent_1__hU(j, TrackingEventHandler__s_getInstance_0(j), jm_getNextInstance_1__hO__xAllBinaryLayer(j, TrackingEventCircularStaticPool__s_getInstance_0(j), l_layer))
     if (j.jexc != 0):
         return 0
     return 0

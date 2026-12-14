@@ -85,7 +85,7 @@ def VectorMirrorGenerator__m_getInstance_2__pAI(mut j: JS, var this: Int64, var 
                             break
                 if (j.jexc != 0):
                     break
-                _ = jm_add_1__hO(j, l_pointsBasicArrayList, l_pointBasicArrayList)
+                _ = jm_add_1__hO__xBasicArrayList(j, l_pointsBasicArrayList, l_pointBasicArrayList)
                 if (j.jexc != 0):
                     break
         if (j.jexc != 0):
@@ -99,12 +99,12 @@ def VectorMirrorGenerator__m_getInstance_2__pAI(mut j: JS, var this: Int64, var 
                 jfirst_N69097 = False
                 if (not (l_index_d1 < jr_alen(j, l_points))):
                     break
-                _ = jm_add_1__hU(j, l_pointsBasicArrayList, jm_getInstance_2__hOI(j, this, jr_aget(j, jgetf_objectArray(j, l_pointsBasicArrayList), l_index_d1), l_width))
+                _ = jm_add_1__hU(j, l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(j, this, jr_aget(j, jgetf_objectArray(j, l_pointsBasicArrayList), l_index_d1), l_width))
                 if (j.jexc != 0):
                     break
         if (j.jexc != 0):
             break
-        var l_newPoints: Int64 = jm_toAnimationArrayFromListOfPointList_1__hO(j, VectorMirrorGenerator__uget_vectorAnimationUtil(j, this), l_pointsBasicArrayList)
+        var l_newPoints: Int64 = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(j, VectorMirrorGenerator__uget_vectorAnimationUtil(j, this), l_pointsBasicArrayList)
         if (j.jexc != 0):
             break
         return l_newPoints

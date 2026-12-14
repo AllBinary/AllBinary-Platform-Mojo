@@ -49,16 +49,16 @@ def GameConfiguration__init_4(mut j: JS, var this: Int64, var p_name: Int64, var
     _ = jm_setName_1__hS(j, this, l_name)
     if (j.jexc != 0):
         return 0
-    _ = jm_setDefaultValue_1__hO(j, this, l_defaultValue)
+    _ = jm_setDefaultValue_1__hO__xInteger(j, this, l_defaultValue)
     if (j.jexc != 0):
         return 0
     _ = GameConfiguration__uset_value(j, this, jm_getDefaultValue_0(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_setMinValue_1__hO(j, this, l_minValue)
+    _ = jm_setMinValue_1__hO__xInteger(j, this, l_minValue)
     if (j.jexc != 0):
         return 0
-    _ = jm_setMaxValue_1__hO(j, this, l_maxValue)
+    _ = jm_setMaxValue_1__hO__xInteger(j, this, l_maxValue)
     if (j.jexc != 0):
         return 0
     _ = jm_put_2__hSO(j, jm_getHashtable_0(j, GameConfigurationSingleton__s_getInstance_0(j)), jm_getName_0(j, this), this)
@@ -77,7 +77,7 @@ def GameConfiguration__m_setValue_1__pO(mut j: JS, var this: Int64, var p_value:
     if (GameConfiguration__uget_value(j, this) != l_value):
         var l_oldValue: Int64 = GameConfiguration__uget_value(j, this)
         _ = GameConfiguration__uset_value(j, this, l_value)
-        _ = jm_fireEvent_1__hO(j, GameFeatureEventHandler__s_getInstance_0(j), GameFeatureEvent__new_2(j, this, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), GameConfiguration__uget_name(j, this)), jr_str(j, " value: from: ")), jm_intValue_0(j, l_oldValue)), jr_str(j, " to ")), jm_intValue_0(j, GameConfiguration__uget_value(j, this))))))
+        _ = jm_fireEvent_1__hO__xGameFeatureEvent(j, GameFeatureEventHandler__s_getInstance_0(j), GameFeatureEvent__new_2(j, this, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), GameConfiguration__uget_name(j, this)), jr_str(j, " value: from: ")), jm_intValue_0(j, l_oldValue)), jr_str(j, " to ")), jm_intValue_0(j, GameConfiguration__uget_value(j, this))))))
         if (j.jexc != 0):
             return 0
     return 0

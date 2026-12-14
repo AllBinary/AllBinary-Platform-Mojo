@@ -32,7 +32,7 @@ def OpenGLOptions__m_init_0(mut j: JS, var this: Int64) -> Int64:
         _ = jm_add_1__hU(j, l_openGLMultipleList, jgetf_OPENGL(j, l_openGLFeatureFactory))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_2__hSO(j, GameFeatureChoiceGroups__s_getMultipleInstance_0(j), jr_str(j, "OpenGL (Complete Restart)"), l_openGLMultipleList)
+        _ = jm_add_2__hSO__xString_BasicArrayList(j, GameFeatureChoiceGroups__s_getMultipleInstance_0(j), jr_str(j, "OpenGL (Complete Restart)"), l_openGLMultipleList)
         if (j.jexc != 0):
             return 0
         var l_openGLVersionSelectorMultipleList: Int64 = BasicArrayListD__new_0(j)
@@ -44,7 +44,7 @@ def OpenGLOptions__m_init_0(mut j: JS, var this: Int64) -> Int64:
         _ = jm_add_1__hU(j, l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(j, l_openGLFeatureFactory))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_2__hSO(j, GameFeatureChoiceGroups__s_getExclusiveInstance_0(j), jr_str(j, "OpenGL Version Selector"), l_openGLVersionSelectorMultipleList)
+        _ = jm_add_2__hSO__xString_BasicArrayList(j, GameFeatureChoiceGroups__s_getExclusiveInstance_0(j), jr_str(j, "OpenGL Version Selector"), l_openGLVersionSelectorMultipleList)
         if (j.jexc != 0):
             return 0
         var l_openGLImageColorMultipleList: Int64 = BasicArrayListD__new_0(j)
@@ -56,7 +56,7 @@ def OpenGLOptions__m_init_0(mut j: JS, var this: Int64) -> Int64:
         _ = jm_add_1__hU(j, l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(j, l_openGLFeatureFactory))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_2__hSO(j, GameFeatureChoiceGroups__s_getExclusiveInstance_0(j), jr_str(j, "OpenGL Image Color RGBA"), l_openGLImageColorMultipleList)
+        _ = jm_add_2__hSO__xString_BasicArrayList(j, GameFeatureChoiceGroups__s_getExclusiveInstance_0(j), jr_str(j, "OpenGL Image Color RGBA"), l_openGLImageColorMultipleList)
         if (j.jexc != 0):
             return 0
     return 0

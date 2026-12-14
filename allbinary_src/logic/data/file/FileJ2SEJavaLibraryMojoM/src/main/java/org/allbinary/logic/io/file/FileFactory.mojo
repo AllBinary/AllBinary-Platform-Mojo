@@ -39,7 +39,7 @@ def FileFactory__m_getInstance_1__pS(mut j: JS, var this: Int64, var p_filePath:
 def FileFactory__m_getInstance_2__pOS(mut j: JS, var this: Int64, var p_file: Int64, var p_childFilePath: Int64) -> Int64:
     var l_file: Int64 = p_file
     var l_childFilePath: Int64 = p_childFilePath
-    return AbFile__s_createAbFileWithChild_2__hOS(j, l_file, l_childFilePath)
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(j, l_file, l_childFilePath)
 def FileFactory__m_isFile_1__pS(mut j: JS, var this: Int64, var p_path: Int64) -> Int64:
     var l_path: Int64 = p_path
     var l_file: Int64 = AbFile__s_createAbFile_1__hS(j, l_path)

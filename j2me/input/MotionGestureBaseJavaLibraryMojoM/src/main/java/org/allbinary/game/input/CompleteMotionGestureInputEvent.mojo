@@ -30,7 +30,7 @@ def CompleteMotionGestureInputEvent__init_2(mut j: JS, var this: Int64, var p_na
     if (j.jexc != 0):
         return 0
     while True:
-        _ = jm_setMotionGestureInput_1__hO(j, this, l_motionGestureInput)
+        _ = jm_setMotionGestureInput_1__hO__xMotionGestureInput(j, this, l_motionGestureInput)
         if (j.jexc != 0):
             break
         break

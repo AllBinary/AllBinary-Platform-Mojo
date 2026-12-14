@@ -33,17 +33,17 @@ def ComboSequenceAI__m_processAI_1__pO(mut j: JS, var this: Int64, var p_allBina
     var l_size: Int64 = jr_alen(j, l_artificialIntelligenceInterfaceArray)
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70244: Bool = True
+        var jfirst_N70259: Bool = True
         while True:
-            if (not jfirst_N70244):
+            if (not jfirst_N70259):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70244 = False
+            jfirst_N70259 = False
             if (not (l_index < l_size)):
                 break
             _ = jm_setIndex_1__hI(j, this, l_index)
             if (j.jexc != 0):
                 break
-            _ = SequenceAI__m_processAI_1__hO(j, this, l_allBinaryLayerManager)
+            _ = SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(j, this, l_allBinaryLayerManager)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

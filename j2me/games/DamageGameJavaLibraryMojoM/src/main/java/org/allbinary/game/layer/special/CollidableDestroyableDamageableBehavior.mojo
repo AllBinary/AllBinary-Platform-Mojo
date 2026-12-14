@@ -31,7 +31,7 @@ def CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(mut j: JS, var
     var l_ownerLayer: Int64 = p_ownerLayer
     var l_collisionLayer: Int64 = p_collisionLayer
     if (jr_aget(j, jm_getGroupInterface_0(j, l_ownerLayer), 0) != jr_aget(j, jm_getGroupInterface_0(j, l_collisionLayer), 0)):
-        return CollidableBaseBehavior__m_isCollision_2__hOO(j, this, l_ownerLayer, l_collisionLayer)
+        return CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, this, l_ownerLayer, l_collisionLayer)
     return 0
 def CollidableDestroyableDamageableBehavior__m_collide_2__pOO(mut j: JS, var this: Int64, var p_ownerLayer: Int64, var p_collidableInterfaceCompositeInterface: Int64) -> Int64:
     var l_ownerLayer: Int64 = p_ownerLayer

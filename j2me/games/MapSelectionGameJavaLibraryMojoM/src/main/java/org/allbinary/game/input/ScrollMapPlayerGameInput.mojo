@@ -200,11 +200,11 @@ def ScrollMapPlayerGameInput__m_processInput_1__pO(mut j: JS, var this: Int64, v
         var l_key: Int64 = 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N81940: Bool = True
+            var jfirst_N82018: Bool = True
             while True:
-                if (not jfirst_N81940):
+                if (not jfirst_N82018):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N81940 = False
+                jfirst_N82018 = False
                 if (not (l_index < l_size)):
                     break
                 var l_gameKeyEvent: Int64 = jm_get_1__hI(j, ScrollMapPlayerGameInput__uget_inputList(j, this), l_index)

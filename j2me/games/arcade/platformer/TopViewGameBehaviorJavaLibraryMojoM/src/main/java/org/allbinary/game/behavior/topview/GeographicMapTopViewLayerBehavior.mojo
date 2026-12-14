@@ -87,11 +87,11 @@ def GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(mut j: JS, var thi
     var l_basicTopViewGeographicMapCellTypeFactory: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N72557: Bool = True
+        var jfirst_N72572: Bool = True
         while True:
-            if (not jfirst_N72557):
+            if (not jfirst_N72572):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N72557 = False
+            jfirst_N72572 = False
             if (not (l_index < l_size)):
                 break
             l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(j, jr_aget(j, l_geographicMapInterfaceArray, l_index))
@@ -109,11 +109,11 @@ def GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(mut j: JS, var this: In
     var l_basicTopViewGeographicMapCellTypeFactory: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N72922: Bool = True
+        var jfirst_N72937: Bool = True
         while True:
-            if (not jfirst_N72922):
+            if (not jfirst_N72937):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N72922 = False
+            jfirst_N72937 = False
             if (not (l_index < l_size)):
                 break
             l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(j, jr_aget(j, l_geographicMapInterfaceArray, l_index))

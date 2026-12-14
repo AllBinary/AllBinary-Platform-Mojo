@@ -75,16 +75,16 @@ def PersistentInputMapping__m_setDefault_1__pO(mut j: JS, var this: Int64, var p
     _ = jm_addMapping_1__hO(j, jm_getInputMapping_0(j, this), jm_getDefault_0(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_save_1__hO(j, this, l_abeClientInformation)
+    _ = jm_save_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation)
     if (j.jexc != 0):
         return 0
     return 0
 def PersistentInputMapping__m_update_1__pO(mut j: JS, var this: Int64, var p_abeClientInformation: Int64) -> Int64:
     var l_abeClientInformation: Int64 = p_abeClientInformation
-    _ = jm_deleteAll_1__hO(j, PersistentInputMapping__uget_inputPersistance(j, this), l_abeClientInformation)
+    _ = jm_deleteAll_1__hO__xAbeClientInformationInterface(j, PersistentInputMapping__uget_inputPersistance(j, this), l_abeClientInformation)
     if (j.jexc != 0):
         return 0
-    _ = jm_save_1__hO(j, this, l_abeClientInformation)
+    _ = jm_save_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation)
     if (j.jexc != 0):
         return 0
     return 0
@@ -107,7 +107,7 @@ def PersistentInputMapping__m_init_1__pO(mut j: JS, var this: Int64, var p_abeCl
     if (j.jexc != 0):
         return 0
     while True:
-        _ = jm_loadAll_1__hO(j, PersistentInputMapping__uget_inputPersistance(j, this), l_abeClientInformation)
+        _ = jm_loadAll_1__hO__xAbeClientInformationInterface(j, PersistentInputMapping__uget_inputPersistance(j, this), l_abeClientInformation)
         if (j.jexc != 0):
             break
         break
@@ -117,13 +117,13 @@ def PersistentInputMapping__m_init_1__pO(mut j: JS, var this: Int64, var p_abeCl
         _ = PreLogUtil__s_putOE_4__hSOSU(j, jgetf_EXCEPTION(j, PersistentInputMapping__uget_commonStrings(j, this)), this, jgetf_INIT(j, PersistentInputMapping__uget_commonStrings(j, this)), l_e)
         if (j.jexc != 0):
             return 0
-        _ = jm_deleteRecoreStore_1__hO(j, PersistentInputMapping__uget_inputPersistance(j, this), l_abeClientInformation)
+        _ = jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(j, PersistentInputMapping__uget_inputPersistance(j, this), l_abeClientInformation)
         if (j.jexc != 0):
             return 0
-        _ = jm_setDefault_1__hO(j, this, l_abeClientInformation)
+        _ = jm_setDefault_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation)
         if (j.jexc != 0):
             return 0
-        _ = jm_loadAll_1__hO(j, PersistentInputMapping__uget_inputPersistance(j, this), l_abeClientInformation)
+        _ = jm_loadAll_1__hO__xAbeClientInformationInterface(j, PersistentInputMapping__uget_inputPersistance(j, this), l_abeClientInformation)
         if (j.jexc != 0):
             return 0
     if (j.jexc != 0):
@@ -141,11 +141,11 @@ def PersistentInputMapping__m_init_1__pO(mut j: JS, var this: Int64, var p_abeCl
     var l_gameActionInput: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N72047: Bool = True
+        var jfirst_N72090: Bool = True
         while True:
-            if (not jfirst_N72047):
+            if (not jfirst_N72090):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N72047 = False
+            jfirst_N72090 = False
             if (not (l_index < l_size)):
                 break
             l_hashtable = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
@@ -154,15 +154,15 @@ def PersistentInputMapping__m_init_1__pO(mut j: JS, var this: Int64, var p_abeCl
             l_enumeration = jm_keys_0(j, l_hashtable)
             if (j.jexc != 0):
                 break
-            while jt(j, jm_hasMoreElements_1__hO(j, PersistentInputMapping__uget_enumerationUtil(j, this), l_enumeration)):
-                l_mappedToInput = jm_nextElement_1__hO(j, PersistentInputMapping__uget_enumerationUtil(j, this), l_enumeration)
+            while jt(j, jm_hasMoreElements_1__hO__xEnumeration(j, PersistentInputMapping__uget_enumerationUtil(j, this), l_enumeration)):
+                l_mappedToInput = jm_nextElement_1__hO__xEnumeration(j, PersistentInputMapping__uget_enumerationUtil(j, this), l_enumeration)
                 if (j.jexc != 0):
                     break
-                l_gameActionInput = jm_get_1__hO(j, l_hashtable, l_mappedToInput)
+                l_gameActionInput = jm_get_1__hO__xInput(j, l_hashtable, l_mappedToInput)
                 if (j.jexc != 0):
                     break
                 l_totalMappedTo = ji(j, (l_totalMappedTo + 1))
-                _ = jm_add_2__hOO(j, jm_getInputMapping_0(j, this), l_gameActionInput, l_mappedToInput)
+                _ = jm_add_2__hOO__xInput_Input(j, jm_getInputMapping_0(j, this), l_gameActionInput, l_mappedToInput)
                 if (j.jexc != 0):
                     break
             if (j.jexc != 0):

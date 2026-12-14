@@ -71,11 +71,11 @@ def RTSPlayerGameInput__new_7(mut j: JS, var p_gameCanvas: Int64, var p_inputLis
     return this
 def RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(mut j: JS, var this: Int64, var p_allBinaryGameLayerManager: Int64) -> Int64:
     var l_allBinaryGameLayerManager: Int64 = p_allBinaryGameLayerManager
-    _ = jm_setAllBinaryGameLayerManager_1__hO(j, RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(j, this), l_allBinaryGameLayerManager)
+    _ = jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(j, this), l_allBinaryGameLayerManager)
     if (j.jexc != 0):
         return 0
     if (RTSPlayerGameInput__uget_selectedRtsFormInput(j, this) != NullRTSFormInputFactory__s_getInstance_0(j)):
-        _ = jm_setAllBinaryGameLayerManager_1__hO(j, RTSPlayerGameInput__uget_selectedRtsFormInput(j, this), l_allBinaryGameLayerManager)
+        _ = jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(j, RTSPlayerGameInput__uget_selectedRtsFormInput(j, this), l_allBinaryGameLayerManager)
         if (j.jexc != 0):
             return 0
     return 0
@@ -152,7 +152,7 @@ def RTSPlayerGameInput__m_initInputProcessors_0(mut j: JS, var this: Int64) -> I
 def RTSPlayerGameInput__m_processInput_1__pO(mut j: JS, var this: Int64, var p_layerManager: Int64) -> Int64:
     var l_layerManager: Int64 = p_layerManager
     while True:
-        _ = jm_processMotionInput_1__hO(j, this, l_layerManager)
+        _ = jm_processMotionInput_1__hO__xAllBinaryLayerManager(j, this, l_layerManager)
         if (j.jexc != 0):
             break
         var l_size: Int64 = jm_size_0(j, RTSPlayerGameInput__uget_inputList(j, this))
@@ -161,11 +161,11 @@ def RTSPlayerGameInput__m_processInput_1__pO(mut j: JS, var this: Int64, var p_l
         var l_key: Int64 = 0
         if True:
             var l_index: Int64 = 0
-            var jfirst_N97708: Bool = True
+            var jfirst_N97809: Bool = True
             while True:
-                if (not jfirst_N97708):
+                if (not jfirst_N97809):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N97708 = False
+                jfirst_N97809 = False
                 if (not (l_index < l_size)):
                     break
                 var l_gameKeyEvent: Int64 = jm_get_1__hI(j, RTSPlayerGameInput__uget_inputList(j, this), l_index)
@@ -180,10 +180,10 @@ def RTSPlayerGameInput__m_processInput_1__pO(mut j: JS, var this: Int64, var p_l
                 _ = jm_processInputKey_1__hI(j, jm_getSelectedBuildingPlayerGameInput_0(j, this), l_key)
                 if (j.jexc != 0):
                     break
-                _ = jm_processEvent_2__hOO(j, jr_aget(j, RTSPlayerGameInput__uget_inputProcessorArray(j, this), l_key), l_layerManager, l_gameKeyEvent)
+                _ = jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(j, jr_aget(j, RTSPlayerGameInput__uget_inputProcessorArray(j, this), l_key), l_layerManager, l_gameKeyEvent)
                 if (j.jexc != 0):
                     break
-                _ = jm_processEvent_2__hOO(j, jr_aget(j, RTSPlayerGameInput__uget_removeInputProcessorArray(j, this), l_key), l_layerManager, l_gameKeyEvent)
+                _ = jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(j, jr_aget(j, RTSPlayerGameInput__uget_removeInputProcessorArray(j, this), l_key), l_layerManager, l_gameKeyEvent)
                 if (j.jexc != 0):
                     break
         if (j.jexc != 0):
@@ -236,7 +236,7 @@ def RTSPlayerGameInput__m_select_1__pO(mut j: JS, var this: Int64, var p_motionG
         _ = jm_add_1__hU(j, SecondaryPlayerQueueFactory__s_getInstance_0(j), SelectSound__s_getInstance_0(j))
         if (j.jexc != 0):
             return 0
-        var l_layer: Int64 = jm_getLayerInterface_1__hO(j, RTSPlayerGameInput__uget_layerPositionFinderInterface(j, this), l_geographicMapCellPosition)
+        var l_layer: Int64 = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(j, RTSPlayerGameInput__uget_layerPositionFinderInterface(j, this), l_geographicMapCellPosition)
         if (j.jexc != 0):
             return 0
         if (l_layer == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(j)):
@@ -248,7 +248,7 @@ def RTSPlayerGameInput__m_select_1__pO(mut j: JS, var this: Int64, var p_motionG
             if (j.jexc != 0):
                 return 0
         var l_foundRTSLayer: Int64 = l_layer
-        _ = jm_setSelectedRTSLayer_2__hOO(j, this, l_foundRTSLayer, l_geographicMapCellPosition)
+        _ = jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(j, this, l_foundRTSLayer, l_geographicMapCellPosition)
         if (j.jexc != 0):
             return 0
     else:
@@ -262,7 +262,7 @@ def RTSPlayerGameInput__m_select_1__pO(mut j: JS, var this: Int64, var p_motionG
 def RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(mut j: JS, var this: Int64, var p_rtsLayer: Int64, var p_geographicMapCellPosition: Int64) -> Int64:
     var l_rtsLayer: Int64 = p_rtsLayer
     var l_geographicMapCellPosition: Int64 = p_geographicMapCellPosition
-    _ = jm_setSelectedRTSLayer_1__hO(j, jm_getSelectedBuildingPlayerGameInput_0(j, this), l_rtsLayer)
+    _ = jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(j, jm_getSelectedBuildingPlayerGameInput_0(j, this), l_rtsLayer)
     if (j.jexc != 0):
         return 0
     return 0
@@ -291,11 +291,11 @@ def RTSPlayerGameInput__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics
     if (jm_size_0(j, l_list) > 0):
         if True:
             var l_index: Int64 = ji(j, (jm_size_0(j, l_list) - 1))
-            var jfirst_N100237: Bool = True
+            var jfirst_N100338: Bool = True
             while True:
-                if (not jfirst_N100237):
+                if (not jfirst_N100338):
                     l_index = ji(j, (l_index - 1))
-                jfirst_N100237 = False
+                jfirst_N100338 = False
                 if (not (l_index >= 0)):
                     break
                 var l_rtsLayer: Int64 = jm_get_1__hI(j, l_list, l_index)
@@ -334,7 +334,7 @@ def RTSPlayerGameInput__m_getSelectedRtsFormInput_0(mut j: JS, var this: Int64) 
     return RTSPlayerGameInput__uget_selectedRtsFormInput(j, this)
 def RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(mut j: JS, var this: Int64, var p_selectedRtsFormInput: Int64) -> Int64:
     var l_selectedRtsFormInput: Int64 = p_selectedRtsFormInput
-    _ = jm_putF_3__hSOS(j, RTSPlayerGameInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "RTSFormInput: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_selectedRtsFormInput))), this, jr_str(j, "setSelectedRtsFormInput"))
+    _ = jm_putF_3__hSOS(j, RTSPlayerGameInput__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "RTSFormInput: ")), jm_toString_1__hO__xRTSFormInput(j, StringUtil__s_getInstance_0(j), l_selectedRtsFormInput))), this, jr_str(j, "setSelectedRtsFormInput"))
     if (j.jexc != 0):
         return 0
     _ = RTSPlayerGameInput__uset_selectedRtsFormInput(j, this, l_selectedRtsFormInput)

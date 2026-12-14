@@ -83,7 +83,7 @@ def AllBinaryMediaManager__s_createPlayer_1__pS(mut j: JS, var p_resource: Int64
             var l_inputStream: Int64 = jm_getResourceAsStream_1__hS(j, ResourceUtil__s_getInstance_0(j), l_resource)
             if (j.jexc != 0):
                 return 0
-            return jm_createPlayerFromInputStream_2__hOS(j, MIDPUtil__s_getInstance_0(j), l_inputStream, jm_getName_0(j, jgetf_MIME_AUDIO_WAV(j, AudioContentTypeDataFactory__s_getInstance_0(j))))
+            return jm_createPlayerFromInputStream_2__hOS__xInputStream_String(j, MIDPUtil__s_getInstance_0(j), l_inputStream, jm_getName_0(j, jgetf_MIME_AUDIO_WAV(j, AudioContentTypeDataFactory__s_getInstance_0(j))))
     else:
         return NoPlayer__sget_NO_PLAYER(j)
     return 0

@@ -26,7 +26,7 @@ def MotionEventCircularPool__init_1(mut j: JS, var this: Int64, var p_id: Int64)
     if (j.jexc != 0):
         return 0
     _ = MotionEventCircularPool__initFields(j, this)
-    _ = jm_initAllBinaryEventCircularPool_1__hO(j, MotionEventCircularPool__uget_eventPool(j, this), MotionEventFactory__new_2(j, MotionEventCircularPool__uget_eventPool(j, this), l_id))
+    _ = jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(j, MotionEventCircularPool__uget_eventPool(j, this), MotionEventFactory__new_2(j, MotionEventCircularPool__uget_eventPool(j, this), l_id))
     if (j.jexc != 0):
         return 0
     return 0

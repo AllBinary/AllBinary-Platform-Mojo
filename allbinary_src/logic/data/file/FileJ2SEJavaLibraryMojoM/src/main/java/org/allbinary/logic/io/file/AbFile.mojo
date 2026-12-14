@@ -107,15 +107,15 @@ def AbFile__m_list_0(mut j: JS, var this: Int64) -> Int64:
     return jm_list_0(j, AbFile__uget_file(j, this))
 def AbFile__m_listWithFilter_1__pO(mut j: JS, var this: Int64, var p_filter: Int64) -> Int64:
     var l_filter: Int64 = p_filter
-    return jm_list_1__hO(j, AbFile__uget_file(j, this), l_filter)
+    return jm_list_1__hO__xFilenameFilter(j, AbFile__uget_file(j, this), l_filter)
 def AbFile__m_listFiles_0(mut j: JS, var this: Int64) -> Int64:
     return jm_listFiles_0(j, AbFile__uget_file(j, this))
 def AbFile__m_listFilesFileNameFilter_1__pO(mut j: JS, var this: Int64, var p_filter: Int64) -> Int64:
     var l_filter: Int64 = p_filter
-    return jm_listFiles_1__hO(j, AbFile__uget_file(j, this), l_filter)
+    return jm_listFiles_1__hO__xFilenameFilter(j, AbFile__uget_file(j, this), l_filter)
 def AbFile__m_listFilesFileFilter_1__pO(mut j: JS, var this: Int64, var p_filter: Int64) -> Int64:
     var l_filter: Int64 = p_filter
-    return jm_listFiles_1__hO(j, AbFile__uget_file(j, this), l_filter)
+    return jm_listFiles_1__hO__xFileFilter(j, AbFile__uget_file(j, this), l_filter)
 def AbFile__m_mkdir_0(mut j: JS, var this: Int64) -> Int64:
     return jm_mkdir_0(j, AbFile__uget_file(j, this))
 def AbFile__m_mkdirs_0(mut j: JS, var this: Int64) -> Int64:
@@ -159,7 +159,7 @@ def AbFile__m_getUsableSpace_0(mut j: JS, var this: Int64) -> Int64:
     return jm_getUsableSpace_0(j, AbFile__uget_file(j, this))
 def AbFile__m_compareTo_1__pO(mut j: JS, var this: Int64, var p_pathname: Int64) -> Int64:
     var l_pathname: Int64 = p_pathname
-    return jm_compareTo_1__hO(j, AbFile__uget_file(j, this), l_pathname)
+    return jm_compareTo_1__hO__xFile(j, AbFile__uget_file(j, this), l_pathname)
 def AbFile__m_equals_1__pO(mut j: JS, var this: Int64, var p_obj: Int64) -> Int64:
     var l_obj: Int64 = p_obj
     return jm_equalsNotstring_2__hOO(j, TsUtil__s_getInstance_0(j), AbFile__uget_file(j, this), l_obj)

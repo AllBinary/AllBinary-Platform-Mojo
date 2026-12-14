@@ -63,8 +63,8 @@ def AnyRandomDropCellPositionGenerator__m_update_2__pOO(mut j: JS, var this: Int
             l_geographicMapCellPosition = jm_getAt_2__hII(j, l_basicGeographicMapCellPositionFactory, l_randomColumn, l_randomRow)
             if (j.jexc != 0):
                 break
-            if jt(j, jm_isDropAllowedAt_1__hO(j, this, l_geographicMapCellPosition)):
-                _ = jm_add_1__hO(j, AnyRandomDropCellPositionGenerator__uget_list(j, this), l_geographicMapCellPosition)
+            if jt(j, jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(j, this, l_geographicMapCellPosition)):
+                _ = jm_add_1__hO__xGeographicMapCellPosition(j, AnyRandomDropCellPositionGenerator__uget_list(j, this), l_geographicMapCellPosition)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):

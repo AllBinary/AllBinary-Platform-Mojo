@@ -44,8 +44,8 @@ def EnumerationUtil__m_getAsArray_1__pO(mut j: JS, var this: Int64, var p_enumer
     var l_basicArrayList: Int64 = BasicArrayListD__new_0(j)
     if (j.jexc != 0):
         return 0
-    while jt(j, jm_hasMoreElements_1__hO(j, this, l_enumeration)):
-        _ = jm_add_1__hO(j, l_basicArrayList, jm_nextElement_1__hO(j, this, l_enumeration))
+    while jt(j, jm_hasMoreElements_1__hO__xEnumeration(j, this, l_enumeration)):
+        _ = jm_add_1__hO(j, l_basicArrayList, jm_nextElement_1__hO__xEnumeration(j, this, l_enumeration))
         if (j.jexc != 0):
             break
     if (j.jexc != 0):

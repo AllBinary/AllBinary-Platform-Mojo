@@ -58,11 +58,11 @@ def CollidableBaseBehavior__m_collide_2__pOO(mut j: JS, var this: Int64, var p_o
 def CollidableBaseBehavior__m_isCollision_2__pOO(mut j: JS, var this: Int64, var p_ownerLayer: Int64, var p_collisionLayer: Int64) -> Int64:
     var l_ownerLayer: Int64 = p_ownerLayer
     var l_collisionLayer: Int64 = p_collisionLayer
-    return jm_isCollision_2__hOO(j, CollidableBaseBehavior__uget_layerCollisionUtil(j, this), l_ownerLayer, l_collisionLayer)
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(j, CollidableBaseBehavior__uget_layerCollisionUtil(j, this), l_ownerLayer, l_collisionLayer)
 def CollidableBaseBehavior__m_isCollisionInterface_2__pOO(mut j: JS, var this: Int64, var p_ownerLayer: Int64, var p_collidableInterfaceCompositeInterface: Int64) -> Int64:
     var l_ownerLayer: Int64 = p_ownerLayer
     var l_collidableInterfaceCompositeInterface: Int64 = p_collidableInterfaceCompositeInterface
-    return jm_isCollision_2__hOO(j, CollidableBaseBehavior__uget_layerCollisionUtil(j, this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(j, CollidableBaseBehavior__uget_layerCollisionUtil(j, this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
 def CollidableBaseBehavior__m_collideInterface_2__pOO(mut j: JS, var this: Int64, var p_ownerLayer: Int64, var p_collidableInterfaceCompositeInterface: Int64) -> Int64:
     var l_ownerLayer: Int64 = p_ownerLayer
     var l_collidableInterfaceCompositeInterface: Int64 = p_collidableInterfaceCompositeInterface

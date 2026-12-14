@@ -78,7 +78,7 @@ def HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(mut j: JS, var this: I
             var l_integer: Int64 = jr_aget(j, jgetf_objectArray(j, HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(j, this)), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_delete_3__hOOI(j, this, l_abeClientInformation, l_gameInfo, jm_intValue_0(j, l_integer))
+            _ = jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(j, this, l_abeClientInformation, l_gameInfo, jm_intValue_0(j, l_integer))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -89,7 +89,7 @@ def HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(mut j: JS, var this: I
     return 0
 def HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(mut j: JS, var this: Int64, var p_abeClientInformation: Int64) -> Int64:
     var l_abeClientInformation: Int64 = p_abeClientInformation
-    return jm_getRecordId_2__hOS(j, HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(j, this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(j, this))
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(j, HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(j, this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(j, this))
 def HighScoreNamePersistanceSingleton__m_delete_3__pOOI(mut j: JS, var this: Int64, var p_abeClientInformation: Int64, var p_gameInfo: Int64, var p_deleteId: Int64) -> Int64:
     var l_abeClientInformation: Int64 = p_abeClientInformation
     var l_gameInfo: Int64 = p_gameInfo
@@ -99,7 +99,7 @@ def HighScoreNamePersistanceSingleton__m_delete_3__pOOI(mut j: JS, var this: Int
         _ = jm_putF_3__hSOS(j, HighScoreNamePersistanceSingleton__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Deleting: ")), l_deleteId)), this, jgetf_delete(j, HighScoreNamePersistanceSingleton__uget_commonStrings(j, this)))
         if (j.jexc != 0):
             break
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(j, jm_getRecordId_1__hO(j, this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(j, jm_getRecordId_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation), 1)
         if (j.jexc != 0):
             break
         _ = jm_deleteRecord_1__hI(j, l_recordStore, l_deleteId)
@@ -136,7 +136,7 @@ def HighScoreNamePersistanceSingleton__m_load_2__pOO(mut j: JS, var this: Int64,
     while True:
         if (HighScoreNamePersistanceSingleton__uget_name(j, this) == jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j))):
             var l_LOADING_ID: Int64 = jr_str(j, "Loading id: ")
-            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(j, jm_getRecordId_1__hO(j, this, l_abeClientInformation), 1)
+            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(j, jm_getRecordId_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation), 1)
             if (j.jexc != 0):
                 break
             var l_recordEnum: Int64 = jm_enumerateRecords_3__hUUZ(j, l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(j), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(j), 1)
@@ -155,7 +155,7 @@ def HighScoreNamePersistanceSingleton__m_load_2__pOO(mut j: JS, var this: Int64,
                 _ = jm_putF_3__hSOS(j, HighScoreNamePersistanceSingleton__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), l_LOADING_ID), l_id)), this, jgetf_LOAD(j, HighScoreNamePersistanceSingleton__uget_commonStrings(j, this)))
                 if (j.jexc != 0):
                     break
-                l_recordAsBytes = jm_getRecord_2__hOI(j, HighScoreNamePersistanceSingleton__uget_tsUtil(j, this), l_recordStore, l_id)
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(j, HighScoreNamePersistanceSingleton__uget_tsUtil(j, this), l_recordStore, l_id)
                 if (j.jexc != 0):
                     break
                 l_byteArrayInputStream = ByteArrayInputStream__new_1(j, l_recordAsBytes)
@@ -179,7 +179,7 @@ def HighScoreNamePersistanceSingleton__m_load_2__pOO(mut j: JS, var this: Int64,
     if ((j.jexc != 0) and (jr_catch(j, jcid_Exception))):
         var l_e: Int64 = j.jexc
         j.jexc = 0
-        _ = jm_save_3__hOOS(j, this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(j, this))
+        _ = jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(j, this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(j, this))
         if (j.jexc != 0):
             return 0
         _ = jm_putF_3__hSOS(j, HighScoreNamePersistanceSingleton__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_EXCEPTION_LABEL(j, HighScoreNamePersistanceSingleton__uget_commonStrings(j, this))), jm_getStackTrace_1__hU(j, ExceptionUtil__s_getInstance_0(j), l_e))), this, jgetf_LOAD(j, HighScoreNamePersistanceSingleton__uget_commonStrings(j, this)))
@@ -219,7 +219,7 @@ def HighScoreNamePersistanceSingleton__m_save_3__pOOS(mut j: JS, var this: Int64
         _ = jm_putF_3__hSOS(j, HighScoreNamePersistanceSingleton__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Saving: ")), l_name)), this, jgetf_SAVE(j, HighScoreNamePersistanceSingleton__uget_commonStrings(j, this)))
         if (j.jexc != 0):
             break
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(j, jm_getRecordId_1__hO(j, this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(j, jm_getRecordId_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation), 1)
         if (j.jexc != 0):
             break
         var l_byteArrayOutputStream: Int64 = ByteArrayOutputStream__new_0(j)

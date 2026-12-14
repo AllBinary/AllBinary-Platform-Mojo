@@ -30,5 +30,5 @@ def VerticalItemIndexDx__m_getDx_4__pIOII(mut j: JS, var this: Int64, var p_inde
     var l_item: Int64 = p_item
     var l_dx: Int64 = p_dx
     var l_dy: Int64 = p_dy
-    return jm_getXVerticalForm_4__hIOII(j, VerticalItemIndexDx__uget_scrollCurrentSelectionForm(j, this), l_index, l_item, l_dx, l_dy)
+    return jm_getXVerticalForm_4__hIOII__xint_ABCustomItem_int_int(j, VerticalItemIndexDx__uget_scrollCurrentSelectionForm(j, this), l_index, l_item, l_dx, l_dy)
 

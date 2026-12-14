@@ -119,7 +119,7 @@ def SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(mut j: JS, var this
             jfirst_N70184 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_paintXY_3__hOII(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_x, l_y)
+            _ = jm_paintXY_3__hOII__xGraphics_int_int(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_x, l_y)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -137,7 +137,7 @@ def SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(mut j: JS, 
             jfirst_N70423 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_paintThreedXYZ_4__hOIII(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_x, l_y, l_z)
+            _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_graphics, l_x, l_y, l_z)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -152,7 +152,7 @@ def SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(mut j: JS
             jfirst_N70690 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_setFrameByDirection_1__hO(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_direction)
+            _ = jm_setFrameByDirection_1__hO__xDirection(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_direction)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -167,7 +167,7 @@ def SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(mut j: JS, va
             jfirst_N70873 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_setFrameToAngle_1__hO(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_angle)
+            _ = jm_setFrameToAngle_1__hO__xAngle(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_angle)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -211,7 +211,7 @@ def SimultaneousCompoundRotationAnimation__m_set_1__pO(mut j: JS, var this: Int6
             jfirst_N71547 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_set_1__hO(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_gl)
+            _ = jm_set_1__hO__xGL(j, jr_aget(j, SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(j, this), l_index), l_gl)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

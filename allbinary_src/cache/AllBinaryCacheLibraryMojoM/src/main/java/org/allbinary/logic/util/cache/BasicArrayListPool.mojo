@@ -36,7 +36,7 @@ def BasicArrayListPool__m_remove_1__pO(mut j: JS, var this: Int64, var p_key: In
     if (l_size > 0):
         return jm_removeAt_1__hI(j, BasicArrayListPool__uget_buffers(j, this), ji(j, (l_size - 1)))
     else:
-        return jm_getInstance_1__hO(j, BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(j, this), l_key)
+        return jm_getInstance_1__hO__xAny(j, BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(j, this), l_key)
     return 0
 def BasicArrayListPool__m_addAll_1__pO(mut j: JS, var this: Int64, var p_usedList: Int64) -> Int64:
     var l_usedList: Int64 = p_usedList
@@ -50,7 +50,7 @@ def BasicArrayListPool__m_addAll_1__pO(mut j: JS, var this: Int64, var p_usedLis
             var l_anyType: Int64 = jr_aget(j, jgetf_objectArray(j, l_usedList), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_add_1__hO(j, this, l_anyType)
+            _ = jm_add_1__hO__xCacheableInterface(j, this, l_anyType)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -75,7 +75,7 @@ def BasicArrayListPool__m_releaseUsedBackToPool_1__pO(mut j: JS, var this: Int64
                 _ = jm_removeAt_1__hI(j, l_usedList, l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_add_1__hO(j, this, l_list)
+                _ = jm_add_1__hO__xBasicArrayListCacheable(j, this, l_list)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):

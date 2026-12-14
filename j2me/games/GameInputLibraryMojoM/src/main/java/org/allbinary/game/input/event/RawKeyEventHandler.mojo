@@ -82,7 +82,7 @@ def RawKeyEventHandler__m_addListeners_1__pO(mut j: JS, var this: Int64, var p_v
             l_eventListenerInterface = jm_get_1__hI(j, l_vector, l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_addListener_1__hO(j, this, l_eventListenerInterface)
+            _ = jm_addListener_1__hO__xRawKeyEventListener(j, this, l_eventListenerInterface)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -90,27 +90,27 @@ def RawKeyEventHandler__m_addListeners_1__pO(mut j: JS, var this: Int64, var p_v
     return 0
 def RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    if jt(j, jnot(j, jm_contains_1__hO(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface))):
-        _ = jm_add_1__hO(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xRawKeyEventListener(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface))):
+        _ = jm_add_1__hO__xRawKeyEventListener(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
         if (j.jexc != 0):
             return 0
     return 0
 def RawKeyEventHandler__m_addListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    if jt(j, jnot(j, jm_contains_1__hO(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface))):
-        _ = jm_add_1__hO(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xRawKeyEventListener(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface))):
+        _ = jm_add_1__hO__xRawKeyEventListener(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
         if (j.jexc != 0):
             return 0
     return 0
 def RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xRawKeyEventListener(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def RawKeyEventHandler__m_removeListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xRawKeyEventListener(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -125,7 +125,7 @@ def RawKeyEventHandler__m_fireEvent_3__pIIZ(mut j: JS, var this: Int64, var p_ke
             l_eventListenerInterface = jm_get_1__hI(j, RawKeyEventHandler__uget_eventListenerInterfaceList(j, this), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_process_4__hIIZO(j, this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
+            _ = jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(j, this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
             if (j.jexc != 0):
                 break
             break

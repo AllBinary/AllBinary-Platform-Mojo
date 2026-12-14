@@ -71,13 +71,13 @@ def IndexedBasicArrayListCache__m_addDefault_0(mut j: JS, var this: Int64) -> In
     return 0
 def IndexedBasicArrayListCache__m_addObject_1__pO(mut j: JS, var this: Int64, var p_anyType: Int64) -> Int64:
     var l_anyType: Int64 = p_anyType
-    _ = jm_add_1__hO(j, IndexedBasicArrayListCache__uget_list(j, this), l_anyType)
+    _ = jm_add_1__hO__xAny(j, IndexedBasicArrayListCache__uget_list(j, this), l_anyType)
     if (j.jexc != 0):
         return 0
     return 0
 def IndexedBasicArrayListCache__m_add_1__pO(mut j: JS, var this: Int64, var p_cacheableInterface: Int64) -> Int64:
     var l_cacheableInterface: Int64 = p_cacheableInterface
-    _ = jm_add_1__hO(j, IndexedBasicArrayListCache__uget_list(j, this), l_cacheableInterface)
+    _ = jm_add_1__hO__xCacheableInterface(j, IndexedBasicArrayListCache__uget_list(j, this), l_cacheableInterface)
     if (j.jexc != 0):
         return 0
     return 0

@@ -103,7 +103,7 @@ def OperatingSystemFactory__m_getOperatingSystemInstance_0(mut j: JS, var this: 
             _ = jr_println(j, jm_toString_0(j, l_log))
             if (j.jexc != 0):
                 break
-            _ = jm_putL_1__hO(j, OperatingSystemFactory__uget_logUtil(j, this), l_log)
+            _ = jm_putL_1__hO__xLog(j, OperatingSystemFactory__uget_logUtil(j, this), l_log)
             if (j.jexc != 0):
                 break
         return OperatingSystemFactory__uget_genericOperatingSystem(j, this)

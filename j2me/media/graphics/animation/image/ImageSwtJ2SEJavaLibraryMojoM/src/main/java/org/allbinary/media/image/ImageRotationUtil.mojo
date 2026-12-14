@@ -48,7 +48,7 @@ def ImageRotationUtil__m_rotateImage_3__pOOI(mut j: JS, var this: Int64, var p_o
     var l_originalImage2: Int64 = l_originalImage
     if jt(j, jm_isFeature_1__hU(j, ImageRotationUtil__uget_features(j, this), jgetf_OPENGL(j, OpenGLFeatureFactory__s_getInstance_0(j)))):
         if (jm_getType_0(j, l_image) >= OpenGLESImage__sget_TYPE(j)):
-            var l_openGLESImage: Int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(j, l_image)
+            var l_openGLESImage: Int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(j, l_image)
             if (j.jexc != 0):
                 return 0
             _ = jsetf_angle(j, jgetf_openGLESImageProperties(j, l_openGLESImage), l_totalAngle)
@@ -70,7 +70,7 @@ def ImageRotationUtil__m_rotateImage_3__pOOI(mut j: JS, var this: Int64, var p_o
         l_gc = jm_getGc_0(j, l_swtImage)
         if (j.jexc != 0):
             return 0
-        _ = jm_rotateImage_4__hOOOI(j, ImageRotationUtil__uget_imageSwtRotationUtil(j, this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+        _ = jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(j, ImageRotationUtil__uget_imageSwtRotationUtil(j, this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
         if (j.jexc != 0):
             return 0
     else:

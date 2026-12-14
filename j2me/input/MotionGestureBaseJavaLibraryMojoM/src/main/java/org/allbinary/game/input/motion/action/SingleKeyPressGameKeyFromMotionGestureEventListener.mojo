@@ -38,7 +38,7 @@ def SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestu
         var l_gameKeyEvent: Int64 = jm_getGameKeyEvent_0(j, l_gameKeyCompleteMotionGestureInputEvent)
         if (j.jexc != 0):
             break
-        _ = jm_fireEvent_1__hO(j, PressGameKeyEventHandler__s_getInstance_0(j), l_gameKeyEvent)
+        _ = jm_fireEvent_1__hO__xGameKeyEvent(j, PressGameKeyEventHandler__s_getInstance_0(j), l_gameKeyEvent)
         if (j.jexc != 0):
             break
         break

@@ -128,7 +128,7 @@ def UnitWaypointBehavior2__m_processTick_1__pO(mut j: JS, var this: Int64, var p
                 if (j.jexc != 0):
                     return 0
             elif jt(j, UnitWaypointBehavior2__uget_waitingOnWaypointPath(j, this)):
-                _ = jm_setWaypointPath_1__hO(j, this, jm_getTargetLayer_0(j, UnitWaypointBehavior2__uget_waypointPathRunnable(j, this)))
+                _ = jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(j, this, jm_getTargetLayer_0(j, UnitWaypointBehavior2__uget_waypointPathRunnable(j, this)))
                 if (j.jexc != 0):
                     return 0
             else:
@@ -169,7 +169,7 @@ def UnitWaypointBehavior2__m_onEnemyMovement_1__pO(mut j: JS, var this: Int64, v
         if (j.jexc != 0):
             return 0
     else:
-        _ = jm_processPossibleTarget_2__hOI(j, this, l_layerInterface, l_anotherTargetDistance)
+        _ = jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int(j, this, l_layerInterface, l_anotherTargetDistance)
         if (j.jexc != 0):
             return 0
     return 0
@@ -185,18 +185,18 @@ def UnitWaypointBehavior2__m_processPossibleTarget_2__pOI(mut j: JS, var this: I
     _ = jm_processPossibleTarget_6__hUOOIZZ(j, jgetf_waypoint2LogHelperP(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), this, l_layerInterface, l_anotherTargetDistance, l_isShorterThanCurrentTargetDistance, l_isCurrentTargetDestroyed)
     if (j.jexc != 0):
         return 0
-    if ((jt(j, jm_isWaypointListEmptyOrOnlyTargets_0(j, this)) and jt(j, jm_isInSensorRange_2__hOI(j, this, l_layerInterface, l_anotherTargetDistance))) and (jt(j, l_isShorterThanCurrentTargetDistance) or jt(j, l_isCurrentTargetDestroyed))):
+    if ((jt(j, jm_isWaypointListEmptyOrOnlyTargets_0(j, this)) and jt(j, jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int(j, this, l_layerInterface, l_anotherTargetDistance))) and (jt(j, l_isShorterThanCurrentTargetDistance) or jt(j, l_isCurrentTargetDestroyed))):
         _ = jm_processSetTarget_4__hUOOI(j, jgetf_waypoint2LogHelperP(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), this, l_layerInterface, l_anotherTargetDistance)
         if (j.jexc != 0):
             return 0
-        _ = jm_setTarget_2__hOI(j, this, l_layerInterface, l_anotherTargetDistance)
+        _ = jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(j, this, l_layerInterface, l_anotherTargetDistance)
         if (j.jexc != 0):
             return 0
-    elif (jt(j, jm_isCloseRange_2__hOI(j, this, l_layerInterface, l_anotherTargetDistance)) and (jt(j, l_isShorterThanCurrentTargetDistance) or jt(j, l_isCurrentTargetDestroyed))):
+    elif (jt(j, jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(j, this, l_layerInterface, l_anotherTargetDistance)) and (jt(j, l_isShorterThanCurrentTargetDistance) or jt(j, l_isCurrentTargetDestroyed))):
         _ = jm_processPossibleTargetCloser_4__hUOOI(j, jgetf_waypoint2LogHelperP(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), this, l_layerInterface, l_anotherTargetDistance)
         if (j.jexc != 0):
             return 0
-        _ = jm_setTarget_2__hOI(j, this, l_layerInterface, l_anotherTargetDistance)
+        _ = jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(j, this, l_layerInterface, l_anotherTargetDistance)
         if (j.jexc != 0):
             return 0
     return 0
@@ -210,7 +210,7 @@ def UnitWaypointBehavior2__m_teleportIfNoProgress_0(mut j: JS, var this: Int64) 
             var l_geographicMapCellPosition: Int64 = jm_get_1__hI(j, jm_getTracked_0(j, UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(j, this)), ji(j, (jm_getSize_0(j, UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(j, this)) - 1)))
             if (j.jexc != 0):
                 return 0
-            _ = jm_teleportTo_1__hO(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), l_geographicMapCellPosition)
+            _ = jm_teleportTo_1__hO__xGeographicMapCellPosition(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), l_geographicMapCellPosition)
             if (j.jexc != 0):
                 return 0
     return 0
@@ -229,7 +229,7 @@ def UnitWaypointBehavior2__m_setTarget_2__pOI(mut j: JS, var this: Int64, var p_
     _ = jm_setCurrentTargetDistance_1__hI(j, this, l_anotherTargetDistance)
     if (j.jexc != 0):
         return 0
-    _ = jm_setCurrentTargetLayerInterface_1__hO(j, this, l_layerInterface)
+    _ = jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(j, this, l_layerInterface)
     if (j.jexc != 0):
         return 0
     _ = jm_setTrackingWaypoint_1__hZ(j, this, 0)
@@ -238,7 +238,7 @@ def UnitWaypointBehavior2__m_setTarget_2__pOI(mut j: JS, var this: Int64, var p_
     _ = jm_clear_0(j, UnitWaypointBehavior2__uget_targetList(j, this))
     if (j.jexc != 0):
         return 0
-    if (jt(j, jnot(j, jm_isCloseRange_2__hOI(j, this, l_layerInterface, l_anotherTargetDistance))) and jt(j, jm_canInsertWaypoint_2__hIU(j, this, 0, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(j, this)))):
+    if (jt(j, jnot(j, jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(j, this, l_layerInterface, l_anotherTargetDistance))) and jt(j, jm_canInsertWaypoint_2__hIU(j, this, 0, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(j, this)))):
         var l_geographicMapCellPosition: Int64 = jm_getCurrentGeographicMapCellPosition_0(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this))
         if (j.jexc != 0):
             return 0
@@ -246,10 +246,10 @@ def UnitWaypointBehavior2__m_setTarget_2__pOI(mut j: JS, var this: Int64, var p_
         var l_waypoint: Int64 = jm_getWaypoint_0(j, jm_getWaypointBehavior_0(j, l_pathFindingLayerInterface))
         if (j.jexc != 0):
             return 0
-        var l_list: Int64 = jm_getPathsListFromCacheOnly_1__hO(j, l_waypoint, l_geographicMapCellPosition)
+        var l_list: Int64 = jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(j, l_waypoint, l_geographicMapCellPosition)
         if (j.jexc != 0):
             return 0
-        _ = jm_setWaypointPathsList_1__hO(j, this, l_list)
+        _ = jm_setWaypointPathsList_1__hO__xBasicArrayList(j, this, l_list)
         if (j.jexc != 0):
             return 0
         if (UnitWaypointBehavior2__uget_waypointPathsListP(j, this) == 0):
@@ -289,7 +289,7 @@ def UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO(mut j: JS, va
     if (j.jexc != 0):
         return 0
     _ = UnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition(j, this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(j))
-    _ = UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO(j, this, l_geographicMapCellPositionBasicArrayList)
+    _ = UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(j, this, l_geographicMapCellPositionBasicArrayList)
     if (j.jexc != 0):
         return 0
     return 0
@@ -308,7 +308,7 @@ def UnitWaypointBehavior2__m_processWaypoint_0(mut j: JS, var this: Int64) -> In
             _ = jm_update_2__hSU(j, jm_getCaptionAnimationHelper_0(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), jgetf_WAYPOINT_DESTROYED_SHORT(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)), jgetf_YELLOW(j, UnitWaypointBehavior2__uget_basicColorFactory(j, this)))
             if (j.jexc != 0):
                 return 0
-            _ = jm_removeWaypoint_2__hOS(j, this, l_targetLayer, jgetf_WAYPOINT_DESTROYED(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)))
+            _ = jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(j, this, l_targetLayer, jgetf_WAYPOINT_DESTROYED(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)))
             if (j.jexc != 0):
                 return 0
         else:
@@ -319,7 +319,7 @@ def UnitWaypointBehavior2__m_processWaypoint_0(mut j: JS, var this: Int64) -> In
                 _ = jm_processWaypointTracked_2__hUO(j, jgetf_waypoint2LogHelperP(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), this)
                 if (j.jexc != 0):
                     return 0
-                if jt(j, jm_visitIfAtMidPoint_1__hO(j, this, l_geographicMapCellPosition)):
+                if jt(j, jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition(j, this, l_geographicMapCellPosition)):
                     _ = jm_processWaypointTrackedVisit_2__hUO(j, jgetf_waypoint2LogHelperP(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), l_geographicMapCellPosition)
                     if (j.jexc != 0):
                         return 0
@@ -331,14 +331,14 @@ def UnitWaypointBehavior2__m_processWaypoint_0(mut j: JS, var this: Int64) -> In
                     _ = jm_update_2__hSU(j, jm_getCaptionAnimationHelper_0(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), jgetf_ALL_VISITED_SHORT(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)), jgetf_GREEN(j, UnitWaypointBehavior2__uget_basicColorFactory(j, this)))
                     if (j.jexc != 0):
                         return 0
-                    _ = jm_removeWaypoint_2__hOS(j, this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(j, this), jgetf_ALL_VISITED(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)))
+                    _ = jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(j, this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(j, this), jgetf_ALL_VISITED(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)))
                     if (j.jexc != 0):
                         return 0
             elif ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(j, this) == 0) or jt(j, UnitWaypointBehavior2__uget_waypointOverridesAttacking(j, this))):
-                var l_list: Int64 = jm_getPathsListFromCacheOnly_1__hO(j, jm_getWaypoint_0(j, jm_getWaypointBehavior_0(j, l_targetLayer)), l_geographicMapCellPosition)
+                var l_list: Int64 = jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(j, jm_getWaypoint_0(j, jm_getWaypointBehavior_0(j, l_targetLayer)), l_geographicMapCellPosition)
                 if (j.jexc != 0):
                     return 0
-                _ = jm_setWaypointPathsList_1__hO(j, this, l_list)
+                _ = jm_setWaypointPathsList_1__hO__xBasicArrayList(j, this, l_list)
                 if (j.jexc != 0):
                     return 0
                 if (UnitWaypointBehavior2__uget_waypointPathsListP(j, this) == 0):
@@ -346,11 +346,11 @@ def UnitWaypointBehavior2__m_processWaypoint_0(mut j: JS, var this: Int64) -> In
                     _ = jm_update_2__hSU(j, jm_getCaptionAnimationHelper_0(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), jgetf_THINKING(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)), jgetf_GREEN(j, UnitWaypointBehavior2__uget_basicColorFactory(j, this)))
                     if (j.jexc != 0):
                         return 0
-                    _ = jm_runWaypointPathTask_1__hO(j, this, l_targetLayer)
+                    _ = jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(j, this, l_targetLayer)
                     if (j.jexc != 0):
                         return 0
                     return 0
-                _ = jm_setWaypointPath_1__hO(j, this, l_targetLayer)
+                _ = jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(j, this, l_targetLayer)
                 if (j.jexc != 0):
                     return 0
     return 0
@@ -409,7 +409,7 @@ def UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO(mut j: JS, var this: Int64,
             if (ji(j, (jm_getYP_0(j, l_unitLayer) + jm_getHalfHeight_0(j, l_unitLayer))) > jm_getY_0(j, l_point)):
                 l_beyondMidPoint = 0
         if jt(j, l_beyondMidPoint):
-            return jm_visit_1__hO(j, UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(j, this), l_geographicMapCellPosition)
+            return jm_visit_1__hO__xGeographicMapCellPosition(j, UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(j, this), l_geographicMapCellPosition)
     return 0
 def UnitWaypointBehavior2__m_processTargetList_0(mut j: JS, var this: Int64) -> Int64:
     _ = UnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface(j, this, CollidableDestroyableDamageableLayer__s_getNullInstance_0(j))
@@ -417,22 +417,22 @@ def UnitWaypointBehavior2__m_processTargetList_0(mut j: JS, var this: Int64) -> 
         return 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, jm_getPossibleTargetList_0(j, this)) - 1))
-        var jfirst_N88514: Bool = True
+        var jfirst_N88529: Bool = True
         while True:
-            if (not jfirst_N88514):
+            if (not jfirst_N88529):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N88514 = False
+            jfirst_N88529 = False
             if (not (l_index >= 0)):
                 break
             var l_layerInterface: Int64 = jm_get_1__hI(j, jm_getPossibleTargetList_0(j, this), l_index)
             if (j.jexc != 0):
                 break
             if jt(j, jm_isDestroyed_0(j, l_layerInterface)):
-                _ = jm_remove_1__hO(j, jm_getPossibleTargetList_0(j, this), l_layerInterface)
+                _ = jm_remove_1__hO__xAdvancedRTSGameLayer(j, jm_getPossibleTargetList_0(j, this), l_layerInterface)
                 if (j.jexc != 0):
                     break
             else:
-                _ = jm_onEnemyMovement_1__hO(j, this, l_layerInterface)
+                _ = jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer(j, this, l_layerInterface)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):
@@ -442,7 +442,7 @@ def UnitWaypointBehavior2__m_processTargetList_0(mut j: JS, var this: Int64) -> 
         _ = jm_update_2__hSU(j, jm_getCaptionAnimationHelper_0(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), jgetf_THINKING_ABOUT_TARGET(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)), jgetf_GREEN(j, UnitWaypointBehavior2__uget_basicColorFactory(j, this)))
         if (j.jexc != 0):
             return 0
-        _ = jm_runWaypointPathTask_1__hO(j, this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(j, this))
+        _ = jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(j, this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(j, this))
         if (j.jexc != 0):
             return 0
     _ = jm_clear_0(j, jm_getPossibleTargetList_0(j, this))
@@ -528,7 +528,7 @@ def UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0(mut j:
 def UnitWaypointBehavior2__m_setWaypointPath_1__pO(mut j: JS, var this: Int64, var p_waypointLayer: Int64) -> Int64:
     var l_waypointLayer: Int64 = p_waypointLayer
     if (jm_size_0(j, UnitWaypointBehavior2__uget_waypointPathsListP(j, this)) != 0):
-        _ = jm_setCurrentTargetLayerInterface_1__hO(j, this, l_waypointLayer)
+        _ = jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(j, this, l_waypointLayer)
         if (j.jexc != 0):
             return 0
         var l_MAX: Int64 = Integer__sget_MAX_VALUE(j)
@@ -545,7 +545,7 @@ def UnitWaypointBehavior2__m_setWaypointPath_1__pO(mut j: JS, var this: Int64, v
         _ = jm_update_2__hSU(j, jm_getCaptionAnimationHelper_0(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), jgetf_ALREADY_THERE_SHORT(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)), jgetf_YELLOW(j, UnitWaypointBehavior2__uget_basicColorFactory(j, this)))
         if (j.jexc != 0):
             return 0
-        _ = jm_removeWaypoint_2__hOS(j, this, l_waypointLayer, jgetf_ALREADY_THERE(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)))
+        _ = jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(j, this, l_waypointLayer, jgetf_ALREADY_THERE(j, UnitWaypointBehavior2__uget_unitWaypointStrings(j, this)))
         if (j.jexc != 0):
             return 0
     return 0
@@ -564,7 +564,7 @@ def UnitWaypointBehavior2__m_runWaypointPathTask_1__pO(mut j: JS, var this: Int6
     _ = jm_setUnitLayer_1__hU(j, UnitWaypointBehavior2__uget_waypointPathRunnable(j, this), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_setTargetLayer_1__hO(j, UnitWaypointBehavior2__uget_waypointPathRunnable(j, this), l_waypointLayer)
+    _ = jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer(j, UnitWaypointBehavior2__uget_waypointPathRunnable(j, this), l_waypointLayer)
     if (j.jexc != 0):
         return 0
     _ = jm_runTask_1__hO(j, UnitWaypointBehavior2__uget_pathFindingThreadPool(j, this), UnitWaypointBehavior2__uget_waypointPathRunnable(j, this))
@@ -577,7 +577,7 @@ def UnitWaypointBehavior2__m_removeWaypoint_2__pOS(mut j: JS, var this: Int64, v
     _ = jm_removeWaypoint_4__hUOOS(j, jgetf_waypoint2LogHelperP(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), this, l_waypointLayer, l_reason)
     if (j.jexc != 0):
         return 0
-    _ = jm_remove_1__hO(j, UnitWaypointBehavior2__uget_targetList(j, this), l_waypointLayer)
+    _ = jm_remove_1__hO__xRTSLayer(j, UnitWaypointBehavior2__uget_targetList(j, this), l_waypointLayer)
     if (j.jexc != 0):
         return 0
     _ = jm_removeWaypointList_3__hUOU(j, jgetf_waypoint2LogHelperP(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), this, UnitWaypointBehavior2__uget_targetList(j, this))
@@ -615,11 +615,11 @@ def UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(mut j: JS, var t
         return 1
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, l_list) - 1))
-        var jfirst_N91934: Bool = True
+        var jfirst_N91949: Bool = True
         while True:
-            if (not jfirst_N91934):
+            if (not jfirst_N91949):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N91934 = False
+            jfirst_N91949 = False
             if (not (l_index >= 0)):
                 break
             var l_layerInterface: Int64 = jm_get_1__hI(j, l_list, l_index)
@@ -677,7 +677,7 @@ def UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(mut j: JS, var this: Int6
     _ = jm_clear_0(j, UnitWaypointBehavior2__uget_targetList(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_add_1__hO(j, UnitWaypointBehavior2__uget_targetList(j, this), l_advancedRTSGameLayer)
+    _ = jm_add_1__hO__xAdvancedRTSGameLayer(j, UnitWaypointBehavior2__uget_targetList(j, this), l_advancedRTSGameLayer)
     if (j.jexc != 0):
         return 0
     _ = jm_clearTarget_0(j, this)
@@ -687,11 +687,11 @@ def UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(mut j: JS, var this: Int6
 def UnitWaypointBehavior2__m_addBuildingChase_2__pOO(mut j: JS, var this: Int64, var p_allbinaryLayer: Int64, var p_cellPosition: Int64) -> Int64:
     var l_allbinaryLayer: Int64 = p_allbinaryLayer
     var l_cellPosition: Int64 = p_cellPosition
-    if jt(j, jnot(j, jm_contains_1__hO(j, jm_getList_0(j, UnitWaypointBehavior2__uget_buildingSteeringVisitor(j, this)), l_allbinaryLayer))):
-        _ = jm_add_1__hO(j, jm_getList_0(j, UnitWaypointBehavior2__uget_buildingSteeringVisitor(j, this)), l_allbinaryLayer)
+    if jt(j, jnot(j, jm_contains_1__hO__xAllBinaryLayer(j, jm_getList_0(j, UnitWaypointBehavior2__uget_buildingSteeringVisitor(j, this)), l_allbinaryLayer))):
+        _ = jm_add_1__hO__xAllBinaryLayer(j, jm_getList_0(j, UnitWaypointBehavior2__uget_buildingSteeringVisitor(j, this)), l_allbinaryLayer)
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, jm_getPositionList_0(j, UnitWaypointBehavior2__uget_buildingSteeringVisitor(j, this)), l_cellPosition)
+        _ = jm_add_1__hO__xGeographicMapCellPosition(j, jm_getPositionList_0(j, UnitWaypointBehavior2__uget_buildingSteeringVisitor(j, this)), l_cellPosition)
         if (j.jexc != 0):
             return 0
     if jt(j, jnot(j, jm_contains_1__hO(j, jm_getSteeringVisitorList_0(j, this), UnitWaypointBehavior2__uget_buildingSteeringVisitor(j, this)))):
@@ -702,8 +702,8 @@ def UnitWaypointBehavior2__m_addBuildingChase_2__pOO(mut j: JS, var this: Int64,
 def UnitWaypointBehavior2__m_buildingChase_2__pOO(mut j: JS, var this: Int64, var p_allbinaryLayer: Int64, var p_cellPosition: Int64) -> Int64:
     var l_allbinaryLayer: Int64 = p_allbinaryLayer
     var l_cellPosition: Int64 = p_cellPosition
-    return jm_buildingChase_2__hOO(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), l_allbinaryLayer, l_cellPosition)
-# jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+    return jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(j, UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(j, this), l_allbinaryLayer, l_cellPosition)
+# jclass BuildingSteeringVisitor extends SteeringVisitor
 # jfield BuildingSteeringVisitor jouter positionList
 # jouter BuildingSteeringVisitor UnitWaypointBehavior2
 var BuildingSteeringVisitor__sinit: Int64 = 0
@@ -711,7 +711,7 @@ def BuildingSteeringVisitor__clinit(mut j: JS) -> Int64:
     if (j.BuildingSteeringVisitor__sinit != 0):
         return 0
     j.BuildingSteeringVisitor__sinit = 1
-    _ = UnitWaypointBehavior__clinit(j)
+    _ = SteeringVisitor__clinit(j)
     return 0
 def BuildingSteeringVisitor__initFields(mut j: JS, var this: Int64) -> Int64:
     _ = BuildingSteeringVisitor__uset_positionList(j, this, BasicArrayListD__new_0(j))
@@ -720,7 +720,7 @@ def BuildingSteeringVisitor__initFields(mut j: JS, var this: Int64) -> Int64:
     return 0
 def BuildingSteeringVisitor__init_1(mut j: JS, var this: Int64, var p_jouter: Int64) -> Int64:
     _ = BuildingSteeringVisitor__uset_jouter(j, this, p_jouter)
-    _ = UnitWaypointBehavior__init_0(j, this)
+    _ = SteeringVisitor__init_0(j, this)
     if (j.jexc != 0):
         return 0
     return BuildingSteeringVisitor__initFields(j, this)
@@ -731,7 +731,7 @@ def BuildingSteeringVisitor__new_1(mut j: JS, var p_jouter: Int64) -> Int64:
     if (j.jexc != 0):
         return 0
     return this
-def UnitWaypointBehavior2__m_visit_1__pO(mut j: JS, var this: Int64, var p_anyType: Int64) -> Int64:
+def BuildingSteeringVisitor__m_visit_1__pO(mut j: JS, var this: Int64, var p_anyType: Int64) -> Int64:
     var l_anyType: Int64 = p_anyType
     var l_logUtil: Int64 = LogUtil__s_getInstance_0(j)
     if (j.jexc != 0):
@@ -744,14 +744,14 @@ def UnitWaypointBehavior2__m_visit_1__pO(mut j: JS, var this: Int64, var p_anyTy
             var l_cellPosition: Int64 = jm_get_1__hI(j, jm_getPositionList_0(j, this), 0)
             if (j.jexc != 0):
                 break
-            var l_clear: Int64 = jm_buildingChase_2__hOO(j, this, l_allbinaryLayer, l_cellPosition)
+            var l_clear: Int64 = jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(j, BuildingSteeringVisitor__uget_jouter(j, this), l_allbinaryLayer, l_cellPosition)
             if (j.jexc != 0):
                 break
             if jt(j, l_clear):
                 _ = jm_clear_0(j, jm_getList_0(j, this))
                 if (j.jexc != 0):
                     break
-                _ = jm_clear_0(j, UnitWaypointBehavior2__uget_positionList(j, this))
+                _ = jm_clear_0(j, BuildingSteeringVisitor__uget_positionList(j, this))
                 if (j.jexc != 0):
                     break
                 return jgetf_NULL_OBJECT(j, NullUtil__s_getInstance_0(j))
@@ -770,6 +770,6 @@ def UnitWaypointBehavior2__m_visit_1__pO(mut j: JS, var this: Int64, var p_anyTy
     if (j.jexc != 0):
         return 0
     return 0
-def UnitWaypointBehavior2__m_getPositionList_0(mut j: JS, var this: Int64) -> Int64:
-    return UnitWaypointBehavior2__uget_positionList(j, this)
+def BuildingSteeringVisitor__m_getPositionList_0(mut j: JS, var this: Int64) -> Int64:
+    return BuildingSteeringVisitor__uget_positionList(j, this)
 

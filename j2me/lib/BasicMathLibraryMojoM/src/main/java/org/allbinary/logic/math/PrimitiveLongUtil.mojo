@@ -29,7 +29,7 @@ def PrimitiveLongUtil__s_createPowerOfTen_1__pI(mut j: JS, var p_powerOfTen: Int
         var l_commonStrings: Int64 = CommonStrings__s_getInstance_0(j)
         if (j.jexc != 0):
             return 0
-        _ = jm_put_4__hSOSO(j, l_logUtil, jgetf_EXCEPTION(j, l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(j, l_commonStrings), Exception__new_1(j, jr_str(j, "Max must be power of 10")))
+        _ = jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(j, l_logUtil, jgetf_EXCEPTION(j, l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(j, l_commonStrings), Exception__new_1(j, jr_str(j, "Max must be power of 10")))
         if (j.jexc != 0):
             return 0
     return l_primitiveLongUtil

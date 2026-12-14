@@ -96,22 +96,22 @@ def BasicTouchInputFactory__m_init_1__pO(mut j: JS, var this: Int64, var p_input
         _ = jm_add_1__hO(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_DOWN(j, this))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(j, this))
+        _ = jm_add_1__hO__xTouchButtonInput(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(j, this))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(j, this))
+        _ = jm_add_1__hO__xTouchButtonInput(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(j, this))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(j, this))
+        _ = jm_add_1__hO__xTouchButtonInput(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(j, this))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(j, this))
+        _ = jm_add_1__hO__xTouchButtonInput(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(j, this))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(j, this))
+        _ = jm_add_1__hO__xTouchButtonInput(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(j, this))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(j, this))
+        _ = jm_add_1__hO__xTouchButtonInput(j, BasicTouchInputFactory__uget_list(j, this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(j, this))
         if (j.jexc != 0):
             return 0
         _ = jm_updateAllList_2__hOO(j, this, BasicTouchInputFactory__uget_list(j, this), l_inputToGameKeyMapping)
@@ -142,7 +142,7 @@ def BasicTouchInputFactory__m_updateAllList_2__pOO(mut j: JS, var this: Int64, v
             var l_touchButtonInput: Int64 = jm_get_1__hI(j, l_list, l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_update_1__hO(j, l_touchButtonInput, l_inputToGameKeyMapping)
+            _ = jm_update_1__hO__xInputToGameKeyMapping(j, l_touchButtonInput, l_inputToGameKeyMapping)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

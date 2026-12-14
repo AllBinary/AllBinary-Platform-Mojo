@@ -37,10 +37,10 @@ def FixedPoint__new_0(mut j: JS) -> Int64:
 def FixedPoint__s_getInstance_0(mut j: JS) -> Int64:
     _ = FixedPoint__clinit(j)
     return FixedPoint__sget_instance(j)
-def FixedPoint__m_toFixed_1__pD(mut j: JS, var this: Int64, var p_val: Int64) -> Int64:
+def FixedPoint__m_toFixed_1__pD__xdouble(mut j: JS, var this: Int64, var p_val: Int64) -> Int64:
     var l_val: Int64 = p_val
     return jr_d2i(j, (jd(j, (jf(j, l_val) * jf(j, jd(j, 65536.0))))))
-def FixedPoint__m_toFixed_1__pD(mut j: JS, var this: Int64, var p_val: Int64) -> Int64:
+def FixedPoint__m_toFixed_1__pD__xfloat(mut j: JS, var this: Int64, var p_val: Int64) -> Int64:
     var l_val: Int64 = p_val
     return jr_d2i(j, (jd2f(j, jd(j, (jf(j, l_val) * jf(j, jd(j, 65536.0)))))))
 def FixedPoint__m_mul_2__pII(mut j: JS, var this: Int64, var p_a: Int64, var p_b: Int64) -> Int64:

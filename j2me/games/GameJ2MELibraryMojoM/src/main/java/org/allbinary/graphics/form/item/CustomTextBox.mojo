@@ -91,7 +91,7 @@ def CustomTextBox__m_keyPressedByDevice_2__pII(mut j: JS, var this: Int64, var p
         var l_input: Int64 = jm_getInstanceById_1__hI(j, CustomTextBox__uget_inputFactory(j, this), l_keyCode)
         if (j.jexc != 0):
             break
-        if jt(j, jm_isSubmission_1__hO(j, l_platformKeyFactory, l_input)):
+        if jt(j, jm_isSubmission_1__hO__xInput(j, l_platformKeyFactory, l_input)):
             _ = jm_submit_0(j, this)
             if (j.jexc != 0):
                 break
@@ -128,10 +128,10 @@ def CustomTextBox__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int
         _ = jm_drawString_4__hUIII(j, l_graphics, jm_getTitle_0(j, this), 8, 1, 0)
         if (j.jexc != 0):
             return 0
-    _ = jm_paintXY_3__hOII(j, this, l_graphics, 8, ji(j, (jm_getHeight_0(j, jm_getFont_0(j, l_graphics)) + 2)))
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, 8, ji(j, (jm_getHeight_0(j, jm_getFont_0(j, l_graphics)) + 2)))
     if (j.jexc != 0):
         return 0
-    _ = GameCommandCanvas__m_paint_1__hO(j, this, l_graphics)
+    _ = GameCommandCanvas__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -139,7 +139,7 @@ def CustomTextBox__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_graphics:
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = jm_paintXY_3__hOII(j, CustomTextBox__uget_textFieldItem(j, this), l_graphics, l_x, l_y)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, CustomTextBox__uget_textFieldItem(j, this), l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     return 0

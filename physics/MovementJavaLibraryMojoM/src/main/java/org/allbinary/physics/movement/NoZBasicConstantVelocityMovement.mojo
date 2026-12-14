@@ -23,7 +23,7 @@ def NoZBasicConstantVelocityMovement__init_2(mut j: JS, var this: Int64, var p_b
     if (j.jexc != 0):
         return 0
     _ = NoZBasicConstantVelocityMovement__initFields(j, this)
-    _ = jm_setSpeedBasicDecimal_1__hO(j, this, l_basicDecimal)
+    _ = jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(j, this, l_basicDecimal)
     if (j.jexc != 0):
         return 0
     _ = NoZBasicConstantVelocityMovement__uset_velocityProperties(j, this, l_velocityProperties)

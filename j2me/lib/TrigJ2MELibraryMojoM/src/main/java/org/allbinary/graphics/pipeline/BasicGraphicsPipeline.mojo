@@ -64,7 +64,7 @@ def BasicGraphicsPipeline__m_translate_2__pII(mut j: JS, var this: Int64, var p_
                 if (j.jexc != 0):
                     break
             else:
-                _ = jm_add_1__hO(j, l_newBasicArrayList, l_secondPoint)
+                _ = jm_add_1__hO__xGPoint(j, l_newBasicArrayList, l_secondPoint)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):
@@ -126,11 +126,11 @@ def BasicGraphicsPipeline__m_rotate_1__pI(mut j: JS, var this: Int64, var p_angl
                 l_point = jm_createXY_2__hII(j, l_pointFactory, jidiv(j, ji(j, l_secondX), 10000), jidiv(j, ji(j, l_secondY), 10000))
                 if (j.jexc != 0):
                     break
-                _ = jm_add_1__hO(j, l_newBasicArrayList, l_point)
+                _ = jm_add_1__hO__xGPoint(j, l_newBasicArrayList, l_point)
                 if (j.jexc != 0):
                     break
             else:
-                _ = jm_add_1__hO(j, l_newBasicArrayList, l_secondPoint)
+                _ = jm_add_1__hO__xGPoint(j, l_newBasicArrayList, l_secondPoint)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):
@@ -177,11 +177,11 @@ def BasicGraphicsPipeline__m_mirror_1__pI(mut j: JS, var this: Int64, var p_widt
                 l_point = jm_createXY_2__hII(j, l_pointFactory, l_newX, jm_getY_0(j, l_secondPoint))
                 if (j.jexc != 0):
                     break
-                _ = jm_add_1__hO(j, l_newBasicArrayList, l_point)
+                _ = jm_add_1__hO__xGPoint(j, l_newBasicArrayList, l_point)
                 if (j.jexc != 0):
                     break
             else:
-                _ = jm_add_1__hO(j, l_newBasicArrayList, l_secondPoint)
+                _ = jm_add_1__hO__xGPoint(j, l_newBasicArrayList, l_secondPoint)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):

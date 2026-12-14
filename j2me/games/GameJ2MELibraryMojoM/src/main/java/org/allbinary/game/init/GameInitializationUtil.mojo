@@ -49,7 +49,7 @@ def GameInitializationUtil__m_initDemo_3__pOOO(mut j: JS, var this: Int64, var p
         if (j.jexc != 0):
             return 0
         if jt(j, jm_isFeature_1__hU(j, l_features, jgetf_LOAD_ALL(j, l_mainFeatureFactory))):
-            _ = jm_initGame_3__hOOO(j, this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
+            _ = jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(j, this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
             if (j.jexc != 0):
                 return 0
         elif jt(j, jm_isFeature_1__hU(j, l_features, jgetf_LOAD_ONDEMAND(j, l_mainFeatureFactory))):

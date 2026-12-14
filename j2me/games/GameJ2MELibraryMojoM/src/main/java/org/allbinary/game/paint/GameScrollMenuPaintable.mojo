@@ -18,7 +18,7 @@ def GameScrollMenuPaintable__init_4(mut j: JS, var this: Int64, var p_mainDemoSt
     if (j.jexc != 0):
         return 0
     _ = GameScrollMenuPaintable__initFields(j, this)
-    _ = jm_setColor_1__hO(j, this, l_basicColor)
+    _ = jm_setColor_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     _ = jm_addListenerInterface_1__hO(j, ColorChangeEventHandler__s_getInstance_0(j), this)
@@ -52,21 +52,21 @@ def GameScrollMenuPaintable__m_setColor_1__pO(mut j: JS, var this: Int64, var p_
     var l_scrollSelectionForm: Int64 = jm_getForm_0(j, l_formPaintable)
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, jm_getOwnershipPaintableInterface_0(j, l_mainGameDemoStatePaintable), l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, jm_getOwnershipPaintableInterface_0(j, l_mainGameDemoStatePaintable), l_basicColor)
     if (j.jexc != 0):
         return 0
-    _ = jm_setButtonBasicColor_1__hO(j, l_scrollSelectionForm, l_basicColor)
+    _ = jm_setButtonBasicColor_1__hO__xBasicColor(j, l_scrollSelectionForm, l_basicColor)
     if (j.jexc != 0):
         return 0
     var l_item: Int64 = 0
     var l_stringComponent: Int64 = 0
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, l_scrollSelectionForm) - 1))
-        var jfirst_N74560: Bool = True
+        var jfirst_N74595: Bool = True
         while True:
-            if (not jfirst_N74560):
+            if (not jfirst_N74595):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N74560 = False
+            jfirst_N74595 = False
             if (not (l_index >= 0)):
                 break
             l_item = jm_get_1__hI(j, l_scrollSelectionForm, l_index)
@@ -76,7 +76,7 @@ def GameScrollMenuPaintable__m_setColor_1__pO(mut j: JS, var this: Int64, var p_
             if (j.jexc != 0):
                 break
             if (l_stringComponent != 0):
-                _ = jm_setForegroundBasicColor_1__hO(j, l_stringComponent, l_basicColor)
+                _ = jm_setForegroundBasicColor_1__hO__xBasicColor(j, l_stringComponent, l_basicColor)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):

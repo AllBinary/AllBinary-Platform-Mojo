@@ -27,7 +27,7 @@ def ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(mut j: JS, var thi
     var l_layerInterface: Int64 = p_layerInterface
     var l_index: Int64 = p_index
     var l_artificialIntelligenceCompositeInterface: Int64 = l_layerInterface
-    _ = jm_processAI_1__hO(j, jm_getArtificialIntelligenceInterface_0(j, l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
+    _ = jm_processAI_1__hO__xAllBinaryLayerManager(j, jm_getArtificialIntelligenceInterface_0(j, l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
     if (j.jexc != 0):
         return 0
     return 0

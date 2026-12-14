@@ -28,7 +28,7 @@ def LoadGameForm__init_4(mut j: JS, var this: Int64, var p_commandListener: Int6
     _ = jm_update_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_initCommands_1__hO(j, this, l_commandListener)
+    _ = jm_initCommands_1__hO__xCommandListener(j, this, l_commandListener)
     if (j.jexc != 0):
         return 0
     return 0
@@ -56,7 +56,7 @@ def LoadGameForm__m_initCommands_1__pO(mut j: JS, var this: Int64, var p_cmdList
     _ = jm_addCommand_1__hU(j, this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(j, l_gameCommandsFactory))
     if (j.jexc != 0):
         return 0
-    _ = jm_setCommandListener_1__hO(j, this, l_cmdListener)
+    _ = jm_setCommandListener_1__hO__xCommandListener(j, this, l_cmdListener)
     if (j.jexc != 0):
         return 0
     return 0
@@ -68,7 +68,7 @@ def LoadGameForm__m_update_0(mut j: JS, var this: Int64) -> Int64:
     if (j.jexc != 0):
         return 0
     if (jm_size_0(j, l_list) > 0):
-        _ = jm_add_3__hOSI(j, this, l_list, jr_str(j, "Select A Saved Game"), Choice__sget_EXCLUSIVE(j))
+        _ = jm_add_3__hOSI__xBasicArrayList_String_int(j, this, l_list, jr_str(j, "Select A Saved Game"), Choice__sget_EXCLUSIVE(j))
         if (j.jexc != 0):
             return 0
         _ = LoadGameForm__uset_areChoices(j, this, 1)
@@ -85,7 +85,7 @@ def LoadGameForm__m_add_3__pOSI(mut j: JS, var this: Int64, var p_list: Int64, v
     var l_list: Int64 = p_list
     var l_name: Int64 = p_name
     var l_option: Int64 = p_option
-    var l_choiceGroup: Int64 = jm_getChoiceGroup_3__hOSI(j, this, l_list, l_name, l_option)
+    var l_choiceGroup: Int64 = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(j, this, l_list, l_name, l_option)
     if (j.jexc != 0):
         return 0
     if (jm_size_0(j, l_list) > 0):
@@ -110,11 +110,11 @@ def LoadGameForm__m_getChoiceGroup_3__pOSI(mut j: JS, var this: Int64, var p_lis
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N80747: Bool = True
+        var jfirst_N81226: Bool = True
         while True:
-            if (not jfirst_N80747):
+            if (not jfirst_N81226):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N80747 = False
+            jfirst_N81226 = False
             if (not (l_index < l_size)):
                 break
             var l_anyType: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)

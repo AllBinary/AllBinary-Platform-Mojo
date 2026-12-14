@@ -48,7 +48,7 @@ def LayerUtil__s_toString_4__pOIII(mut j: JS, var p_hashtable: Int64, var p_x: I
     _ = jm_append_1__hS(j, l_stringBuffer, LayerUtil__sget_HASHTABLE(j))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_hashtable))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xABHashtable(j, StringUtil__s_getInstance_0(j), l_hashtable))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_SPACE(j, l_commonSeps))

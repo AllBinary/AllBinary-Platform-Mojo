@@ -37,7 +37,7 @@ def AboutCommandProcessor__m_process_3__pOOO(mut j: JS, var this: Int64, var p_m
     var l_midletCommandListener: Int64 = p_midletCommandListener
     var l_command: Int64 = p_command
     var l_canvas: Int64 = p_canvas
-    _ = jm_commandAction_2__hOO(j, l_midletCommandListener, l_command, l_canvas)
+    _ = jm_commandAction_2__hOO__xCommand_Canvas(j, l_midletCommandListener, l_command, l_canvas)
     if (j.jexc != 0):
         return 0
     return 0

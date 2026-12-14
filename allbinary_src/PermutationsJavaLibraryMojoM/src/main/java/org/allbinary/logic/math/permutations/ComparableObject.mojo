@@ -23,9 +23,9 @@ def ComparableObject__new_0(mut j: JS) -> Int64:
     return this
 def ComparableObject__m_compareTo_1__pO(mut j: JS, var this: Int64, var p_anyType: Int64) -> Int64:
     var l_anyType: Int64 = p_anyType
-    if (jm_hashCode_1__hO(j, TsUtil__s_getInstance_0(j), this) < jm_hashCode_1__hO(j, TsUtil__s_getInstance_0(j), l_anyType)):
+    if (jm_hashCode_1__hO(j, TsUtil__s_getInstance_0(j), this) < jm_hashCode_1__hO__xAny(j, TsUtil__s_getInstance_0(j), l_anyType)):
         return (-1)
-    elif (jm_hashCode_1__hO(j, TsUtil__s_getInstance_0(j), this) > jm_hashCode_1__hO(j, TsUtil__s_getInstance_0(j), l_anyType)):
+    elif (jm_hashCode_1__hO(j, TsUtil__s_getInstance_0(j), this) > jm_hashCode_1__hO__xAny(j, TsUtil__s_getInstance_0(j), l_anyType)):
         return 1
     return 0
 

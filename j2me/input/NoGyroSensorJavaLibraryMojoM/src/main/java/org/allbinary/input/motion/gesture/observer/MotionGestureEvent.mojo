@@ -49,7 +49,7 @@ def MotionGestureEvent__init_3(mut j: JS, var this: Int64, var p_source: Int64, 
         return 0
     _ = MotionGestureEvent__initFields(j, this)
     _ = MotionGestureEvent__uset_id(j, this, l_id)
-    _ = jm_setMotionGesture_1__hO(j, this, l_motionGesture)
+    _ = jm_setMotionGesture_1__hO__xMotionGestureInput(j, this, l_motionGesture)
     if (j.jexc != 0):
         return 0
     return 0

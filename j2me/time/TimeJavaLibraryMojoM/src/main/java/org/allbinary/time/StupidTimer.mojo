@@ -48,11 +48,11 @@ def StupidTimer__m_visit_2__pOO(mut j: JS, var this: Int64, var p_visitorInterfa
     var l_timeDelayHelper: Int64 = p_timeDelayHelper
     var l_tookTooLong: Int64 = 0
     var l_WAITING_FOR: Int64 = jr_str(j, "Waiting for: ")
-    _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), l_WAITING_FOR), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_visitorInterface))), this, jgetf_VISIT(j, StupidTimer__uget_commonStrings(j, this)))
+    _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), l_WAITING_FOR), jm_toString_1__hO__xVisitor(j, StringUtil__s_getInstance_0(j), l_visitorInterface))), this, jgetf_VISIT(j, StupidTimer__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
     var l_index: Int64 = 0
-    while jt(j, jm_visitBool_1__hO(j, this, l_visitorInterface)):
+    while jt(j, jm_visitBool_1__hO__xVisitor(j, this, l_visitorInterface)):
         if (jirem(j, l_index, 10) == 0):
             _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, StringMaker__new_0(j), l_WAITING_FOR), l_index)), this, jgetf_VISIT(j, StupidTimer__uget_commonStrings(j, this)))
             if (j.jexc != 0):
@@ -68,7 +68,7 @@ def StupidTimer__m_visit_2__pOO(mut j: JS, var this: Int64, var p_visitorInterfa
     if (j.jexc != 0):
         return 0
     if jt(j, l_tookTooLong):
-        _ = jm_put_4__hSOSO(j, StupidTimer__uget_logUtil(j, this), jgetf_EXCEPTION(j, StupidTimer__uget_commonStrings(j, this)), this, jgetf_VISIT(j, StupidTimer__uget_commonStrings(j, this)), Exception__new_1(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Took Too Long: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_visitorInterface)))))
+        _ = jm_put_4__hSOSO(j, StupidTimer__uget_logUtil(j, this), jgetf_EXCEPTION(j, StupidTimer__uget_commonStrings(j, this)), this, jgetf_VISIT(j, StupidTimer__uget_commonStrings(j, this)), Exception__new_1(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Took Too Long: ")), jm_toString_1__hO__xVisitor(j, StringUtil__s_getInstance_0(j), l_visitorInterface)))))
         if (j.jexc != 0):
             return 0
     else:

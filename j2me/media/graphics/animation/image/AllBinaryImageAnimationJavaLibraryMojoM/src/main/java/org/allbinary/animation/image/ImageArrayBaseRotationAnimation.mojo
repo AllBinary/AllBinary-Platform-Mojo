@@ -131,11 +131,11 @@ def ImageArrayBaseRotationAnimation__m_close_0(mut j: JS, var this: Int64) -> In
     var l_size2: Int64 = jr_alen(j, ImageArrayBaseRotationAnimation__uget_imageArray(j, this))
     if True:
         var l_index: Int64 = 0
-        var jfirst_N75155: Bool = True
+        var jfirst_N75182: Bool = True
         while True:
-            if (not jfirst_N75155):
+            if (not jfirst_N75182):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N75155 = False
+            jfirst_N75182 = False
             if (not (l_index < l_size2)):
                 break
             _ = jm_disposeImage_1__hO(j, l_disposalUtil, jr_aget(j, ImageArrayBaseRotationAnimation__uget_imageArray(j, this), l_index))
@@ -146,11 +146,11 @@ def ImageArrayBaseRotationAnimation__m_close_0(mut j: JS, var this: Int64) -> In
     var l_size: Int64 = jr_alen(j, ImageArrayBaseRotationAnimation__uget_originalImageArray(j, this))
     if True:
         var l_index_d1: Int64 = 0
-        var jfirst_N75324: Bool = True
+        var jfirst_N75351: Bool = True
         while True:
-            if (not jfirst_N75324):
+            if (not jfirst_N75351):
                 l_index_d1 = ji(j, (l_index_d1 + 1))
-            jfirst_N75324 = False
+            jfirst_N75351 = False
             if (not (l_index_d1 < l_size)):
                 break
             _ = jm_disposeImage_1__hO(j, l_disposalUtil, jr_aget(j, ImageArrayBaseRotationAnimation__uget_originalImageArray(j, this), l_index_d1))
@@ -169,11 +169,11 @@ def ImageArrayBaseRotationAnimation__m_finalize_0(mut j: JS, var this: Int64) ->
     var l_size2: Int64 = jr_alen(j, ImageArrayBaseRotationAnimation__uget_imageArray(j, this))
     if True:
         var l_index: Int64 = 0
-        var jfirst_N75613: Bool = True
+        var jfirst_N75640: Bool = True
         while True:
-            if (not jfirst_N75613):
+            if (not jfirst_N75640):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N75613 = False
+            jfirst_N75640 = False
             if (not (l_index < l_size2)):
                 break
             _ = jm_disposeImage_1__hO(j, l_disposalUtil, jr_aget(j, ImageArrayBaseRotationAnimation__uget_imageArray(j, this), l_index))
@@ -184,11 +184,11 @@ def ImageArrayBaseRotationAnimation__m_finalize_0(mut j: JS, var this: Int64) ->
     var l_size: Int64 = jr_alen(j, ImageArrayBaseRotationAnimation__uget_originalImageArray(j, this))
     if True:
         var l_index_d1: Int64 = 0
-        var jfirst_N75782: Bool = True
+        var jfirst_N75809: Bool = True
         while True:
-            if (not jfirst_N75782):
+            if (not jfirst_N75809):
                 l_index_d1 = ji(j, (l_index_d1 + 1))
-            jfirst_N75782 = False
+            jfirst_N75809 = False
             if (not (l_index_d1 < l_size)):
                 break
             _ = jm_disposeImage_1__hO(j, l_disposalUtil, jr_aget(j, ImageArrayBaseRotationAnimation__uget_originalImageArray(j, this), l_index_d1))

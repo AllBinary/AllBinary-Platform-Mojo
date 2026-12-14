@@ -16,7 +16,7 @@ def LifeLayerCircularStaticPool__init_2(mut j: JS, var this: Int64, var p_allbin
     if (j.jexc != 0):
         return 0
     _ = LifeLayerCircularStaticPool__initFields(j, this)
-    _ = AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(j, this, l_allbinaryLayerFactoryInterface, l_total)
+    _ = AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(j, this, l_allbinaryLayerFactoryInterface, l_total)
     if (j.jexc != 0):
         return 0
     return 0
@@ -36,7 +36,7 @@ def LifeLayerCircularStaticPool__m_visit_1__pO(mut j: JS, var this: Int64, var p
     var l_lifeInterface: Int64 = jm_getLifeInterface_0(j, l_lifeInterfaceCompositeInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_visit_1__hO(j, l_lifeLayer, l_lifeInterface)
+    _ = jm_visit_1__hO__xLife(j, l_lifeLayer, l_lifeInterface)
     if (j.jexc != 0):
         return 0
     return 0

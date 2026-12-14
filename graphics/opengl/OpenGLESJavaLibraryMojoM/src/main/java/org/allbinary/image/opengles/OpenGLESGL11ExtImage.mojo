@@ -60,7 +60,7 @@ def OpenGLESGL11ExtImage__m_set_1__pO(mut j: JS, var this: Int64, var p_gl: Int6
     if (j.jexc != 0):
         return 0
     var l_gl11: Int64 = l_gl
-    if jt(j, OpenGLESImage__m_initTexture_1__hO(j, this, l_gl11)):
+    if jt(j, OpenGLESImage__m_initTexture_1__hO__xGL11(j, this, l_gl11)):
         _ = jm_load_6__hOIIOIZ(j, OpenGLESGL11ExtImage__uget_textureFactory(j, this), l_gl11, GL10__sget_GL_TEXTURE_2D(j), 0, this, 0, 1)
         if (j.jexc != 0):
             return 0

@@ -33,10 +33,10 @@ def Driver__init_3(mut j: JS, var this: Int64, var p_turnSpeed: Int64, var p_tra
     if (j.jexc != 0):
         return 0
     _ = Driver__initFields(j, this)
-    _ = jm_setTurnSpeed_1__hO(j, this, l_turnSpeed)
+    _ = jm_setTurnSpeed_1__hO__xInteger(j, this, l_turnSpeed)
     if (j.jexc != 0):
         return 0
-    _ = jm_setTrackPathSelectionSkill_1__hO(j, this, l_trackPathSelectionSkill)
+    _ = jm_setTrackPathSelectionSkill_1__hO__xInteger(j, this, l_trackPathSelectionSkill)
     if (j.jexc != 0):
         return 0
     _ = Driver__uset_aggression(j, this, l_aggression)

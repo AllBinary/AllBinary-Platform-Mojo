@@ -48,10 +48,10 @@ def BasicWeaponPart__init_5(mut j: JS, var this: Int64, var p_animationInterface
     if (j.jexc != 0):
         return 0
     _ = BasicWeaponPart__initFields(j, this)
-    _ = jm_init_4__hOOOO(j, this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+    _ = jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(j, this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
     if (j.jexc != 0):
         return 0
-    _ = jm_setAnimationInterface_1__hO(j, this, l_animationInterface)
+    _ = jm_setAnimationInterface_1__hO__xAnimation(j, this, l_animationInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -67,10 +67,10 @@ def BasicWeaponPart__m_init_4__pOOOO(mut j: JS, var this: Int64, var p_sourceLay
     var l_weaponProperties: Int64 = p_weaponProperties
     var l_scoreableInterface: Int64 = p_scoreableInterface
     var l_relativeRelationship: Int64 = p_relativeRelationship
-    _ = jm_setOwnerLayerInterface_1__hO(j, this, l_sourceLayerInterface)
+    _ = jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(j, this, l_sourceLayerInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_setWeaponProperties_1__hO(j, this, l_weaponProperties)
+    _ = jm_setWeaponProperties_1__hO__xWeaponProperties(j, this, l_weaponProperties)
     if (j.jexc != 0):
         return 0
     _ = BasicWeaponPart__uset_scoreableInterface(j, this, l_scoreableInterface)
@@ -117,7 +117,7 @@ def BasicWeaponPart__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: I
     var l_viewY: Int64 = jm_getY_0(j, l_viewPosition)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, BasicWeaponPart__uget_animationInterface(j, this), l_graphics, l_viewX, l_viewY)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, BasicWeaponPart__uget_animationInterface(j, this), l_graphics, l_viewX, l_viewY)
     if (j.jexc != 0):
         return 0
     return 0

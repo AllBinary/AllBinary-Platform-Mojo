@@ -38,10 +38,10 @@ def GameInput__new_2(mut j: JS, var p_gameKeyEventList: Int64, var p_removalGame
     return this
 def GameInput__m_add_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    if (jt(j, GameInput__uget_isRemoveDuplicateKeyPresses(j, this)) and jt(j, jm_contains_1__hO(j, GameInput__uget_gameKeyEventList(j, this), l_gameKeyEvent))):
+    if (jt(j, GameInput__uget_isRemoveDuplicateKeyPresses(j, this)) and jt(j, jm_contains_1__hO__xGameKeyEvent(j, GameInput__uget_gameKeyEventList(j, this), l_gameKeyEvent))):
         return 0
     if (l_gameKeyEvent != 0):
-        _ = jm_add_1__hO(j, GameInput__uget_gameKeyEventList(j, this), l_gameKeyEvent)
+        _ = jm_add_1__hO__xGameKeyEvent(j, GameInput__uget_gameKeyEventList(j, this), l_gameKeyEvent)
         if (j.jexc != 0):
             return 0
     else:
@@ -51,13 +51,13 @@ def GameInput__m_add_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64
     return 0
 def GameInput__m_addForRemoval_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = jm_add_1__hO(j, GameInput__uget_removalGameKeyEventList(j, this), l_gameKeyEvent)
+    _ = jm_add_1__hO__xGameKeyEvent(j, GameInput__uget_removalGameKeyEventList(j, this), l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     return 0
 def GameInput__m_isForRemoval_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    return jm_contains_1__hO(j, GameInput__uget_removalGameKeyEventList(j, this), l_gameKeyEvent)
+    return jm_contains_1__hO__xGameKeyEvent(j, GameInput__uget_removalGameKeyEventList(j, this), l_gameKeyEvent)
 def GameInput__m_clear_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_clear_0(j, GameInput__uget_gameKeyEventList(j, this))
     if (j.jexc != 0):

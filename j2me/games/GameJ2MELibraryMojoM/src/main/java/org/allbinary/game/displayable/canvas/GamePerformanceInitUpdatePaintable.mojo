@@ -42,7 +42,7 @@ def GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(mut j: JS, var
     var l_font: Int64 = jm_getFont_0(j, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(j, this, MyFontProcessor__s_defaultStringWidth_2__hOI(j, l_font, 2))
+    _ = GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(j, this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(j, l_font, 2))
     if (j.jexc != 0):
         return 0
     _ = GamePerformanceInitUpdatePaintable__uset_myFontProcessor(j, this, MyFontProcessor__s_getInstance_0(j))
@@ -58,7 +58,7 @@ def GamePerformanceInitUpdatePaintable__m_update_0(mut j: JS, var this: Int64) -
     return 0
 def GamePerformanceInitUpdatePaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, GamePerformanceInitUpdatePaintable__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, GamePerformanceInitUpdatePaintable__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setColor_1__hI(j, l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(j, this))

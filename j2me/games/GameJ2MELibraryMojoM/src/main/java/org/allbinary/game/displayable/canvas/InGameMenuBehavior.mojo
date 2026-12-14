@@ -36,13 +36,13 @@ def InGameMenuBehavior__s_getInstance_0(mut j: JS) -> Int64:
 def InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(mut j: JS, var this: Int64, var p_allBinaryGameCanvas: Int64, var p_displayChangeEvent: Int64) -> Int64:
     var l_allBinaryGameCanvas: Int64 = p_allBinaryGameCanvas
     var l_displayChangeEvent: Int64 = p_displayChangeEvent
-    _ = jm_updateMenuFromEvent_1__hO(j, l_allBinaryGameCanvas, l_displayChangeEvent)
+    _ = jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(j, l_allBinaryGameCanvas, l_displayChangeEvent)
     if (j.jexc != 0):
         return 0
     return 0
 def InGameMenuBehavior__m_initSpecialPaint_1__pO(mut j: JS, var this: Int64, var p_allBinaryGameCanvas: Int64) -> Int64:
     var l_allBinaryGameCanvas: Int64 = p_allBinaryGameCanvas
-    _ = jm_setNonBotPaintableP_1__hO(j, l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(j, l_allBinaryGameCanvas))
+    _ = jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(j, l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(j, l_allBinaryGameCanvas))
     if (j.jexc != 0):
         return 0
     return 0

@@ -63,7 +63,7 @@ def LapWidget__m_update_1__pO(mut j: JS, var this: Int64, var p_lapInfo: Int64) 
     return 0
 def LapWidget__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = BasicHud__m_paintString_2__hOS(j, this, l_graphics, LapWidget__uget_string(j, this))
+    _ = BasicHud__m_paintString_2__hOS__xGraphics_String(j, this, l_graphics, LapWidget__uget_string(j, this))
     if (j.jexc != 0):
         return 0
     return 0

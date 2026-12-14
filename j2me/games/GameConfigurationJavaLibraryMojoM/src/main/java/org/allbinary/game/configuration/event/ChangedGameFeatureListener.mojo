@@ -35,5 +35,5 @@ def ChangedGameFeatureListener__s_getInstance_0(mut j: JS) -> Int64:
     return ChangedGameFeatureListener__sget_gameFeatureListener(j)
 def ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(mut j: JS, var this: Int64, var p_gameConfiguration: Int64) -> Int64:
     var l_gameConfiguration: Int64 = p_gameConfiguration
-    return jm_contains_1__hO(j, ChangedGameFeatureListener__uget_list(j, this), l_gameConfiguration)
+    return jm_contains_1__hO__xGameConfiguration(j, ChangedGameFeatureListener__uget_list(j, this), l_gameConfiguration)
 

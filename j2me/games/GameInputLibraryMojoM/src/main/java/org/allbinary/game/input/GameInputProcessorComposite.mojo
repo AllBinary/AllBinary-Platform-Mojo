@@ -35,7 +35,7 @@ def GameInputProcessorComposite__m_update_0(mut j: JS, var this: Int64) -> Int64
         var l_list: Int64 = jm_getGameKeyEventList_0(j, this)
         if (j.jexc != 0):
             break
-        _ = jm_onInput_1__hO(j, GameInputProcessorComposite__uget_gameInputProcessorInterface(j, this), l_list)
+        _ = jm_onInput_1__hO__xBasicArrayList(j, GameInputProcessorComposite__uget_gameInputProcessorInterface(j, this), l_list)
         if (j.jexc != 0):
             break
         break

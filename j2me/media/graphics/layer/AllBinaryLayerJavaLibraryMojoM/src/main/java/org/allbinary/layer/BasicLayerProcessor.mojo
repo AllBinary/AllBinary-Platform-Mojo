@@ -40,8 +40,8 @@ def BasicLayerProcessor__new_0(mut j: JS) -> Int64:
     return this
 def BasicLayerProcessor__m_add_1__pO(mut j: JS, var this: Int64, var p_layerInterface: Int64) -> Int64:
     var l_layerInterface: Int64 = p_layerInterface
-    if jt(j, jnot(j, jm_contains_1__hO(j, BasicLayerProcessor__uget_list(j, this), l_layerInterface))):
-        _ = jm_add_1__hO(j, BasicLayerProcessor__uget_list(j, this), l_layerInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xAllBinaryLayer(j, BasicLayerProcessor__uget_list(j, this), l_layerInterface))):
+        _ = jm_add_1__hO__xAllBinaryLayer(j, BasicLayerProcessor__uget_list(j, this), l_layerInterface)
         if (j.jexc != 0):
             return 0
     return 0

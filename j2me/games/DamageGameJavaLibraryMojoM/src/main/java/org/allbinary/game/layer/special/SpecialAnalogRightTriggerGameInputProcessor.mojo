@@ -27,7 +27,7 @@ def SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI(mut j: 
     var l_allbinaryLayerManager: Int64 = p_allbinaryLayerManager
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
     var l_yAnalogValue: Int64 = p_yAnalogValue
-    _ = jm_rightTrigger_3__hOOI(j, SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(j, this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
+    _ = jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(j, SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(j, this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
     if (j.jexc != 0):
         return 0
     return 0

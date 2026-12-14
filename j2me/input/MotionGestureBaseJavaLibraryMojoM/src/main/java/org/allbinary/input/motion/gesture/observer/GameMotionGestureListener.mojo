@@ -48,49 +48,49 @@ def GameMotionGestureListener__m_onEvent_1__pO(mut j: JS, var this: Int64, var p
     return 0
 def GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
@@ -141,15 +141,15 @@ def GameMotionGestureListener__m_onMotionGestureEvent_1__pO(mut j: JS, var this:
         if (j.jexc != 0):
             break
         if (l_motionGestureInput == jgetf_PRESSED(j, TouchMotionGestureFactory__s_getInstance_0(j))):
-            _ = jm_onPressedMotionGestureEvent_1__hO(j, this, l_ev)
+            _ = jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
             if (j.jexc != 0):
                 break
         elif (l_motionGestureInput == jgetf_RELEASED(j, TouchMotionGestureFactory__s_getInstance_0(j))):
-            _ = jm_released_1__hO(j, this, l_ev)
+            _ = jm_released_1__hO__xMotionGestureEvent(j, this, l_ev)
             if (j.jexc != 0):
                 break
         else:
-            _ = jm_add_1__hO(j, GameMotionGestureListener__uget_motionGestureCollection(j, this), l_motionGestureInput)
+            _ = jm_add_1__hO__xMotionGestureInput(j, GameMotionGestureListener__uget_motionGestureCollection(j, this), l_motionGestureInput)
             if (j.jexc != 0):
                 break
             _ = jm_onMotionGestureCompleted_1__hO(j, GameMotionGestureListener__uget_signed(j, this), GameMotionGestureListener__uget_motionGestureCollection(j, this))

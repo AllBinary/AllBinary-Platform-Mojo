@@ -41,11 +41,11 @@ def WaypointEventHandlerFactory__s_removeAll_0(mut j: JS) -> Int64:
     _ = WaypointEventHandlerFactory__clinit(j)
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, WaypointEventHandlerFactory__sget_eventHandlerArray(j)) - 1))
-        var jfirst_N67895: Bool = True
+        var jfirst_N69105: Bool = True
         while True:
-            if (not jfirst_N67895):
+            if (not jfirst_N69105):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N67895 = False
+            jfirst_N69105 = False
             if (not (l_index >= 0)):
                 break
             _ = jm_removeAllListeners_0(j, jr_aget(j, WaypointEventHandlerFactory__sget_eventHandlerArray(j), l_index))

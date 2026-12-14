@@ -25,11 +25,11 @@ def AnimationDamageFloaters__init_4(mut j: JS, var this: Int64, var p_layerInter
     _ = AnimationDamageFloaters__uset_animationInterfaceArray(j, this, l_animationInterfaceArray)
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, AnimationDamageFloaters__uget_animationInterfaceArray(j, this)) - 1))
-        var jfirst_N71420: Bool = True
+        var jfirst_N71435: Bool = True
         while True:
-            if (not jfirst_N71420):
+            if (not jfirst_N71435):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N71420 = False
+            jfirst_N71435 = False
             if (not (l_index >= 0)):
                 break
             _ = jm_setFrame_1__hI(j, jr_aget(j, AnimationDamageFloaters__uget_animationInterfaceArray(j, this), l_index), ji(j, (jm_getSize_0(j, jr_aget(j, AnimationDamageFloaters__uget_animationInterfaceArray(j, this), l_index)) - 1)))
@@ -77,11 +77,11 @@ def AnimationDamageFloaters__m_paint_1__pO(mut j: JS, var this: Int64, var p_gra
             break
         if True:
             var l_index: Int64 = 0
-            var jfirst_N72148: Bool = True
+            var jfirst_N72163: Bool = True
             while True:
-                if (not jfirst_N72148):
+                if (not jfirst_N72163):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N72148 = False
+                jfirst_N72163 = False
                 if (not (l_index < jr_alen(j, AnimationDamageFloaters__uget_animationInterfaceArray(j, this)))):
                     break
                 var l_animationInterface: Int64 = jr_aget(j, AnimationDamageFloaters__uget_animationInterfaceArray(j, this), l_index)
@@ -91,7 +91,7 @@ def AnimationDamageFloaters__m_paint_1__pO(mut j: JS, var this: Int64, var p_gra
                     var l_delta: Int64 = ji(j, (jm_getFrame_0(j, l_animationInterface) * 20))
                     if (j.jexc != 0):
                         break
-                    _ = jm_paintXY_3__hOII(j, l_animationInterface, l_graphics, ji(j, (l_x + AnimationDamageFloaters__uget_dx(j, this))), ji(j, (ji(j, (l_y - l_delta)) + AnimationDamageFloaters__uget_dy(j, this))))
+                    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, l_animationInterface, l_graphics, ji(j, (l_x + AnimationDamageFloaters__uget_dx(j, this))), ji(j, (ji(j, (l_y - l_delta)) + AnimationDamageFloaters__uget_dy(j, this))))
                     if (j.jexc != 0):
                         break
                     _ = jm_nextFrame_0(j, l_animationInterface)

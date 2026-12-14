@@ -34,7 +34,7 @@ def ImmediateCommandFormInputProcessor__new_4(mut j: JS, var p_gameKeyEventList:
 def ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
     while True:
-        _ = CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(j, this, l_gameKeyEvent)
+        _ = CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
         if (j.jexc != 0):
             break
         if jt(j, jm_isTimeTNT_0(j, ImmediateCommandFormInputProcessor__uget_timeHelper(j, this))):
@@ -57,7 +57,7 @@ def ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(mut j: JS, v
 def ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
     while True:
-        _ = CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(j, this, l_gameKeyEvent)
+        _ = CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
         if (j.jexc != 0):
             break
         if jt(j, jm_isTimeTNT_0(j, ImmediateCommandFormInputProcessor__uget_timeHelper(j, this))):
@@ -80,7 +80,7 @@ def ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(mut j: JS, va
 def ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
     while True:
-        _ = CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(j, this, l_gameKeyEvent)
+        _ = CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
         if (j.jexc != 0):
             break
         if jt(j, jm_isTimeTNT_0(j, ImmediateCommandFormInputProcessor__uget_timeHelper(j, this))):
@@ -103,7 +103,7 @@ def ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(mut j: JS, var 
 def ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_motionGestureEvent: Int64) -> Int64:
     var l_motionGestureEvent: Int64 = p_motionGestureEvent
     while True:
-        _ = CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(j, this, l_motionGestureEvent)
+        _ = CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_motionGestureEvent)
         if (j.jexc != 0):
             break
         if jt(j, jm_isTimeTNT_0(j, ImmediateCommandFormInputProcessor__uget_timeHelper(j, this))):

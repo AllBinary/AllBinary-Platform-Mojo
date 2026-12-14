@@ -87,7 +87,7 @@ def DiveAndDirectionalTrackingAI__m_processAI_1__pO(mut j: JS, var this: Int64, 
         if (j.jexc != 0):
             return 0
     if jt(j, jnot(j, DiveAndDirectionalTrackingAI__uget_diveP(j, this))):
-        _ = jm_target_1__hO(j, this, l_allBinaryLayerManager)
+        _ = jm_target_1__hO__xAllBinaryLayerManager(j, this, l_allBinaryLayerManager)
         if (j.jexc != 0):
             return 0
     else:
@@ -171,7 +171,7 @@ def DiveAndDirectionalTrackingAI__m_target_1__pO(mut j: JS, var this: Int64, var
             if (j.jexc != 0):
                 return 0
         else:
-            _ = jm_processAI_1__hO(j, DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(j, this), l_allBinaryLayerManager)
+            _ = jm_processAI_1__hO__xAllBinaryLayerManager(j, DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(j, this), l_allBinaryLayerManager)
             if (j.jexc != 0):
                 return 0
     return 0
@@ -316,7 +316,7 @@ def DiveAndDirectionalTrackingAI__m_onEvent_1__pO(mut j: JS, var this: Int64, va
     return 0
 def DiveAndDirectionalTrackingAI__m_onMovement_1__pO(mut j: JS, var this: Int64, var p_trackingEvent: Int64) -> Int64:
     var l_trackingEvent: Int64 = p_trackingEvent
-    _ = jm_add_1__hO(j, DiveAndDirectionalTrackingAI__uget_list(j, this), l_trackingEvent)
+    _ = jm_add_1__hO__xTrackingEvent(j, DiveAndDirectionalTrackingAI__uget_list(j, this), l_trackingEvent)
     if (j.jexc != 0):
         return 0
     return 0

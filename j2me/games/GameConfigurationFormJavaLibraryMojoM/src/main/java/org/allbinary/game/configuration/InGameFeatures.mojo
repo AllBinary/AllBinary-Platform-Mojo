@@ -26,14 +26,14 @@ def InGameFeatures__m_init_0(mut j: JS, var this: Int64) -> Int64:
     var l_orientationData: Int64 = OrientationData__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    var l_exclusiveOrientationSensorVector: Int64 = jm_get_1__hO(j, jm_get_0(j, GameFeatureChoiceGroups__s_getExclusiveInstance_0(j)), jgetf_ORIENTATION_SENSOR_INPUT(j, l_orientationData))
+    var l_exclusiveOrientationSensorVector: Int64 = jm_get_1__hO__xAny(j, jm_get_0(j, GameFeatureChoiceGroups__s_getExclusiveInstance_0(j)), jgetf_ORIENTATION_SENSOR_INPUT(j, l_orientationData))
     if (j.jexc != 0):
         return 0
     var l_inGameFeatureChoiceGroups: Int64 = InGameFeatureChoiceGroups__s_getExclusiveInstance_0(j)
     if (j.jexc != 0):
         return 0
     if (l_exclusiveOrientationSensorVector != 0):
-        var l_inGameExclusiveOrientationSensorVectorCanBeNull: Int64 = jm_get_1__hO(j, jm_get_0(j, l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(j, l_orientationData))
+        var l_inGameExclusiveOrientationSensorVectorCanBeNull: Int64 = jm_get_1__hO__xAny(j, jm_get_0(j, l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(j, l_orientationData))
         if (j.jexc != 0):
             return 0
         if (l_inGameExclusiveOrientationSensorVectorCanBeNull == 0):
@@ -65,7 +65,7 @@ def InGameFeatures__m_init_0(mut j: JS, var this: Int64) -> Int64:
         _ = jm_add_1__hU(j, l_exclusiveScreenButtonsVector, jgetf_HIDE_SCREEN_BUTTONS(j, l_touchFeatureFactory))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_2__hSO(j, l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector)
+        _ = jm_add_2__hSO__xString_BasicArrayList(j, l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector)
         if (j.jexc != 0):
             return 0
     return 0
@@ -82,7 +82,7 @@ def InGameFeatures__m_addToInGameMenu_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_add_1__hU(j, l_inGameExclusiveOrientationSensorVector, jgetf_NO_ORIENTATION(j, SensorFeatureFactory__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_add_2__hSO(j, InGameFeatureChoiceGroups__s_getExclusiveInstance_0(j), jgetf_ORIENTATION_SENSOR_INPUT(j, l_orientationData), l_inGameExclusiveOrientationSensorVector)
+    _ = jm_add_2__hSO__xString_BasicArrayList(j, InGameFeatureChoiceGroups__s_getExclusiveInstance_0(j), jgetf_ORIENTATION_SENSOR_INPUT(j, l_orientationData), l_inGameExclusiveOrientationSensorVector)
     if (j.jexc != 0):
         return 0
     return 0
@@ -95,7 +95,7 @@ def InGameFeatures__m_isAny_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if ((jt(j, jm_isFeature_1__hU(j, l_features, jgetf_SHOW_SCREEN_BUTTONS(j, l_touchFeatureFactory))) or jt(j, jm_isFeature_1__hU(j, l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(j, l_touchFeatureFactory)))) or jt(j, jm_isFeature_1__hU(j, l_features, jgetf_HIDE_SCREEN_BUTTONS(j, l_touchFeatureFactory)))):
         return 1
-    var l_exclusiveOrientationSensorVector: Int64 = jm_get_1__hO(j, jm_get_0(j, GameFeatureChoiceGroups__s_getExclusiveInstance_0(j)), jgetf_ORIENTATION_SENSOR_INPUT(j, OrientationData__s_getInstance_0(j)))
+    var l_exclusiveOrientationSensorVector: Int64 = jm_get_1__hO__xAny(j, jm_get_0(j, GameFeatureChoiceGroups__s_getExclusiveInstance_0(j)), jgetf_ORIENTATION_SENSOR_INPUT(j, OrientationData__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
     if (l_exclusiveOrientationSensorVector != 0):

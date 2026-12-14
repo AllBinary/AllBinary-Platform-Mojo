@@ -38,17 +38,17 @@ def LayerPlacer__m_processList_1__pO(mut j: JS, var this: Int64, var p_list: Int
     var l_layerPlacementInterface: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70008: Bool = True
+        var jfirst_N70066: Bool = True
         while True:
-            if (not jfirst_N70008):
+            if (not jfirst_N70066):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70008 = False
+            jfirst_N70066 = False
             if (not (l_index < l_size)):
                 break
             l_layerPlacementInterface = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_process_1__hO(j, this, l_layerPlacementInterface)
+            _ = jm_process_1__hO__xLayerPlacementInterface(j, this, l_layerPlacementInterface)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -56,7 +56,7 @@ def LayerPlacer__m_processList_1__pO(mut j: JS, var this: Int64, var p_list: Int
     return 0
 def LayerPlacer__m_process_1__pO(mut j: JS, var this: Int64, var p_layerPlacementInterface: Int64) -> Int64:
     var l_layerPlacementInterface: Int64 = p_layerPlacementInterface
-    var l_relativePoint: Int64 = jm_getPoint_1__hO(j, this, l_layerPlacementInterface)
+    var l_relativePoint: Int64 = jm_getPoint_1__hO__xLayerPlacementInterface(j, this, l_layerPlacementInterface)
     if (j.jexc != 0):
         return 0
     var l_layerInterfaceFactory: Int64 = LayerInterfaceFactory__s_getInstance_0(j)
@@ -74,11 +74,11 @@ def LayerPlacer__m_process_1__pO(mut j: JS, var this: Int64, var p_layerPlacemen
     var l_y: Int64 = 0
     var l_z: Int64 = 0
     var l_layerInterface: Int64 = 0
-    while jt(j, jm_hasMoreElements_1__hO(j, LayerPlacer__uget_enumerationUtil(j, this), l_enumeration)):
-        l_point = jm_nextElement_1__hO(j, LayerPlacer__uget_enumerationUtil(j, this), l_enumeration)
+    while jt(j, jm_hasMoreElements_1__hO__xEnumeration(j, LayerPlacer__uget_enumerationUtil(j, this), l_enumeration)):
+        l_point = jm_nextElement_1__hO__xEnumeration(j, LayerPlacer__uget_enumerationUtil(j, this), l_enumeration)
         if (j.jexc != 0):
             break
-        l_layerHashtable = jm_get_1__hO(j, l_hashtable, l_point)
+        l_layerHashtable = jm_get_1__hO__xGPoint(j, l_hashtable, l_point)
         if (j.jexc != 0):
             break
         l_x = ji(j, (jm_getX_0(j, l_point) + jm_getX_0(j, l_relativePoint)))
@@ -90,10 +90,10 @@ def LayerPlacer__m_process_1__pO(mut j: JS, var this: Int64, var p_layerPlacemen
         l_z = ji(j, (jm_getZ_0(j, l_point) + jm_getZ_0(j, l_relativePoint)))
         if (j.jexc != 0):
             break
-        l_layerInterface = jm_getNexInstance_4__hOIII(j, l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
+        l_layerInterface = jm_getNexInstance_4__hOIII__xABHashtable_int_int_int(j, l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
         if (j.jexc != 0):
             break
-        _ = jm_visit_1__hO(j, LayerPlacer__uget_layerInterfaceVisitor(j, this), l_layerInterface)
+        _ = jm_visit_1__hO__xAllBinaryLayer(j, LayerPlacer__uget_layerInterfaceVisitor(j, this), l_layerInterface)
         if (j.jexc != 0):
             break
     if (j.jexc != 0):

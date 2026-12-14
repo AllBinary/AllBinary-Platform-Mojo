@@ -105,7 +105,7 @@ def HealthHudWidget__m_onHealthChange_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def HealthHudWidget__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, HealthHudWidget__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, HealthHudWidget__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     if True:
@@ -118,7 +118,7 @@ def HealthHudWidget__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: I
             if (not (l_index < HealthHudWidget__uget_max(j, this))):
                 break
             if jt(j, jm_isTime_1__hL(j, HealthHudWidget__uget_timeDelayHelper(j, this), jgetf_startTime(j, HealthHudWidget__uget_gameTickTimeDelayHelper(j, this)))):
-                _ = jm_paintXY_3__hOII(j, HealthHudWidget__uget_animationInterface(j, this), l_graphics, jr_aget(j, HealthHudWidget__uget_xArray(j, this), l_index), jm_getY_0(j, this))
+                _ = jm_paintXY_3__hOII__xGraphics_int_int(j, HealthHudWidget__uget_animationInterface(j, this), l_graphics, jr_aget(j, HealthHudWidget__uget_xArray(j, this), l_index), jm_getY_0(j, this))
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):

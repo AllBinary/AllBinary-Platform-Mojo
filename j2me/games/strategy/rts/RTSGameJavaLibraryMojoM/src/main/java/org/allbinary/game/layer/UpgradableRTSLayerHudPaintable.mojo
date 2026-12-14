@@ -46,7 +46,7 @@ def UpgradableRTSLayerHudPaintable__new_0(mut j: JS) -> Int64:
     return this
 def UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = SelectionHudPaintable__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     var l_font: Int64 = jm_getFont_0(j, l_graphics)
@@ -55,7 +55,7 @@ def UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(mut j: JS, var thi
     _ = UpgradableRTSLayerHudPaintable__uset_charHeight(j, this, jm_getHeight_0(j, l_font))
     if (j.jexc != 0):
         return 0
-    _ = UpgradableRTSLayerHudPaintable__uset_charWidth(j, this, MyFontProcessor__s_defaultCharWidth_1__hO(j, l_font))
+    _ = UpgradableRTSLayerHudPaintable__uset_charWidth(j, this, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(j, l_font))
     if (j.jexc != 0):
         return 0
     return 0
@@ -85,7 +85,7 @@ def UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0(mut j: JS, var this:
     var l_rtsLayer: Int64 = jm_getRtsLayer_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_update_1__hO(j, UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(j, this), l_rtsLayer)
+    _ = jm_update_1__hO__xRTSLayer(j, UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(j, this), l_rtsLayer)
     if (j.jexc != 0):
         return 0
     _ = jm_setAnimationInterface_1__hU(j, this, jm_getVerticleBuildAnimationInterface_0(j, l_rtsLayer))
@@ -117,10 +117,10 @@ def UpgradableRTSLayerHudPaintable__m_updateInfo_0(mut j: JS, var this: Int64) -
     return 0
 def UpgradableRTSLayerHudPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = SelectionHudPaintable__m_paint_1__hO(j, this, l_graphics)
+    _ = SelectionHudPaintable__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_drawChars_6__hAIIUII(j, l_graphics, UpgradableRTSLayerHudPaintable__uget_percentCompleteArray(j, this), 0, UpgradableRTSLayerHudPaintable__uget_currentTotalDigits(j, this), ji(j, (UpgradableRTSLayerHudPaintable__uget_imageX(j, this) + UpgradableRTSLayerHudPaintable__uget_percentCompleteX(j, this))), UpgradableRTSLayerHudPaintable__uget_costY(j, this), 0)

@@ -37,7 +37,7 @@ def WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(mut j: JS, va
     _ = jm_initXYZ_3__hIII(j, l_weaponLayer, l_x, l_y, l_z)
     if (j.jexc != 0):
         return 0
-    _ = jm_init_5__hOIIOO(j, l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
+    _ = jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(j, l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
     if (j.jexc != 0):
         return 0
     return l_weaponLayer

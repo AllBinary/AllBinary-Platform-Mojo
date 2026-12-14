@@ -43,7 +43,7 @@ def RTSLayerHudPaintable__new_0(mut j: JS) -> Int64:
     return this
 def RTSLayerHudPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = SelectionHudPaintable__m_updateMeasurement_1__hO(j, this, l_graphics)
+    _ = SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     var l_font: Int64 = jm_getFont_0(j, l_graphics)
@@ -72,17 +72,17 @@ def RTSLayerHudPaintable__m_updateSelectionInfo_0(mut j: JS, var this: Int64) ->
     return 0
 def RTSLayerHudPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = SelectionHudPaintable__m_paint_1__hO(j, this, l_graphics)
+    _ = SelectionHudPaintable__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     var l_size: Int64 = jr_alen(j, RTSLayerHudPaintable__uget_weaponProperties(j, this))
     if True:
         var l_index: Int64 = 0
-        var jfirst_N77858: Bool = True
+        var jfirst_N77873: Bool = True
         while True:
-            if (not jfirst_N77858):
+            if (not jfirst_N77873):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N77858 = False
+            jfirst_N77873 = False
             if (not (l_index < l_size)):
                 break
             _ = jm_drawString_4__hSUUI(j, l_graphics, jr_aget(j, RTSLayerHudPaintable__uget_weaponProperties(j, this), l_index), RTSLayerHudPaintable__uget_textX(j, this), ji(j, (RTSLayerHudPaintable__uget_y(j, this) + (ji(j, ((ji(j, (l_index + 1))) * RTSLayerHudPaintable__uget_fontHeight(j, this)))))), 0)

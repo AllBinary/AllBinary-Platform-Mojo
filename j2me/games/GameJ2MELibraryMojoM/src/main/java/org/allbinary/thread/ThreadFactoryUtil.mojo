@@ -39,10 +39,10 @@ def ThreadFactoryUtil__s_getInstance_0(mut j: JS) -> Int64:
     return ThreadFactoryUtil__sget_instance(j)
 def ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(mut j: JS, var this: Int64, var p_runnable: Int64) -> Int64:
     var l_runnable: Int64 = p_runnable
-    return jm_getInstanceType_2__hOI(j, this, l_runnable, jm_getType_0(j, l_runnable))
+    return jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(j, this, l_runnable, jm_getType_0(j, l_runnable))
 def ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(mut j: JS, var this: Int64, var p_runnable: Int64) -> Int64:
     var l_runnable: Int64 = p_runnable
-    return jm_getInstanceType_2__hOI(j, this, l_runnable, jm_getType_0(j, l_runnable))
+    return jm_getInstanceType_2__hOI__xABRunnable_int(j, this, l_runnable, jm_getType_0(j, l_runnable))
 def ThreadFactoryUtil__m_getInstanceType_2__pOI(mut j: JS, var this: Int64, var p_runnable: Int64, var p_type: Int64) -> Int64:
     var l_runnable: Int64 = p_runnable
     var l_type: Int64 = p_type
@@ -54,23 +54,23 @@ def ThreadFactoryUtil__m_getInstanceType_2__pOI(mut j: JS, var this: Int64, var 
             var l_demoGameSingleThreadStartRunnable: Int64 = RunnableCanvasSingleThreadStartRunnable__new_1(j, l_runnable)
             if (j.jexc != 0):
                 return 0
-            _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_runnable))), this, jgetf_CONSTRUCTOR(j, l_commonStrings))
+            _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO__xRunnable(j, StringUtil__s_getInstance_0(j), l_runnable))), this, jgetf_CONSTRUCTOR(j, l_commonStrings))
             if (j.jexc != 0):
                 return 0
             var l_primaryThreadPool: Int64 = PrimaryThreadPool__s_getInstance_0(j)
             if (j.jexc != 0):
                 return 0
-            _ = jm_runTask_1__hO(j, l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
+            _ = jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable(j, l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
             if (j.jexc != 0):
                 return 0
         else:
-            _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_runnable))), this, jgetf_CONSTRUCTOR(j, l_commonStrings))
+            _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO__xRunnable(j, StringUtil__s_getInstance_0(j), l_runnable))), this, jgetf_CONSTRUCTOR(j, l_commonStrings))
             if (j.jexc != 0):
                 return 0
             var l_primaryThreadPool_d1: Int64 = PrimaryThreadPool__s_getInstance_0(j)
             if (j.jexc != 0):
                 return 0
-            _ = jm_runTask_1__hO(j, l_primaryThreadPool_d1, l_runnable)
+            _ = jm_runTask_1__hO__xRunnable(j, l_primaryThreadPool_d1, l_runnable)
             if (j.jexc != 0):
                 return 0
     var l_thread: Int64 = Thread__new_2(j, l_runnable, jm_toString_0(j, l_runnable))

@@ -74,7 +74,7 @@ def TsUtil__m_equalIgnoreCase_2__pSS(mut j: JS, var this: Int64, var p_a: Int64,
 def TsUtil__m_equalsNotstring_2__pOO(mut j: JS, var this: Int64, var p_anyType: Int64, var p_object2: Int64) -> Int64:
     var l_anyType: Int64 = p_anyType
     var l_object2: Int64 = p_object2
-    return jm_equals_1__hO(j, l_anyType, l_object2)
+    return jm_equals_1__hO__xAny(j, l_anyType, l_object2)
 def TsUtil__m_getClassClassLoader_1__pO(mut j: JS, var this: Int64, var p_anyType: Int64) -> Int64:
     var l_anyType: Int64 = p_anyType
     return jm_getClassLoader_0(j, jr_classNameOf(j, l_anyType))

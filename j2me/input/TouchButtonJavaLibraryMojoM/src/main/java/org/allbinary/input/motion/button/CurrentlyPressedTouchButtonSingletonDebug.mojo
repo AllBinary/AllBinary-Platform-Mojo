@@ -109,31 +109,31 @@ def CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(mut j: JS,
     return 0
 def CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    _ = jm_appendTouchButtonInput_2__hSO(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(j, this), l_touchButtonInput)
+    _ = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(j, this), l_touchButtonInput)
     if (j.jexc != 0):
         return 0
     return 0
 def CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    _ = jm_appendTouchButtonInput_2__hSO(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(j, this), l_touchButtonInput)
+    _ = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(j, this), l_touchButtonInput)
     if (j.jexc != 0):
         return 0
     return 0
 def CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    _ = jm_appendTouchButtonInput_2__hSO(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(j, this), l_touchButtonInput)
+    _ = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(j, this), l_touchButtonInput)
     if (j.jexc != 0):
         return 0
     return 0
 def CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    _ = jm_appendTouchButtonInput_2__hSO(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(j, this), l_touchButtonInput)
+    _ = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(j, this), l_touchButtonInput)
     if (j.jexc != 0):
         return 0
     return 0
 def CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    _ = jm_appendTouchButtonInput_2__hSO(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(j, this), l_touchButtonInput)
+    _ = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(j, this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(j, this), l_touchButtonInput)
     if (j.jexc != 0):
         return 0
     return 0
@@ -151,7 +151,7 @@ def CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(mut j: JS, var t
     return l_touchButtonInput
 def CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    var l_isRemoved: Int64 = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(j, this, l_touchButtonInput)
+    var l_isRemoved: Int64 = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(j, this, l_touchButtonInput)
     if (j.jexc != 0):
         return 0
     _ = CurrentlyPressedTouchButtonSingletonDebug__uset_listString(j, this, jm_toString_0(j, CurrentlyPressedTouchButtonSingletonDebug__uget_list(j, this)))
@@ -163,7 +163,7 @@ def CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(mut j: JS, var thi
     return l_isRemoved
 def CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    _ = CurrentlyPressedTouchButtonSingleton__m_add_1__hO(j, this, l_touchButtonInput)
+    _ = CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(j, this, l_touchButtonInput)
     if (j.jexc != 0):
         return 0
     _ = CurrentlyPressedTouchButtonSingletonDebug__uset_listString(j, this, jm_toString_0(j, CurrentlyPressedTouchButtonSingletonDebug__uget_list(j, this)))

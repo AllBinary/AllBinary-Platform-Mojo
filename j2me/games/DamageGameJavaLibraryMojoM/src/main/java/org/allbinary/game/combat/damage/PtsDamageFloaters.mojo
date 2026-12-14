@@ -52,11 +52,11 @@ def PtsDamageFloaters__init_1(mut j: JS, var this: Int64, var p_layerInterface: 
         return 0
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, PtsDamageFloaters__uget_lastDamageString(j, this)) - 1))
-        var jfirst_N70656: Bool = True
+        var jfirst_N70671: Bool = True
         while True:
-            if (not jfirst_N70656):
+            if (not jfirst_N70671):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N70656 = False
+            jfirst_N70671 = False
             if (not (l_index >= 0)):
                 break
             _ = jr_aset(j, PtsDamageFloaters__uget_lastDamageString(j, this), l_index, l_CHAR_ARRAY)
@@ -103,11 +103,11 @@ def PtsDamageFloaters__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics:
         return 0
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, PtsDamageFloaters__uget_lastDamage(j, this)) - 1))
-        var jfirst_N71316: Bool = True
+        var jfirst_N71331: Bool = True
         while True:
-            if (not jfirst_N71316):
+            if (not jfirst_N71331):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N71316 = False
+            jfirst_N71331 = False
             if (not (l_index >= 0)):
                 break
             if (jr_aget(j, PtsDamageFloaters__uget_lastDamage(j, this), l_index) != 0):

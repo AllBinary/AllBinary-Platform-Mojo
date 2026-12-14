@@ -35,7 +35,7 @@ def DataOutputStreamFactory__s_getInstance_0(mut j: JS) -> Int64:
     return DataOutputStreamFactory__sget_instance(j)
 def DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(mut j: JS, var this: Int64, var p_file: Int64) -> Int64:
     var l_file: Int64 = p_file
-    var l_idFileOutputStream: Int64 = AbFileOutputStream__s_createFromAbFile_1__hO(j, l_file)
+    var l_idFileOutputStream: Int64 = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(j, l_file)
     if (j.jexc != 0):
         return 0
     var l_idOutData: Int64 = AbDataOutputStream__new_1(j, l_idFileOutputStream)

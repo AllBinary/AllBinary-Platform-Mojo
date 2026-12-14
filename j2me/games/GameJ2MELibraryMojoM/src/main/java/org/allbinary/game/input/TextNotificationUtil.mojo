@@ -75,7 +75,7 @@ def TextNotificationUtil__m_fire_1__pS(mut j: JS, var this: Int64, var p_message
     var l_gameNotificationEvent: Int64 = GameNotificationEvent__new_5(j, this, l_message, TextNotificationUtil__uget_TWO(j, this), jgetf_RED(j, BasicColorFactory__s_getInstance_0(j)), TextNotificationUtil__uget_FALSE(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_fireEvent_1__hO(j, TextNotificationUtil__uget_gameNotificationEventHandler(j, this), l_gameNotificationEvent)
+    _ = jm_fireEvent_1__hO__xGameNotificationEvent(j, TextNotificationUtil__uget_gameNotificationEventHandler(j, this), l_gameNotificationEvent)
     if (j.jexc != 0):
         return 0
     return 0

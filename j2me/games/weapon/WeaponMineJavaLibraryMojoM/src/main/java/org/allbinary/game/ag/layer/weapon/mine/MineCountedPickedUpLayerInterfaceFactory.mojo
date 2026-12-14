@@ -57,10 +57,10 @@ def MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(mut j: 
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
     var l_z: Int64 = p_z
-    var l_sourceLayerInterface: Int64 = jm_get_1__hO(j, l_hashtable, jm_getAt_1__hI(j, MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(j, this), 0))
+    var l_sourceLayerInterface: Int64 = jm_get_1__hO__xAny(j, l_hashtable, jm_getAt_1__hI(j, MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(j, this), 0))
     if (j.jexc != 0):
         return 0
-    var l_angle: Int64 = jm_get_1__hO(j, l_hashtable, jm_getAt_1__hI(j, MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(j, this), 1))
+    var l_angle: Int64 = jm_get_1__hO__xAny(j, l_hashtable, jm_getAt_1__hI(j, MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(j, this), 1))
     if (j.jexc != 0):
         return 0
     var l_scoreableInterface: Int64 = l_sourceLayerInterface

@@ -31,7 +31,7 @@ def GameAdState__m_onVirtualKeyboardEvent_1__pO(mut j: JS, var this: Int64, var 
     return 0
 def GameAdState__m_onEvent_1__pO(mut j: JS, var this: Int64, var p_eventObject: Int64) -> Int64:
     var l_eventObject: Int64 = p_eventObject
-    _ = GameAdStateBase__m_onEvent_1__hO(j, this, l_eventObject)
+    _ = GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(j, this, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

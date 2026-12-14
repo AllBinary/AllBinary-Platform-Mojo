@@ -61,26 +61,26 @@ def InputMapping__m_remove_2__pOO(mut j: JS, var this: Int64, var p_input: Int64
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_START_LABEL(j, CommonLabels__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, l_stringUtil, l_input))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xInput(j, l_stringUtil, l_input))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " == "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, l_stringUtil, l_mappedToInput))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xInput(j, l_stringUtil, l_mappedToInput))
     if (j.jexc != 0):
         return 0
     _ = jm_putF_3__hSOS(j, InputMapping__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jr_str(j, "InputMapping::remove"))
     if (j.jexc != 0):
         return 0
-    var l_list: Int64 = jm_getMappedInput_1__hO(j, this, l_input)
+    var l_list: Int64 = jm_getMappedInput_1__hO__xInput(j, this, l_input)
     if (j.jexc != 0):
         return 0
-    if jt(j, jm_contains_1__hO(j, l_list, l_mappedToInput)):
-        _ = jm_remove_1__hO(j, l_list, l_mappedToInput)
+    if jt(j, jm_contains_1__hO__xInput(j, l_list, l_mappedToInput)):
+        _ = jm_remove_1__hO__xInput(j, l_list, l_mappedToInput)
         if (j.jexc != 0):
             return 0
-        _ = jm_remove_1__hO(j, InputMapping__uget_mappedList(j, this), l_mappedToInput)
+        _ = jm_remove_1__hO__xInput(j, InputMapping__uget_mappedList(j, this), l_mappedToInput)
         if (j.jexc != 0):
             return 0
         _ = jm_delete_2__hII(j, l_stringBuffer, 0, jm_length_0(j, l_stringBuffer))
@@ -89,13 +89,13 @@ def InputMapping__m_remove_2__pOO(mut j: JS, var this: Int64, var p_input: Int64
         _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, "Removed: "))
         if (j.jexc != 0):
             return 0
-        _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, l_stringUtil, l_input))
+        _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xInput(j, l_stringUtil, l_input))
         if (j.jexc != 0):
             return 0
         _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " == "))
         if (j.jexc != 0):
             return 0
-        _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, l_stringUtil, l_mappedToInput))
+        _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xInput(j, l_stringUtil, l_mappedToInput))
         if (j.jexc != 0):
             return 0
         _ = jm_putF_3__hSOS(j, InputMapping__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jr_str(j, "InputMapping::remove"))
@@ -108,13 +108,13 @@ def InputMapping__m_remove_2__pOO(mut j: JS, var this: Int64, var p_input: Int64
         _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, "Not Deleted: "))
         if (j.jexc != 0):
             return 0
-        _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, l_stringUtil, l_input))
+        _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xInput(j, l_stringUtil, l_input))
         if (j.jexc != 0):
             return 0
         _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " == "))
         if (j.jexc != 0):
             return 0
-        _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, l_stringUtil, l_mappedToInput))
+        _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xInput(j, l_stringUtil, l_mappedToInput))
         if (j.jexc != 0):
             return 0
         _ = jm_putF_3__hSOS(j, InputMapping__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jr_str(j, "InputMapping::remove"))
@@ -130,30 +130,30 @@ def InputMapping__m_addMapping_1__pO(mut j: JS, var this: Int64, var p_inputToGa
 def InputMapping__m_add_2__pOO(mut j: JS, var this: Int64, var p_input: Int64, var p_mappedToInput: Int64) -> Int64:
     var l_input: Int64 = p_input
     var l_mappedToInput: Int64 = p_mappedToInput
-    var l_list: Int64 = jm_getMappedInput_1__hO(j, this, l_input)
+    var l_list: Int64 = jm_getMappedInput_1__hO__xInput(j, this, l_input)
     if (j.jexc != 0):
         return 0
-    if jt(j, jnot(j, jm_contains_1__hO(j, l_list, l_mappedToInput))):
-        _ = jm_add_1__hO(j, l_list, l_mappedToInput)
+    if jt(j, jnot(j, jm_contains_1__hO__xInput(j, l_list, l_mappedToInput))):
+        _ = jm_add_1__hO__xInput(j, l_list, l_mappedToInput)
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, InputMapping__uget_mappedList(j, this), l_mappedToInput)
+        _ = jm_add_1__hO__xInput(j, InputMapping__uget_mappedList(j, this), l_mappedToInput)
         if (j.jexc != 0):
             return 0
     return 0
 def InputMapping__m_isMapped_1__pO(mut j: JS, var this: Int64, var p_input: Int64) -> Int64:
     var l_input: Int64 = p_input
-    return jm_contains_1__hO(j, InputMapping__uget_mappedList(j, this), l_input)
+    return jm_contains_1__hO__xInput(j, InputMapping__uget_mappedList(j, this), l_input)
 def InputMapping__m_getMappedInput_1__pO(mut j: JS, var this: Int64, var p_id: Int64) -> Int64:
     var l_id: Int64 = p_id
-    var l_mappingInputCanBeNullList: Int64 = jm_get_1__hO(j, InputMapping__uget_hashtable(j, this), l_id)
+    var l_mappingInputCanBeNullList: Int64 = jm_get_1__hO__xInput(j, InputMapping__uget_hashtable(j, this), l_id)
     if (j.jexc != 0):
         return 0
     if (l_mappingInputCanBeNullList == 0):
         var l_list: Int64 = BasicArrayListD__new_0(j)
         if (j.jexc != 0):
             return 0
-        _ = jm_put_2__hOO(j, InputMapping__uget_hashtable(j, this), l_id, l_list)
+        _ = jm_put_2__hOO__xInput_BasicArrayList(j, InputMapping__uget_hashtable(j, this), l_id, l_list)
         if (j.jexc != 0):
             return 0
         return l_list

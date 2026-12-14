@@ -40,7 +40,7 @@ def DestroyEventCircularStaticPool__new_0(mut j: JS) -> Int64:
     return this
 def DestroyEventCircularStaticPool__m_init_1__pO(mut j: JS, var this: Int64, var p_combatGameCanvas: Int64) -> Int64:
     var l_combatGameCanvas: Int64 = p_combatGameCanvas
-    _ = jm_initAllBinaryEventCircularPool_1__hO(j, DestroyEventCircularStaticPool__uget_EVENT_POOL(j, this), DestroyEventFactory__new_1(j, l_combatGameCanvas))
+    _ = jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory(j, DestroyEventCircularStaticPool__uget_EVENT_POOL(j, this), DestroyEventFactory__new_1(j, l_combatGameCanvas))
     if (j.jexc != 0):
         return 0
     return 0
@@ -49,7 +49,7 @@ def DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO(mut j: JS, var t
     var l_destroyedEvent: Int64 = jm_getNextInstance_0(j, DestroyEventCircularStaticPool__uget_EVENT_POOL(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_setLayerInterfaceForCircularStaticPool_1__hO(j, l_destroyedEvent, l_layerInterface)
+    _ = jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(j, l_destroyedEvent, l_layerInterface)
     if (j.jexc != 0):
         return 0
     return l_destroyedEvent

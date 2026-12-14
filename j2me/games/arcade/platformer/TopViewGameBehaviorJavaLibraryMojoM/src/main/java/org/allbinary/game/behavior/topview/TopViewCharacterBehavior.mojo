@@ -42,11 +42,11 @@ def TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(mut j: JS, var this: Int64,
     var l_basicTopViewGeographicMapCellTypeFactory: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70375: Bool = True
+        var jfirst_N70390: Bool = True
         while True:
-            if (not jfirst_N70375):
+            if (not jfirst_N70390):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70375 = False
+            jfirst_N70390 = False
             if (not (l_index < l_size)):
                 break
             l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(j, jr_aget(j, l_geographicMapInterfaceArray, l_index))

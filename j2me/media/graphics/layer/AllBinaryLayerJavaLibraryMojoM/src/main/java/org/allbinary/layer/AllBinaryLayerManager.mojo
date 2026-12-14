@@ -45,11 +45,11 @@ def AllBinaryLayerManager__m_log_0(mut j: JS, var this: Int64) -> Int64:
     var l_size: Int64 = jr_alen(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this))
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70008: Bool = True
+        var jfirst_N70023: Bool = True
         while True:
-            if (not jfirst_N70008):
+            if (not jfirst_N70023):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70008 = False
+            jfirst_N70023 = False
             if (not (l_index < l_size)):
                 break
             var l_layerProcessorInterface: Int64 = jr_aget(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this), l_index)
@@ -60,28 +60,28 @@ def AllBinaryLayerManager__m_log_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def AllBinaryLayerManager__m_append_1__pO(mut j: JS, var this: Int64, var p_layerInterface: Int64) -> Int64:
     var l_layerInterface: Int64 = p_layerInterface
-    if jt(j, jnot(j, jm_contains_1__hO(j, this, l_layerInterface))):
-        _ = jm_appendProcessors_1__hO(j, this, l_layerInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xAllBinaryLayer(j, this, l_layerInterface))):
+        _ = jm_appendProcessors_1__hO__xAllBinaryLayer(j, this, l_layerInterface)
         if (j.jexc != 0):
             return 0
-        _ = LayerManager__m_append_1__hO(j, this, l_layerInterface)
+        _ = LayerManager__m_append_1__hO__xAllBinaryLayer(j, this, l_layerInterface)
         if (j.jexc != 0):
             return 0
     return 0
 def AllBinaryLayerManager__m_appendAt_2__pOI(mut j: JS, var this: Int64, var p_layerInterface: Int64, var p_index: Int64) -> Int64:
     var l_layerInterface: Int64 = p_layerInterface
     var l_index: Int64 = p_index
-    if jt(j, jnot(j, jm_contains_1__hO(j, this, l_layerInterface))):
-        _ = jm_appendProcessors_1__hO(j, this, l_layerInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xAllBinaryLayer(j, this, l_layerInterface))):
+        _ = jm_appendProcessors_1__hO__xAllBinaryLayer(j, this, l_layerInterface)
         if (j.jexc != 0):
             return 0
-        _ = LayerManager__m_appendAt_2__hOI(j, this, l_layerInterface, l_index)
+        _ = LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(j, this, l_layerInterface, l_index)
         if (j.jexc != 0):
             return 0
     return 0
 def AllBinaryLayerManager__m_appendProcessors_1__pO(mut j: JS, var this: Int64, var p_layerInterface: Int64) -> Int64:
     var l_layerInterface: Int64 = p_layerInterface
-    _ = jm_setLayerInterface_1__hO(j, AllBinaryLayerManager__uget_createLayerManagerEvent(j, this), l_layerInterface)
+    _ = jm_setLayerInterface_1__hO__xAllBinaryLayer(j, AllBinaryLayerManager__uget_createLayerManagerEvent(j, this), l_layerInterface)
     if (j.jexc != 0):
         return 0
     _ = jm_fireEvent_1__hO(j, AllBinaryLayerManager__uget_layerManagerEventHandler(j, this), AllBinaryLayerManager__uget_createLayerManagerEvent(j, this))
@@ -90,16 +90,16 @@ def AllBinaryLayerManager__m_appendProcessors_1__pO(mut j: JS, var this: Int64, 
     var l_layerProcessorInterface: Int64 = 0
     if True:
         var l_index: Int64 = jr_alen(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this))
-        var jfirst_N70619: Bool = True
+        var jfirst_N70634: Bool = True
         while True:
-            jfirst_N70619 = False
+            jfirst_N70634 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             l_layerProcessorInterface = jr_aget(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this), l_index)
             if (j.jexc != 0):
                 break
-            if jt(j, jm_isProcessorLayer_1__hO(j, l_layerProcessorInterface, l_layerInterface)):
-                _ = jm_append_1__hO(j, jm_getLayerManager_0(j, l_layerProcessorInterface), l_layerInterface)
+            if jt(j, jm_isProcessorLayer_1__hO__xAllBinaryLayer(j, l_layerProcessorInterface, l_layerInterface)):
+                _ = jm_append_1__hO__xAllBinaryLayer(j, jm_getLayerManager_0(j, l_layerProcessorInterface), l_layerInterface)
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):
@@ -107,7 +107,7 @@ def AllBinaryLayerManager__m_appendProcessors_1__pO(mut j: JS, var this: Int64, 
     return 0
 def AllBinaryLayerManager__m_remove_1__pO(mut j: JS, var this: Int64, var p_layerInterface: Int64) -> Int64:
     var l_layerInterface: Int64 = p_layerInterface
-    _ = jm_setLayerInterface_1__hO(j, AllBinaryLayerManager__uget_deleteLayerManagerEvent(j, this), l_layerInterface)
+    _ = jm_setLayerInterface_1__hO__xAllBinaryLayer(j, AllBinaryLayerManager__uget_deleteLayerManagerEvent(j, this), l_layerInterface)
     if (j.jexc != 0):
         return 0
     _ = jm_fireDeleteEvent_1__hO(j, AllBinaryLayerManager__uget_layerManagerEventHandler(j, this), AllBinaryLayerManager__uget_deleteLayerManagerEvent(j, this))
@@ -116,20 +116,20 @@ def AllBinaryLayerManager__m_remove_1__pO(mut j: JS, var this: Int64, var p_laye
     var l_layerProcessorInterface: Int64 = 0
     if True:
         var l_index: Int64 = jr_alen(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this))
-        var jfirst_N70987: Bool = True
+        var jfirst_N71002: Bool = True
         while True:
-            jfirst_N70987 = False
+            jfirst_N71002 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             l_layerProcessorInterface = jr_aget(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_remove_1__hO(j, jm_getLayerManager_0(j, l_layerProcessorInterface), l_layerInterface)
+            _ = jm_remove_1__hO__xAllBinaryLayer(j, jm_getLayerManager_0(j, l_layerProcessorInterface), l_layerInterface)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
         return 0
-    _ = LayerManager__m_remove_1__hO(j, this, l_layerInterface)
+    _ = LayerManager__m_remove_1__hO__xAllBinaryLayer(j, this, l_layerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -138,11 +138,11 @@ def AllBinaryLayerManager__m_process_0(mut j: JS, var this: Int64) -> Int64:
     var l_size: Int64 = jr_alen(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this))
     if True:
         var l_index: Int64 = 0
-        var jfirst_N71317: Bool = True
+        var jfirst_N71332: Bool = True
         while True:
-            if (not jfirst_N71317):
+            if (not jfirst_N71332):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N71317 = False
+            jfirst_N71332 = False
             if (not (l_index < l_size)):
                 break
             l_layerProcessorInterface = jr_aget(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this), l_index)
@@ -159,11 +159,11 @@ def AllBinaryLayerManager__m_cleanup_0(mut j: JS, var this: Int64) -> Int64:
     var l_size: Int64 = jr_alen(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this))
     if True:
         var l_index: Int64 = 0
-        var jfirst_N71574: Bool = True
+        var jfirst_N71589: Bool = True
         while True:
-            if (not jfirst_N71574):
+            if (not jfirst_N71589):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N71574 = False
+            jfirst_N71589 = False
             if (not (l_index < l_size)):
                 break
             l_layerProcessorInterface = jr_aget(j, AllBinaryLayerManager__uget_basicLayerProcessorArray(j, this), l_index)

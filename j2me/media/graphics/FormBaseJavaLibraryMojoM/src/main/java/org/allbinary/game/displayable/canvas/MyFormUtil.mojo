@@ -60,7 +60,7 @@ def MyFormUtil__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_grap
     var l_TOTAL_CHAR_WIDTH: Int64 = (Int64(2) if (jt(j, jm_isJOGL_0(j, SWTJOGLProcessor__s_getInstance_0(j))) and jt(j, l_isOpenGL)) else Int64(3))
     if (j.jexc != 0):
         return 0
-    var l_width: Int64 = MyFontProcessor__s_defaultStringWidth_2__hOI(j, l_font, l_TOTAL_CHAR_WIDTH)
+    var l_width: Int64 = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(j, l_font, l_TOTAL_CHAR_WIDTH)
     if (j.jexc != 0):
         return 0
     var l_pointFactory: Int64 = PointFactory__s_getInstance_0(j)

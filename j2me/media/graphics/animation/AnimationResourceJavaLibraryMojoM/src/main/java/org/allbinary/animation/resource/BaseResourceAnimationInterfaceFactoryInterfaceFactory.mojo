@@ -58,11 +58,11 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__p
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(mut j: JS, var this: Int64, var p_resource: Int64, var p_animationInterfaceFactoryInterface: Int64) -> Int64:
     var l_resource: Int64 = p_resource
     var l_animationInterfaceFactoryInterface: Int64 = p_animationInterfaceFactoryInterface
-    if jt(j, jm_containsKey_1__hO(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(j, this), l_resource)):
+    if jt(j, jm_containsKey_1__hO__xAny(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(j, this), l_resource)):
         _ = jthrow(j, Exception__new_1(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Resource Already Created: ")), l_resource))))
         if (j.jexc != 0):
             return 0
-    _ = jm_put_2__hSO(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(j, this), l_resource, l_animationInterfaceFactoryInterface)
+    _ = jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(j, this), l_resource, l_animationInterfaceFactoryInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -85,7 +85,7 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS(
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(mut j: JS, var this: Int64, var p_resource: Int64, var p_rectangle: Int64) -> Int64:
     var l_resource: Int64 = p_resource
     var l_rectangle: Int64 = p_rectangle
-    _ = jm_put_2__hSO(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(j, this), l_resource, l_rectangle)
+    _ = jm_put_2__hSO__xString_Rectangle(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(j, this), l_resource, l_rectangle)
     if (j.jexc != 0):
         return 0
     return 0

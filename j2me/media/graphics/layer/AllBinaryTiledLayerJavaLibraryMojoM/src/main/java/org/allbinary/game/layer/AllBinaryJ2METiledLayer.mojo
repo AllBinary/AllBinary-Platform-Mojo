@@ -37,7 +37,7 @@ def AllBinaryJ2METiledLayer__new_4(mut j: JS, var p_dataId: Int64, var p_tiledLa
     return this
 def AllBinaryJ2METiledLayer__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, AllBinaryJ2METiledLayer__uget_tiledLayerP(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, AllBinaryJ2METiledLayer__uget_tiledLayerP(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -121,7 +121,7 @@ def AllBinaryJ2METiledLayer__m_paintDebug_1__pO(mut j: JS, var this: Int64, var 
                 break
     if (j.jexc != 0):
         return 0
-    _ = jm_setFont_1__hO(j, l_graphics, l_font)
+    _ = jm_setFont_1__hO__xFont(j, l_graphics, l_font)
     if (j.jexc != 0):
         return 0
     return 0

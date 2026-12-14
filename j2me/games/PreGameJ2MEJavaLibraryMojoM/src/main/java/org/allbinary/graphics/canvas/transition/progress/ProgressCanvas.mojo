@@ -245,13 +245,13 @@ def ProgressCanvas__m_setValue_1__pI(mut j: JS, var this: Int64, var p_value: In
     return 0
 def ProgressCanvas__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, ProgressCanvas__uget_paintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, ProgressCanvas__uget_paintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
 def ProgressCanvas__m_paint2_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, ProgressCanvas__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, ProgressCanvas__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_setColor_1__hI(j, l_graphics, jm_intValue_0(j, ProgressCanvas__uget_backgroundBasicColor(j, this)))
@@ -260,7 +260,7 @@ def ProgressCanvas__m_paint2_1__pO(mut j: JS, var this: Int64, var p_graphics: I
     _ = jm_fillRect_4__hIIII(j, l_graphics, 0, 0, jm_getLastWidth_0(j, ProgressCanvas__uget_displayInfo(j, this)), jm_getLastHeight_0(j, ProgressCanvas__uget_displayInfo(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, ProgressCanvas__uget_gauge(j, this), l_graphics, 0, 0)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, ProgressCanvas__uget_gauge(j, this), l_graphics, 0, 0)
     if (j.jexc != 0):
         return 0
     _ = ProgressCanvas__uset_hasPainted(j, this, 1)

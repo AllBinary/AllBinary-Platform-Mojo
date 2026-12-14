@@ -29,12 +29,12 @@ def CollidableCharacterNoDamageBehavior__m_collide_2__pOO(mut j: JS, var this: I
     var l_collisionTypeFactory: Int64 = CollisionTypeFactory__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    var l_collisionType: Int64 = jm_getCollisionTypeWith_1__hO(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    var l_collisionType: Int64 = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(j, jm_getCollidableInferface_0(j, l_collidableInterfaceCompositeInterface), l_ownerLayer)
     if (j.jexc != 0):
         return 0
     if (l_collisionType == jgetf_PICKUP(j, l_collisionTypeFactory)):
         var l_collidableDestroyableDamageableLayer: Int64 = l_ownerLayer
-        _ = jm_doPickupLayer_1__hO(j, jm_getPickupBehavior_0(j, l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
+        _ = jm_doPickupLayer_1__hO__xPickedUpLayerInterface(j, jm_getPickupBehavior_0(j, l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
         if (j.jexc != 0):
             return 0
     else:

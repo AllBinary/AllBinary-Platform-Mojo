@@ -56,10 +56,10 @@ def MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(mut j: JS, var this: I
     var l_mirroredCurrentPoint: Int64 = jm_createXY_2__hII(j, l_pointFactory, l_currentNewX, jm_getY_0(j, jm_getCurrentPoint_0(j, l_motionGestureEvent)))
     if (j.jexc != 0):
         return 0
-    _ = jm_setPreviousPoint_1__hO(j, l_event, l_mirroredPreviousPoint)
+    _ = jm_setPreviousPoint_1__hO__xGPoint(j, l_event, l_mirroredPreviousPoint)
     if (j.jexc != 0):
         return 0
-    _ = jm_setCurrentPoint_1__hO(j, l_event, l_mirroredCurrentPoint)
+    _ = jm_setCurrentPoint_1__hO__xGPoint(j, l_event, l_mirroredCurrentPoint)
     if (j.jexc != 0):
         return 0
     return l_event

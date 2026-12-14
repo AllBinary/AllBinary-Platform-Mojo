@@ -25,7 +25,7 @@ def FrictionProperties__new_0(mut j: JS) -> Int64:
 def FrictionProperties__m_friction_2__pOI(mut j: JS, var this: Int64, var p_velocityProperties: Int64, var p_nominator: Int64) -> Int64:
     var l_velocityProperties: Int64 = p_velocityProperties
     var l_nominator: Int64 = p_nominator
-    _ = jm_reduce_3__hOII(j, DragVelocityBehavior__sget_instance(j), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0(j))
+    _ = jm_reduce_3__hOII__xVelocityProperties_int_int(j, DragVelocityBehavior__sget_instance(j), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0(j))
     if (j.jexc != 0):
         return 0
     return 0

@@ -37,10 +37,10 @@ def SimpleGeographicMap__init_6(mut j: JS, var this: Int64, var p_id: Int64, var
     _ = SimpleGeographicMap__uset_name(j, this, l_name)
     _ = SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(j, this, l_cellTypeIdToGeographicMapCellType)
     _ = SimpleGeographicMap__uset_tiledLayer(j, this, l_tiledLayer)
-    _ = jm_setBackgroundBasicColor_1__hO(j, this, l_backgroundBasicColor)
+    _ = jm_setBackgroundBasicColor_1__hO__xBasicColor(j, this, l_backgroundBasicColor)
     if (j.jexc != 0):
         return 0
-    _ = jm_setForegroundBasicColor_1__hO(j, this, l_foregroundBasicColor)
+    _ = jm_setForegroundBasicColor_1__hO__xBasicColor(j, this, l_foregroundBasicColor)
     if (j.jexc != 0):
         return 0
     return 0

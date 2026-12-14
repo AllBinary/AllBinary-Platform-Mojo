@@ -108,7 +108,7 @@ def GameConfigurationCentral__m_load_1__pO(mut j: JS, var this: Int64, var p_abe
         _ = jm_clear_0(j, l_keyValuePersistance)
         if (j.jexc != 0):
             break
-        _ = jm_loadAll_1__hO(j, l_keyValuePersistance, l_abeClientInformation)
+        _ = jm_loadAll_1__hO__xAbeClientInformationInterface(j, l_keyValuePersistance, l_abeClientInformation)
         if (j.jexc != 0):
             break
         var l_list: Int64 = jm_getIds_0(j, l_keyValuePersistance)
@@ -121,7 +121,7 @@ def GameConfigurationCentral__m_load_1__pO(mut j: JS, var this: Int64, var p_abe
             var l_anyType: Int64 = jm_getName_0(j, GameConfigurationCentral__uget_SCALE(j, this))
             if (j.jexc != 0):
                 break
-            var l_value: Int64 = jm_get_1__hO(j, l_hashtable, l_anyType)
+            var l_value: Int64 = jm_get_1__hO__xAny(j, l_hashtable, l_anyType)
             if (j.jexc != 0):
                 break
             _ = jm_setValue_1__hU(j, GameConfigurationCentral__uget_SCALE(j, this), jm_getAt_1__hI(j, l_smallIntegerSingletonFactory, jm_intValue_0(j, Integer__s_valueOfString_1(j, l_value))))

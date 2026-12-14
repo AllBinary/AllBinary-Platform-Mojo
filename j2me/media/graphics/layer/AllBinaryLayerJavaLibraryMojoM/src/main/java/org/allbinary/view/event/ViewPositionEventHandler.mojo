@@ -40,8 +40,8 @@ def ViewPositionEventHandler__new_0(mut j: JS) -> Int64:
     return this
 def ViewPositionEventHandler__m_addListener_1__pO(mut j: JS, var this: Int64, var p_layerInterface: Int64) -> Int64:
     var l_layerInterface: Int64 = p_layerInterface
-    if jt(j, jnot(j, jm_contains_1__hO(j, ViewPositionEventHandler__uget_list(j, this), l_layerInterface))):
-        _ = jm_add_1__hO(j, ViewPositionEventHandler__uget_list(j, this), l_layerInterface)
+    if jt(j, jnot(j, jm_contains_1__hO__xAllBinaryLayer(j, ViewPositionEventHandler__uget_list(j, this), l_layerInterface))):
+        _ = jm_add_1__hO__xAllBinaryLayer(j, ViewPositionEventHandler__uget_list(j, this), l_layerInterface)
         if (j.jexc != 0):
             return 0
     return 0
@@ -55,10 +55,10 @@ def ViewPositionEventHandler__m_removeAllListeners_0(mut j: JS, var this: Int64)
     return 0
 def ViewPositionEventHandler__m_removeListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, ViewPositionEventHandler__uget_list(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, ViewPositionEventHandler__uget_list(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_removeListener_1__hO(j, this, l_eventListenerInterface)
+    _ = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
@@ -66,16 +66,16 @@ def ViewPositionEventHandler__m_fireEvent_1__pO(mut j: JS, var this: Int64, var 
     var l_eventObject: Int64 = p_eventObject
     if True:
         var l_index: Int64 = jm_size_0(j, ViewPositionEventHandler__uget_list(j, this))
-        var jfirst_N69686: Bool = True
+        var jfirst_N69701: Bool = True
         while True:
-            jfirst_N69686 = False
+            jfirst_N69701 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             while True:
                 var l_layerInterface: Int64 = jr_aget(j, jgetf_objectArray(j, ViewPositionEventHandler__uget_list(j, this)), l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_onChangeEvent_1__hO(j, l_layerInterface, l_eventObject)
+                _ = jm_onChangeEvent_1__hO__xViewPositionEvent(j, l_layerInterface, l_eventObject)
                 if (j.jexc != 0):
                     break
                 break
@@ -89,7 +89,7 @@ def ViewPositionEventHandler__m_fireEvent_1__pO(mut j: JS, var this: Int64, var 
                 break
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_fireEvent_1__hO(j, this, l_eventObject)
+    _ = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(j, this, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0
@@ -97,7 +97,7 @@ def ViewPositionEventHandler__m_process_2__pOO(mut j: JS, var this: Int64, var p
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_viewPositionEventListenerInterface: Int64 = (l_eventListenerInterface)
-    _ = jm_onChangeEvent_1__hO(j, l_viewPositionEventListenerInterface, l_eventObject)
+    _ = jm_onChangeEvent_1__hO__xViewPositionEvent(j, l_viewPositionEventListenerInterface, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

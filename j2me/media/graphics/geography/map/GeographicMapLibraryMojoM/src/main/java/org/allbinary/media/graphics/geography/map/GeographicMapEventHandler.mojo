@@ -40,8 +40,8 @@ def GeographicMapEventHandler__new_0(mut j: JS) -> Int64:
     return this
 def GeographicMapEventHandler__m_addListener_1__pO(mut j: JS, var this: Int64, var p_gameLayer: Int64) -> Int64:
     var l_gameLayer: Int64 = p_gameLayer
-    if jt(j, jnot(j, jm_contains_1__hO(j, GeographicMapEventHandler__uget_list(j, this), l_gameLayer))):
-        _ = jm_add_1__hO(j, GeographicMapEventHandler__uget_list(j, this), l_gameLayer)
+    if jt(j, jnot(j, jm_contains_1__hO__xAllBinaryGameLayer(j, GeographicMapEventHandler__uget_list(j, this), l_gameLayer))):
+        _ = jm_add_1__hO__xAllBinaryGameLayer(j, GeographicMapEventHandler__uget_list(j, this), l_gameLayer)
         if (j.jexc != 0):
             return 0
     return 0
@@ -55,19 +55,19 @@ def GeographicMapEventHandler__m_removeAllListeners_0(mut j: JS, var this: Int64
     return 0
 def GeographicMapEventHandler__m_removeListener_1__pO(mut j: JS, var this: Int64, var p_eventListenerInterface: Int64) -> Int64:
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
-    _ = jm_remove_1__hO(j, GeographicMapEventHandler__uget_list(j, this), l_eventListenerInterface)
+    _ = jm_remove_1__hO__xEventListenerInterface(j, GeographicMapEventHandler__uget_list(j, this), l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
-    _ = BasicEventHandler__m_removeListener_1__hO(j, this, l_eventListenerInterface)
+    _ = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(j, this, l_eventListenerInterface)
     if (j.jexc != 0):
         return 0
     return 0
 def GeographicMapEventHandler__m_fireEvent_0(mut j: JS, var this: Int64) -> Int64:
     if True:
         var l_index: Int64 = jm_size_0(j, GeographicMapEventHandler__uget_list(j, this))
-        var jfirst_N69961: Bool = True
+        var jfirst_N69976: Bool = True
         while True:
-            jfirst_N69961 = False
+            jfirst_N69976 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             while True:

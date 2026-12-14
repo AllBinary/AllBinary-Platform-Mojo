@@ -52,17 +52,17 @@ def AssignWaypointsUtil__m_set_2__pOO(mut j: JS, var this: Int64, var p_unitLaye
             break
         if True:
             var l_index: Int64 = ji(j, (jm_size_0(j, l_list) - 1))
-            var jfirst_N79143: Bool = True
+            var jfirst_N79158: Bool = True
             while True:
-                if (not jfirst_N79143):
+                if (not jfirst_N79158):
                     l_index = ji(j, (l_index - 1))
-                jfirst_N79143 = False
+                jfirst_N79158 = False
                 if (not (l_index >= 0)):
                     break
                 var l_ownedWaypointLayer: Int64 = jm_get_1__hI(j, l_list, l_index)
                 if (j.jexc != 0):
                     break
-                _ = jm_setRtsLayer_1__hO(j, AssignWaypointsUtil__uget_WAYPOINT_EVENT(j, this), l_ownedWaypointLayer)
+                _ = jm_setRtsLayer_1__hO__xRTSLayer(j, AssignWaypointsUtil__uget_WAYPOINT_EVENT(j, this), l_ownedWaypointLayer)
                 if (j.jexc != 0):
                     break
                 _ = jm_onWaypointEvent_1__hO(j, l_unitWaypointBehavior, AssignWaypointsUtil__uget_WAYPOINT_EVENT(j, this))
@@ -74,7 +74,7 @@ def AssignWaypointsUtil__m_set_2__pOO(mut j: JS, var this: Int64, var p_unitLaye
         if (j.jexc != 0):
             break
         if (l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER(j)):
-            _ = jm_setRtsLayer_1__hO(j, AssignWaypointsUtil__uget_WAYPOINT_EVENT(j, this), l_waypointLayer)
+            _ = jm_setRtsLayer_1__hO__xPathFindingLayerInterface(j, AssignWaypointsUtil__uget_WAYPOINT_EVENT(j, this), l_waypointLayer)
             if (j.jexc != 0):
                 break
             _ = jm_onWaypointEvent_1__hO(j, l_unitWaypointBehavior, AssignWaypointsUtil__uget_WAYPOINT_EVENT(j, this))

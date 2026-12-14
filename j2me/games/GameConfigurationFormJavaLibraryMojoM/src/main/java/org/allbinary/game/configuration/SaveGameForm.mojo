@@ -53,7 +53,7 @@ def SaveGameForm__init_4(mut j: JS, var this: Int64, var p_commandListener: Int6
     _ = jm_appendItem_2__hOO(j, SaveGameForm__uget_meUtil(j, this), this, TextField__new_4(j, jr_str(j, "Name: "), l_timeString, 30, TextField__sget_ANY(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_initCommands_1__hO(j, this, l_commandListener)
+    _ = jm_initCommands_1__hO__xCommandListener(j, this, l_commandListener)
     if (j.jexc != 0):
         return 0
     return 0
@@ -78,7 +78,7 @@ def SaveGameForm__m_initCommands_1__pO(mut j: JS, var this: Int64, var p_cmdList
     _ = jm_addCommand_1__hU(j, this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(j, l_gameCommandsFactory))
     if (j.jexc != 0):
         return 0
-    _ = jm_setCommandListener_1__hO(j, this, l_cmdListener)
+    _ = jm_setCommandListener_1__hO__xCommandListener(j, this, l_cmdListener)
     if (j.jexc != 0):
         return 0
     return 0

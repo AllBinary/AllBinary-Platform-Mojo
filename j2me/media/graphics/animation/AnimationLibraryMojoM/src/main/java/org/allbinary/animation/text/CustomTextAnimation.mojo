@@ -43,7 +43,7 @@ def CustomTextAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_gra
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = jm_process_1__hO(j, CustomTextAnimation__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, CustomTextAnimation__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     var l_existingFont: Int64 = jm_getFont_0(j, l_graphics)
@@ -52,10 +52,10 @@ def CustomTextAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64, var p_gra
     _ = jm_setFont_2__hOO(j, CustomTextAnimation__uget_fontDebugFactory(j, this), CustomTextAnimation__uget_font(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = TextAnimation__m_paintXYNoUpdate_3__hOII(j, this, l_graphics, l_x, l_y)
+    _ = TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(j, this, l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
-    _ = jm_setFont_2__hOO(j, CustomTextAnimation__uget_fontDebugFactory(j, this), l_existingFont, l_graphics)
+    _ = jm_setFont_2__hOO__xFont_Graphics(j, CustomTextAnimation__uget_fontDebugFactory(j, this), l_existingFont, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -74,7 +74,7 @@ def CustomTextAnimation__m_setScale_2__pDD(mut j: JS, var this: Int64, var p_sca
 def CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(mut j: JS, var this: Int64, var p_text: Int64, var p_textChangeListener: Int64) -> Int64:
     var l_text: Int64 = p_text
     var l_textChangeListener: Int64 = p_textChangeListener
-    _ = TextAnimation__m_setTextWithOnMeasure_2__hSO(j, this, l_text, l_textChangeListener)
+    _ = TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(j, this, l_text, l_textChangeListener)
     if (j.jexc != 0):
         return 0
     return 0

@@ -40,11 +40,11 @@ def SelectAdvancedRTSLayerVisitor__m_visit_1__pO(mut j: JS, var this: Int64, var
         var l_unitLayer: Int64 = 0
         if True:
             var l_index: Int64 = ji(j, (jm_size_0(j, l_list) - 1))
-            var jfirst_N78922: Bool = True
+            var jfirst_N78937: Bool = True
             while True:
-                if (not jfirst_N78922):
+                if (not jfirst_N78937):
                     l_index = ji(j, (l_index - 1))
-                jfirst_N78922 = False
+                jfirst_N78937 = False
                 if (not (l_index >= 0)):
                     break
                 l_currentRTSLayer = jm_get_1__hI(j, l_list, l_index)
@@ -52,10 +52,10 @@ def SelectAdvancedRTSLayerVisitor__m_visit_1__pO(mut j: JS, var this: Int64, var
                     break
                 if (jm_getType_0(j, l_currentRTSLayer) == UnitLayer__s_getStaticType_0(j)):
                     l_unitLayer = l_currentRTSLayer
-                    _ = jm_setParentLayer_1__hO(j, l_unitLayer, l_rtsGameLayer)
+                    _ = jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(j, l_unitLayer, l_rtsGameLayer)
                     if (j.jexc != 0):
                         break
-                    _ = jm_set_2__hOO(j, l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
+                    _ = jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(j, l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
                     if (j.jexc != 0):
                         break
         if (j.jexc != 0):

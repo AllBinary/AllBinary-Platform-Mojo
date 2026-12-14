@@ -49,18 +49,18 @@ def FlockingAI__m_processAI_1__pO(mut j: JS, var this: Int64, var p_allBinaryLay
     var l_ownerLayerInterface: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N80771: Bool = True
+        var jfirst_N80907: Bool = True
         while True:
-            if (not jfirst_N80771):
+            if (not jfirst_N80907):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N80771 = False
+            jfirst_N80907 = False
             if (not (l_index < l_size)):
                 break
             l_allBinaryLayer = jm_get_1__hI(j, l_list, l_index)
             if (j.jexc != 0):
                 break
             if (jm_getType_0(j, l_allBinaryLayer) != WeaponLayer__s_getStaticType_0(j)):
-                var l_distance: Int64 = jm_getXYDistance_1__hO(j, this, l_allBinaryLayer)
+                var l_distance: Int64 = jm_getXYDistance_1__hO__xAllBinaryLayer(j, this, l_allBinaryLayer)
                 if (j.jexc != 0):
                     break
                 if (l_distance > l_maxDistance):

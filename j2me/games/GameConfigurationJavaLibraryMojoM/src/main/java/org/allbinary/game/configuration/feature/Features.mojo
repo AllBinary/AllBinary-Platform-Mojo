@@ -56,24 +56,24 @@ def Features__new_0(mut j: JS) -> Int64:
     return this
 def Features__m_addDefault_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
-    _ = jm_add_1__hO(j, this, l_gameFeature)
+    _ = jm_add_1__hO__xFeature(j, this, l_gameFeature)
     if (j.jexc != 0):
         return 0
-    if jt(j, jnot(j, jm_contains_1__hO(j, Features__uget_defaultList(j, this), l_gameFeature))):
-        _ = jm_add_1__hO(j, Features__uget_defaultList(j, this), l_gameFeature)
+    if jt(j, jnot(j, jm_contains_1__hO__xFeature(j, Features__uget_defaultList(j, this), l_gameFeature))):
+        _ = jm_add_1__hO__xFeature(j, Features__uget_defaultList(j, this), l_gameFeature)
         if (j.jexc != 0):
             return 0
     return 0
 def Features__m_add_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
-    if jt(j, jnot(j, jm_contains_1__hO(j, Features__uget_list(j, this), l_gameFeature))):
+    if jt(j, jnot(j, jm_contains_1__hO__xFeature(j, Features__uget_list(j, this), l_gameFeature))):
         _ = jm_putF_3__hSOS(j, Features__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_LABEL(j, CommonLabels__s_getInstance_0(j))), jm_toString_0(j, l_gameFeature))), this, jgetf_ADD(j, Features__uget_commonStrings(j, this)))
         if (j.jexc != 0):
             return 0
-        _ = jm_add_1__hO(j, Features__uget_list(j, this), l_gameFeature)
+        _ = jm_add_1__hO__xFeature(j, Features__uget_list(j, this), l_gameFeature)
         if (j.jexc != 0):
             return 0
-        _ = jm_fireEvent_1__hO(j, GameFeatureEventHandler__s_getInstance_0(j), GameFeatureEvent__new_2(j, l_gameFeature, jm_toString_0(j, l_gameFeature)))
+        _ = jm_fireEvent_1__hO__xGameFeatureEvent(j, GameFeatureEventHandler__s_getInstance_0(j), GameFeatureEvent__new_2(j, l_gameFeature, jm_toString_0(j, l_gameFeature)))
         if (j.jexc != 0):
             return 0
     return 0
@@ -82,23 +82,23 @@ def Features__m_removeDefault_1__pO(mut j: JS, var this: Int64, var p_gameFeatur
     _ = jm_putF_3__hSOS(j, Features__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_LABEL(j, CommonLabels__s_getInstance_0(j))), jm_toString_0(j, l_gameFeature))), this, jr_str(j, "removeDefault"))
     if (j.jexc != 0):
         return 0
-    _ = jm_remove_1__hO(j, this, l_gameFeature)
+    _ = jm_remove_1__hO__xFeature(j, this, l_gameFeature)
     if (j.jexc != 0):
         return 0
-    _ = jm_remove_1__hO(j, Features__uget_defaultList(j, this), l_gameFeature)
+    _ = jm_remove_1__hO__xFeature(j, Features__uget_defaultList(j, this), l_gameFeature)
     if (j.jexc != 0):
         return 0
     return 0
 def Features__m_remove_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
-    if jt(j, jm_contains_1__hO(j, Features__uget_list(j, this), l_gameFeature)):
+    if jt(j, jm_contains_1__hO__xFeature(j, Features__uget_list(j, this), l_gameFeature)):
         _ = jm_putF_3__hSOS(j, Features__uget_logUtil(j, this), jgetf_START(j, Features__uget_commonStrings(j, this)), this, jgetf_REMOVE(j, Features__uget_commonStrings(j, this)))
         if (j.jexc != 0):
             return 0
-        _ = jm_remove_1__hO(j, Features__uget_list(j, this), l_gameFeature)
+        _ = jm_remove_1__hO__xFeature(j, Features__uget_list(j, this), l_gameFeature)
         if (j.jexc != 0):
             return 0
-        _ = jm_fireEvent_1__hO(j, GameFeatureEventHandler__s_getInstance_0(j), GameFeatureEvent__new_2(j, l_gameFeature, jm_toString_0(j, l_gameFeature)))
+        _ = jm_fireEvent_1__hO__xGameFeatureEvent(j, GameFeatureEventHandler__s_getInstance_0(j), GameFeatureEvent__new_2(j, l_gameFeature, jm_toString_0(j, l_gameFeature)))
         if (j.jexc != 0):
             return 0
     return 0
@@ -178,18 +178,18 @@ def Features__m_init_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def Features__m_isDefault_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
-    return jm_contains_1__hO(j, Features__uget_defaultList(j, this), l_gameFeature)
+    return jm_contains_1__hO__xFeature(j, Features__uget_defaultList(j, this), l_gameFeature)
 def Features__m_isFeature_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
-    return jm_contains_1__hO(j, Features__uget_list(j, this), l_gameFeature)
+    return jm_contains_1__hO__xFeature(j, Features__uget_list(j, this), l_gameFeature)
 def Features__m_toggle_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
-    if jt(j, jm_isFeature_1__hO(j, this, l_gameFeature)):
-        _ = jm_remove_1__hO(j, this, l_gameFeature)
+    if jt(j, jm_isFeature_1__hO__xFeature(j, this, l_gameFeature)):
+        _ = jm_remove_1__hO__xFeature(j, this, l_gameFeature)
         if (j.jexc != 0):
             return 0
     else:
-        _ = jm_add_1__hO(j, this, l_gameFeature)
+        _ = jm_add_1__hO__xFeature(j, this, l_gameFeature)
         if (j.jexc != 0):
             return 0
     return 0

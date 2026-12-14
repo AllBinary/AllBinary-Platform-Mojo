@@ -49,7 +49,7 @@ def BasicTopViewGeographicMapCellTypeFactory__init_2(mut j: JS, var this: Int64,
     var l_STAIRS_UP_CELL_TYPE: Int64 = l_BLOCK_CELL_TYPE
     var l_STAIRS_DOWN_CELL_TYPE: Int64 = l_BLOCK_CELL_TYPE
     var l_OTHER_CELL_TYPE: Int64 = l_BLOCK_CELL_TYPE
-    var l_keyArray: Int64 = jm_getKeysAsArray_1__hO(j, HashtableUtil__s_getInstance_0(j), l_tileTypeToTileIdsMap)
+    var l_keyArray: Int64 = jm_getKeysAsArray_1__hO__xABHashtable(j, HashtableUtil__s_getInstance_0(j), l_tileTypeToTileIdsMap)
     if (j.jexc != 0):
         return 0
     var l_size: Int64 = jr_alen(j, l_keyArray)
@@ -58,11 +58,11 @@ def BasicTopViewGeographicMapCellTypeFactory__init_2(mut j: JS, var this: Int64,
     var l_basicPlatormGeographicMapCellType: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N69310: Bool = True
+        var jfirst_N69353: Bool = True
         while True:
-            if (not jfirst_N69310):
+            if (not jfirst_N69353):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N69310 = False
+            jfirst_N69353 = False
             if (not (l_index < l_size)):
                 break
             l_key = jr_aget(j, l_keyArray, l_index)
@@ -145,7 +145,7 @@ def BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(mut j: JS, var th
     return jr_aget(j, jm_getTypes_0(j, BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(j, this)), 0)
 def BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(mut j: JS, var this: Int64, var p_cellType: Int64) -> Int64:
     var l_cellType: Int64 = p_cellType
-    if jt(j, jm_isType_1__hO(j, BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(j, this), l_cellType)):
+    if jt(j, jm_isType_1__hO__xGeographicMapCellType(j, BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(j, this), l_cellType)):
         return 1
     return 0
 def BasicTopViewGeographicMapCellTypeFactory__m_toString_0(mut j: JS, var this: Int64) -> Int64:

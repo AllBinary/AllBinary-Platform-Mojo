@@ -82,11 +82,11 @@ def TestingInputSingleton__m_processInputList_2__pOO(mut j: JS, var this: Int64,
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N79115: Bool = True
+        var jfirst_N79235: Bool = True
         while True:
-            if (not jfirst_N79115):
+            if (not jfirst_N79235):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N79115 = False
+            jfirst_N79235 = False
             if (not (l_index < l_size)):
                 break
             l_gameKeyEvent = (jr_aget(j, jgetf_objectArray(j, l_list), l_index))
@@ -112,7 +112,7 @@ def TestingInputSingleton__m_processInput_1__pO(mut j: JS, var this: Int64, var 
     return 0
 def TestingInputSingleton__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, TestingInputSingleton__uget_testInputPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, TestingInputSingleton__uget_testInputPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

@@ -43,7 +43,7 @@ def EndGameProcessor__m_process_0(mut j: JS, var this: Int64) -> Int64:
                     _ = jm_selectHighScores_0(j, l_highScoresBase)
                     if (j.jexc != 0):
                         return 0
-                    _ = jm_setHighScores_1__hO(j, jm_getRealHighScoresPaintable_0(j, EndGameProcessor__uget_gameCanvas(j, this)), l_highScores)
+                    _ = jm_setHighScores_1__hO__xHighScores(j, jm_getRealHighScoresPaintable_0(j, EndGameProcessor__uget_gameCanvas(j, this)), l_highScores)
                     if (j.jexc != 0):
                         return 0
                     _ = jm_setGameState_1__hU(j, EndGameProcessor__uget_gameCanvas(j, this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(j, EndGameProcessor__uget_gameStateFactory(j, this)))

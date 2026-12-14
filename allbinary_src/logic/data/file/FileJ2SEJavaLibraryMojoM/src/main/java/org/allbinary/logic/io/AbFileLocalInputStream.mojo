@@ -11,7 +11,7 @@ def AbFileLocalInputStream__initFields(mut j: JS, var this: Int64) -> Int64:
     return 0
 def AbFileLocalInputStream__init_1(mut j: JS, var this: Int64, var p_file: Int64) -> Int64:
     var l_file: Int64 = p_file
-    _ = AbFileInputStream__init_1(j, this, jm_getPath_0(j, AbFileNativeUtil__s_get_1__hO(j, l_file)))
+    _ = AbFileInputStream__init_1(j, this, jm_getPath_0(j, AbFileNativeUtil__s_get_1__hO__xAbFile(j, l_file)))
     if (j.jexc != 0):
         return 0
     _ = AbFileLocalInputStream__initFields(j, this)

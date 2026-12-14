@@ -37,7 +37,7 @@ def FullScreenUtil__m_initOnRun_2__pOO(mut j: JS, var this: Int64, var p_fullScr
     var l_fullScreenInterface: Int64 = p_fullScreenInterface
     var l_commandListener: Int64 = p_commandListener
     if (l_commandListener != 0):
-        _ = jm_init_1__hO(j, this, l_fullScreenInterface)
+        _ = jm_init_1__hO__xCanvas(j, this, l_fullScreenInterface)
         if (j.jexc != 0):
             return 0
     return 0

@@ -84,14 +84,14 @@ def AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(mut j: JS, 
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N74391: Bool = True
+        var jfirst_N74418: Bool = True
         while True:
-            if (not jfirst_N74391):
+            if (not jfirst_N74418):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N74391 = False
+            jfirst_N74418 = False
             if (not (l_index < l_size)):
                 break
-            _ = jr_aset(j, l_scaledImageArray, l_index, jm_createImage_5__hOIIII(j, AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(j, this), l_image, jm_getWidth_0(j, l_image), jm_getHeight_0(j, l_image), jgetf_scaleWidth(j, AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(j, this)), jgetf_scaleHeight(j, AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(j, this))))
+            _ = jr_aset(j, l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(j, AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(j, this), l_image, jm_getWidth_0(j, l_image), jm_getHeight_0(j, l_image), jgetf_scaleWidth(j, AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(j, this)), jgetf_scaleHeight(j, AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(j, this))))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

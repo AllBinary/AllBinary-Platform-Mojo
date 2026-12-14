@@ -68,7 +68,7 @@ def CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(mut j: JS, var th
             jfirst_N67688 = False
             if (not (l_index < l_size)):
                 break
-            _ = jm_setInitialScale_1__hO(j, jr_aget(j, CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(j, this), l_index), l_scaleProperties)
+            _ = jm_setInitialScale_1__hO__xScaleProperties(j, jr_aget(j, CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(j, this), l_index), l_scaleProperties)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):

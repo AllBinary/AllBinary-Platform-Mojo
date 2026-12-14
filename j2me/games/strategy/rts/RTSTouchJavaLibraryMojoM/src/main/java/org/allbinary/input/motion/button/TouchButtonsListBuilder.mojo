@@ -51,7 +51,7 @@ def TouchButtonsListBuilder__m_addList_1__pO(mut j: JS, var this: Int64, var p_l
     return 0
 def TouchButtonsListBuilder__m_add_1__pO(mut j: JS, var this: Int64, var p_baseTouchInput: Int64) -> Int64:
     var l_baseTouchInput: Int64 = p_baseTouchInput
-    _ = jm_add_1__hO(j, TouchButtonsListBuilder__uget_baseTouchInputList(j, this), l_baseTouchInput)
+    _ = jm_add_1__hO__xBaseTouchInput(j, TouchButtonsListBuilder__uget_baseTouchInputList(j, this), l_baseTouchInput)
     if (j.jexc != 0):
         return 0
     return 0

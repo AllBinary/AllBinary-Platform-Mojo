@@ -40,7 +40,7 @@ def OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(mut j: JS, var this: Int64, var p_bm
     if (j.jexc != 0):
         return 0
     return 0
-def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(mut j: JS, var this: Int64, var p_gl: Int64, var p_glVersion: Int64, var p_target: Int64, var p_level: Int64, var p_generateMipMap: Int64, var p_openGLESImage: Int64, var p_border: Int64, var p_flip: Int64) -> Int64:
+def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(mut j: JS, var this: Int64, var p_gl: Int64, var p_glVersion: Int64, var p_target: Int64, var p_level: Int64, var p_generateMipMap: Int64, var p_openGLESImage: Int64, var p_border: Int64, var p_flip: Int64) -> Int64:
     var l_gl: Int64 = p_gl
     var l_glVersion: Int64 = p_glVersion
     var l_target: Int64 = p_target
@@ -53,7 +53,7 @@ def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(mut j: JS, var this: Int64, var p_
     if (j.jexc != 0):
         return 0
     return 0
-def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(mut j: JS, var this: Int64, var p_gl: Int64, var p_glVersion: Int64, var p_target: Int64, var p_level: Int64, var p_generateMipMap: Int64, var p_bitmap: Int64, var p_border: Int64, var p_flip: Int64) -> Int64:
+def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(mut j: JS, var this: Int64, var p_gl: Int64, var p_glVersion: Int64, var p_target: Int64, var p_level: Int64, var p_generateMipMap: Int64, var p_bitmap: Int64, var p_border: Int64, var p_flip: Int64) -> Int64:
     var l_gl: Int64 = p_gl
     var l_glVersion: Int64 = p_glVersion
     var l_target: Int64 = p_target

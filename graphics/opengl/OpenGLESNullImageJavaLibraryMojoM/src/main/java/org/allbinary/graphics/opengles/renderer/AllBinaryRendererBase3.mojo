@@ -32,7 +32,7 @@ def AllBinaryRendererBase3__m_update_1__pO(mut j: JS, var this: Int64, var p_gl:
         if (j.jexc != 0):
             break
         if (l_openGLESImage != 0):
-            _ = jm_set_1__hO(j, l_openGLESImage, l_gl)
+            _ = jm_set_1__hO__xGL10(j, l_openGLESImage, l_gl)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -40,7 +40,7 @@ def AllBinaryRendererBase3__m_update_1__pO(mut j: JS, var this: Int64, var p_gl:
     return 0
 def AllBinaryRendererBase3__m_add_1__pO(mut j: JS, var this: Int64, var p_image: Int64) -> Int64:
     var l_image: Int64 = p_image
-    _ = jm_add_1__hO(j, AllBinaryRendererBase3__uget_list(j, this), l_image)
+    _ = jm_add_1__hO__xImage(j, AllBinaryRendererBase3__uget_list(j, this), l_image)
     if (j.jexc != 0):
         return 0
     return 0

@@ -61,7 +61,7 @@ def DemoGameMidlet__m_setDemo_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_start_0(j, l_progressCanvas)
     if (j.jexc != 0):
         return 0
-    _ = jm_runTask_1__hO(j, PrimaryThreadPool__s_getInstance_0(j), DemoRunnable__new_1(j, this))
+    _ = jm_runTask_1__hO__xDemoRunnable(j, PrimaryThreadPool__s_getInstance_0(j), DemoRunnable__new_1(j, this))
     if (j.jexc != 0):
         return 0
     return 0
@@ -82,7 +82,7 @@ def DemoGameMidlet__m_createGame_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_setStartStateHashtable_1__hU(j, this, jgetf_NULL_TABLE(j, StdUtil__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_runTask_1__hO(j, PrimaryThreadPool__s_getInstance_0(j), CreateGameRunnable__new_2(j, this, l_hashtable))
+    _ = jm_runTask_1__hO__xCreateGameRunnable(j, PrimaryThreadPool__s_getInstance_0(j), CreateGameRunnable__new_2(j, this, l_hashtable))
     if (j.jexc != 0):
         return 0
     _ = jm_putF_3__hSOS(j, DemoGameMidlet__uget_logUtil(j, this), jgetf_END(j, DemoGameMidlet__uget_commonStrings(j, this)), this, l_CREATE_GAME)

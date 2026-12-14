@@ -51,49 +51,49 @@ def ReleaseControlledMotionGestureListener__m_onEvent_1__pO(mut j: JS, var this:
     return 0
 def ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
 def ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_ev: Int64) -> Int64:
     var l_ev: Int64 = p_ev
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
@@ -103,7 +103,7 @@ def ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(
     _ = ReleaseControlledMotionGestureListener__uset_currentMotionGesture(j, this, jgetf_NO_MOTION(j, TouchMotionGestureFactory__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_onMotionGestureEvent_1__hO(j, this, l_ev)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
     if (j.jexc != 0):
         return 0
     return 0
@@ -140,11 +140,11 @@ def ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(mut j: 
     if (j.jexc != 0):
         return 0
     if (l_motionGestureInput == jgetf_PRESSED(j, TouchMotionGestureFactory__s_getInstance_0(j))):
-        _ = jm_onPressedMotionGestureEvent_1__hO(j, this, l_ev)
+        _ = jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(j, this, l_ev)
         if (j.jexc != 0):
             return 0
     elif (l_motionGestureInput == jgetf_RELEASED(j, TouchMotionGestureFactory__s_getInstance_0(j))):
-        _ = jm_released_1__hO(j, this, l_ev)
+        _ = jm_released_1__hO__xMotionGestureEvent(j, this, l_ev)
         if (j.jexc != 0):
             return 0
     else:

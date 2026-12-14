@@ -67,7 +67,7 @@ def RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(mut j
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " -> "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_pathsList))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xBasicArrayList(j, StringUtil__s_getInstance_0(j), l_pathsList))
     if (j.jexc != 0):
         return 0
     _ = jm_putF_3__hSOS(j, RTSLayerSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jr_str(j, "selected: setClosestGeographicMapCellHistory"))
@@ -89,7 +89,7 @@ def RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(mut j: JS, var this: Int64, v
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_SPACE(j, RTSLayerSelectedLogHelper__uget_commonSeps(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_nextUnvisitedPathGeographicMapCellPosition))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(j, StringUtil__s_getInstance_0(j), l_nextUnvisitedPathGeographicMapCellPosition))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_DX_LABEL(j, RTSLayerSelectedLogHelper__uget_positionStrings(j, this)))
@@ -269,7 +269,7 @@ def RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO(mut j: JS, var this: Int64, 
     var l_stringUtil: Int64 = StringUtil__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    _ = jm_putF_3__hSOS(j, RTSLayerSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_getName_0(j, l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jm_getTotalVisited_0(j, l_geographicMapCellHistory)), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jm_toString_1__hO(j, l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(j, " - trying to move but not on path: ")), jm_toString_1__hO(j, l_stringUtil, l_pathList))), this, jr_str(j, "turnTo"))
+    _ = jm_putF_3__hSOS(j, RTSLayerSelectedLogHelper__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_getName_0(j, l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jm_getTotalVisited_0(j, l_geographicMapCellHistory)), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), jm_toString_1__hO__xGeographicMapCellPosition(j, l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(j, " - trying to move but not on path: ")), jm_toString_1__hO__xBasicArrayList(j, l_stringUtil, l_pathList))), this, jr_str(j, "turnTo"))
     if (j.jexc != 0):
         return 0
     return 0

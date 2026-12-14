@@ -50,7 +50,7 @@ def LockedFeatureNotificationUtil__m_fireWithColor_1__pO(mut j: JS, var this: In
     _ = jm_add_1__hU(j, PrimaryPlayerQueueFactory__s_getInstance_0(j), ErrorSound__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, LockedFeatureNotificationUtil__uget_gameNotificationEvent(j, this), l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, LockedFeatureNotificationUtil__uget_gameNotificationEvent(j, this), l_basicColor)
     if (j.jexc != 0):
         return 0
     _ = jm_fireEvent_1__hO(j, GameNotificationEventHandler__s_getInstance_0(j), LockedFeatureNotificationUtil__uget_gameNotificationEvent(j, this))

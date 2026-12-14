@@ -42,7 +42,7 @@ def AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII(mut j: JS, var this: I
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = ImageBaseRotationAnimation__m_paintXY_3__hOII(j, this, l_graphics, ji(j, (l_x + AdjustedImageBaseRotationAnimation__uget_dx(j, this))), ji(j, (l_y + AdjustedImageBaseRotationAnimation__uget_dy(j, this))))
+    _ = ImageBaseRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(j, this, l_graphics, ji(j, (l_x + AdjustedImageBaseRotationAnimation__uget_dx(j, this))), ji(j, (l_y + AdjustedImageBaseRotationAnimation__uget_dy(j, this))))
     if (j.jexc != 0):
         return 0
     return 0

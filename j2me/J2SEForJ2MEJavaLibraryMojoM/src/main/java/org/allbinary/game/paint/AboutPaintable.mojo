@@ -102,7 +102,7 @@ def AboutPaintable__m_getPaintableArrayInstance_0(mut j: JS, var this: Int64) ->
     return AboutPaintable__uget_paintableArray(j, this)
 def AboutPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, AboutPaintable__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, AboutPaintable__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     var l_halfWidth: Int64 = jm_getLastHalfWidth_0(j, AboutPaintable__uget_displayInfoSingleton(j, this))

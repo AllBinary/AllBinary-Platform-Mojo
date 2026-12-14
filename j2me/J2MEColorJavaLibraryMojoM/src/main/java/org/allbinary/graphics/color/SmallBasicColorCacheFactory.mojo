@@ -77,7 +77,7 @@ def SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(mut j: JS, var this: Int
     l_basicColor = jm_createInstanceAN_3__hIIS(j, BasicColorFactory__s_getInstance_0(j), (l_colorAsInt & l_ALPHA_MASK), (l_colorAsInt & 16777215), jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_add_1__hO(j, this, l_basicColor)
+    _ = jm_add_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     return l_basicColor

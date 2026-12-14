@@ -31,7 +31,7 @@ def HighScoresCanvasInputProcessor__m_close_0(mut j: JS, var this: Int64) -> Int
     return 0
 def HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = PlayerGameInput__m_onPressGameKeyEvent_1__hO(j, this, l_gameKeyEvent)
+    _ = PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     _ = jm_update_0(j, this)
@@ -40,7 +40,7 @@ def HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(mut j: JS, var t
     return 0
 def HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = PlayerGameInput__m_onDownGameKeyEvent_1__hO(j, this, l_gameKeyEvent)
+    _ = PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     _ = jm_update_0(j, this)
@@ -49,7 +49,7 @@ def HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(mut j: JS, var th
     return 0
 def HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(mut j: JS, var this: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = PlayerGameInput__m_onUpGameKeyEvent_1__hO(j, this, l_gameKeyEvent)
+    _ = PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(j, this, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     _ = jm_update_0(j, this)

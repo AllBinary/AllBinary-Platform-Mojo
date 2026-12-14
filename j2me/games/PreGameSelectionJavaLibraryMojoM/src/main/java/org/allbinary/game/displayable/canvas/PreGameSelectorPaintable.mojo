@@ -46,10 +46,10 @@ def PreGameSelectorPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_gr
     _ = jm_setColor_1__hI(j, l_graphics, jm_intValue_0(j, jgetf_WHITE(j, BasicColorFactory__s_getInstance_0(j))))
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_3__hOSI(j, PreGameSelectorPaintable__uget_canvasDrawLineString(j, this), l_graphics, PreGameSelectorPaintable__uget_title(j, this), 0)
+    _ = jm_paint_3__hOSI__xGraphics_String_int(j, PreGameSelectorPaintable__uget_canvasDrawLineString(j, this), l_graphics, PreGameSelectorPaintable__uget_title(j, this), 0)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, jm_getPreGameSelectionForm_0(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, jm_getPreGameSelectionForm_0(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

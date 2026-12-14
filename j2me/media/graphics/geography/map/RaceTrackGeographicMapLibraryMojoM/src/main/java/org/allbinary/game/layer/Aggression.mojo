@@ -27,13 +27,13 @@ def Aggression__init_3(mut j: JS, var this: Int64, var p_ram: Int64, var p_proje
     if (j.jexc != 0):
         return 0
     _ = Aggression__initFields(j, this)
-    _ = jm_setRam_1__hO(j, this, l_ram)
+    _ = jm_setRam_1__hO__xInteger(j, this, l_ram)
     if (j.jexc != 0):
         return 0
-    _ = jm_setProjectile_1__hO(j, this, l_projectile)
+    _ = jm_setProjectile_1__hO__xInteger(j, this, l_projectile)
     if (j.jexc != 0):
         return 0
-    _ = jm_setDrops_1__hO(j, this, l_drops)
+    _ = jm_setDrops_1__hO__xInteger(j, this, l_drops)
     if (j.jexc != 0):
         return 0
     return 0

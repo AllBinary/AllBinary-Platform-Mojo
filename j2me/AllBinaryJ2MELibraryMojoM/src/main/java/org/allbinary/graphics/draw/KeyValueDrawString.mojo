@@ -46,7 +46,7 @@ def KeyValueDrawString__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, va
 def KeyValueDrawString__m_paint_2__pOI(mut j: JS, var this: Int64, var p_graphics: Int64, var p_y: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     var l_y: Int64 = p_y
-    _ = jm_process_1__hO(j, KeyValueDrawString__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, KeyValueDrawString__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_drawString_4__hSIII(j, l_graphics, KeyValueDrawString__uget_LABEL(j, this), KeyValueDrawString__uget_labelX(j, this), l_y, 0)

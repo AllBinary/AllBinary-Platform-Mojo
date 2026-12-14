@@ -45,16 +45,16 @@ def CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(mut j: JS, var this: 
     return jm_removeAt_1__hI(j, CurrentlyPressedTouchButtonSingleton__uget_list(j, this), l_index)
 def CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    return jm_remove_1__hO(j, CurrentlyPressedTouchButtonSingleton__uget_list(j, this), l_touchButtonInput)
+    return jm_remove_1__hO__xTouchButtonInput(j, CurrentlyPressedTouchButtonSingleton__uget_list(j, this), l_touchButtonInput)
 def CurrentlyPressedTouchButtonSingleton__m_get_1__pI(mut j: JS, var this: Int64, var p_index: Int64) -> Int64:
     var l_index: Int64 = p_index
     return jr_aget(j, jgetf_objectArray(j, CurrentlyPressedTouchButtonSingleton__uget_list(j, this)), l_index)
 def CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    return jm_contains_1__hO(j, CurrentlyPressedTouchButtonSingleton__uget_list(j, this), l_touchButtonInput)
+    return jm_contains_1__hO__xTouchButtonInput(j, CurrentlyPressedTouchButtonSingleton__uget_list(j, this), l_touchButtonInput)
 def CurrentlyPressedTouchButtonSingleton__m_add_1__pO(mut j: JS, var this: Int64, var p_touchButtonInput: Int64) -> Int64:
     var l_touchButtonInput: Int64 = p_touchButtonInput
-    _ = jm_add_1__hO(j, CurrentlyPressedTouchButtonSingleton__uget_list(j, this), l_touchButtonInput)
+    _ = jm_add_1__hO__xTouchButtonInput(j, CurrentlyPressedTouchButtonSingleton__uget_list(j, this), l_touchButtonInput)
     if (j.jexc != 0):
         return 0
     return 0

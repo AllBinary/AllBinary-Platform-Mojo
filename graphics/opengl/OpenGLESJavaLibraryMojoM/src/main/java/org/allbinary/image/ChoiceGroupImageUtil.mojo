@@ -50,11 +50,11 @@ def ChoiceGroupImageUtil__m_init_0(mut j: JS, var this: Int64) -> Int64:
         var l_size: Int64 = jr_alen(j, l_imageArray)
         if True:
             var l_index: Int64 = 0
-            var jfirst_N71876: Bool = True
+            var jfirst_N71903: Bool = True
             while True:
-                if (not jfirst_N71876):
+                if (not jfirst_N71903):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N71876 = False
+                jfirst_N71903 = False
                 if (not (l_index < l_size)):
                     break
                 _ = jr_aset(j, l_imageArray, l_index, jm_encapsulate_1__hO(j, l_preResourceImageUtil, jr_aget(j, l_imageArray, l_index)))
@@ -66,7 +66,7 @@ def ChoiceGroupImageUtil__m_init_0(mut j: JS, var this: Int64) -> Int64:
         if (j.jexc != 0):
             return 0
     return 0
-def ChoiceGroupImageUtil__m_update_1__pO(mut j: JS, var this: Int64, var p_gl: Int64) -> Int64:
+def ChoiceGroupImageUtil__m_update_1__pO__xGL(mut j: JS, var this: Int64, var p_gl: Int64) -> Int64:
     var l_gl: Int64 = p_gl
     var l_features: Int64 = Features__s_getInstance_0(j)
     if (j.jexc != 0):
@@ -84,11 +84,11 @@ def ChoiceGroupImageUtil__m_update_1__pO(mut j: JS, var this: Int64, var p_gl: I
         var l_size: Int64 = jr_alen(j, l_imageArray)
         if True:
             var l_index: Int64 = 0
-            var jfirst_N72379: Bool = True
+            var jfirst_N72406: Bool = True
             while True:
-                if (not jfirst_N72379):
+                if (not jfirst_N72406):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N72379 = False
+                jfirst_N72406 = False
                 if (not (l_index < l_size)):
                     break
                 _ = jm_updateGL_2__hOO(j, l_preResourceImageUtil, l_gl, jr_aget(j, l_imageArray, l_index))
@@ -100,7 +100,7 @@ def ChoiceGroupImageUtil__m_update_1__pO(mut j: JS, var this: Int64, var p_gl: I
     if (j.jexc != 0):
         return 0
     return 0
-def ChoiceGroupImageUtil__m_update_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
+def ChoiceGroupImageUtil__m_update_1__pO__xGraphics(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     var l_features: Int64 = Features__s_getInstance_0(j)
     if (j.jexc != 0):
@@ -118,11 +118,11 @@ def ChoiceGroupImageUtil__m_update_1__pO(mut j: JS, var this: Int64, var p_graph
         var l_size: Int64 = jr_alen(j, l_imageArray)
         if True:
             var l_index: Int64 = 0
-            var jfirst_N72885: Bool = True
+            var jfirst_N72912: Bool = True
             while True:
-                if (not jfirst_N72885):
+                if (not jfirst_N72912):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N72885 = False
+                jfirst_N72912 = False
                 if (not (l_index < l_size)):
                     break
                 _ = jm_update_2__hOO(j, l_preResourceImageUtil, l_graphics, jr_aget(j, l_imageArray, l_index))

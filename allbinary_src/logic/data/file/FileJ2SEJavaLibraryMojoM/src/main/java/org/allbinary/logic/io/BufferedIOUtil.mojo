@@ -28,10 +28,10 @@ def BufferedIOUtil__s_copy_2__pOO(mut j: JS, var p_backupFile: Int64, var p_back
     var l_line: Int64 = jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
-    var l_tmpOut: Int64 = BufferedWriter__new_1(j, FileWriter__new_1(j, AbFileNativeUtil__s_get_1__hO(j, l_backupFileBak)))
+    var l_tmpOut: Int64 = BufferedWriter__new_1(j, FileWriter__new_1(j, AbFileNativeUtil__s_get_1__hO__xAbFile(j, l_backupFileBak)))
     if (j.jexc != 0):
         return 0
-    var l_tmpIn: Int64 = BufferedReader__new_1(j, FileReader__new_1(j, AbFileNativeUtil__s_get_1__hO(j, l_backupFile)))
+    var l_tmpIn: Int64 = BufferedReader__new_1(j, FileReader__new_1(j, AbFileNativeUtil__s_get_1__hO__xAbFile(j, l_backupFile)))
     if (j.jexc != 0):
         return 0
     while jt(j, jm_ready_0(j, l_tmpIn)):

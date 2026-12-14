@@ -47,11 +47,11 @@ def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(mut j: JS, var this: Int6
     var l_weaponLayer: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N73847: Bool = True
+        var jfirst_N73862: Bool = True
         while True:
-            if (not jfirst_N73847):
+            if (not jfirst_N73862):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N73847 = False
+            jfirst_N73862 = False
             if (not (l_index < ArcedMultiBeamWeaponPart__uget_total(j, this))):
                 break
             l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(j, ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(j, this), jm_getOwnerLayerInterface_0(j, this), jm_getX_0(j, ArcedMultiBeamWeaponPart__uget_relativeRelationship(j, this)), jm_getY_0(j, ArcedMultiBeamWeaponPart__uget_relativeRelationship(j, this)), 0, (ji(j, (l_minAngle + l_increment))), l_otherAngle, l_weaponProperties, l_scoreableInterface)

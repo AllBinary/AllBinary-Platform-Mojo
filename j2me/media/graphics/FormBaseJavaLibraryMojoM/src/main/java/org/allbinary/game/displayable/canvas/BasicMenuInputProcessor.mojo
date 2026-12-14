@@ -35,7 +35,7 @@ def BasicMenuInputProcessor__new_3(mut j: JS, var p_gameKeyEventList: Int64, var
     return this
 def BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(mut j: JS, var this: Int64, var p_motionGestureEvent: Int64) -> Int64:
     var l_motionGestureEvent: Int64 = p_motionGestureEvent
-    _ = jm_add_1__hO(j, BasicMenuInputProcessor__uget_motionGestureEventList(j, this), l_motionGestureEvent)
+    _ = jm_add_1__hO__xMotionGestureEvent(j, BasicMenuInputProcessor__uget_motionGestureEventList(j, this), l_motionGestureEvent)
     if (j.jexc != 0):
         return 0
     return 0

@@ -30,20 +30,20 @@ def AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(mut j: JS, va
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N67621: Bool = True
+        var jfirst_N67648: Bool = True
         while True:
-            if (not jfirst_N67621):
+            if (not jfirst_N67648):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N67621 = False
+            jfirst_N67648 = False
             if (not (l_index < l_size)):
                 break
             if True:
                 var l_index2: Int64 = 0
-                var jfirst_N67629: Bool = True
+                var jfirst_N67656: Bool = True
                 while True:
-                    if (not jfirst_N67629):
+                    if (not jfirst_N67656):
                         l_index2 = ji(j, (l_index2 + 7))
-                    jfirst_N67629 = False
+                    jfirst_N67656 = False
                     if (not (l_index2 < l_size2)):
                         break
                     _ = jr_aset(j, jr_aget(j, l_mapData, l_index), l_index2, 1)

@@ -38,7 +38,7 @@ def MovedMotionGesturesHandler__m_process_2__pOO(mut j: JS, var this: Int64, var
     var l_eventObject: Int64 = p_eventObject
     var l_eventListenerInterface: Int64 = p_eventListenerInterface
     var l_baseMotionGestureEventListener: Int64 = l_eventListenerInterface
-    _ = jm_onMotionGestureEvent_1__hO(j, l_baseMotionGestureEventListener, l_eventObject)
+    _ = jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(j, l_baseMotionGestureEventListener, l_eventObject)
     if (j.jexc != 0):
         return 0
     return 0

@@ -35,7 +35,7 @@ def NumberLayersSequenceAI__m_processAI_1__pO(mut j: JS, var this: Int64, var p_
             _ = jm_setIndex_1__hI(j, this, 1)
             if (j.jexc != 0):
                 return 0
-    _ = SequenceAI__m_processAI_1__hO(j, this, l_allBinaryLayerManager)
+    _ = SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(j, this, l_allBinaryLayerManager)
     if (j.jexc != 0):
         return 0
     return 0

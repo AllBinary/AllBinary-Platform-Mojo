@@ -54,7 +54,7 @@ def StartIntermissionPaintable__init_4(mut j: JS, var this: Int64, var p_gameCan
     _ = StartIntermissionPaintable__uset_lastWidth(j, this, jr_newArray(j, jr_alen(j, StartIntermissionPaintable__uget_stringArray(j, this))))
     if (j.jexc != 0):
         return 0
-    _ = jm_setBasicColorP_1__hO(j, this, l_basicColor)
+    _ = jm_setBasicColorP_1__hO__xBasicColor(j, this, l_basicColor)
     if (j.jexc != 0):
         return 0
     _ = StartIntermissionPaintable__uset_color(j, this, jm_intValue_0(j, l_basicColor))
@@ -86,7 +86,7 @@ def StartIntermissionPaintable__m_updateMeasurement_1__pO(mut j: JS, var this: I
     return 0
 def StartIntermissionPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, StartIntermissionPaintable__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, StartIntermissionPaintable__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     var l_existingFont: Int64 = jm_getFont_0(j, l_graphics)
@@ -104,11 +104,11 @@ def StartIntermissionPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_
     var l_beginWidth: Int64 = 0
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, StartIntermissionPaintable__uget_lineYOffsetArray(j, this)) - 1))
-        var jfirst_N83722: Bool = True
+        var jfirst_N83800: Bool = True
         while True:
-            if (not jfirst_N83722):
+            if (not jfirst_N83800):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N83722 = False
+            jfirst_N83800 = False
             if (not (l_index >= 0)):
                 break
             if jt(j, StartIntermissionPaintable__uget_hasChanged(j, this)):
@@ -124,7 +124,7 @@ def StartIntermissionPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_
     if (j.jexc != 0):
         return 0
     _ = StartIntermissionPaintable__uset_hasChanged(j, this, 0)
-    _ = jm_setFont_2__hOO(j, StartIntermissionPaintable__uget_fontDebugFactory(j, this), l_existingFont, l_graphics)
+    _ = jm_setFont_2__hOO__xFont_Graphics(j, StartIntermissionPaintable__uget_fontDebugFactory(j, this), l_existingFont, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -137,11 +137,11 @@ def StartIntermissionPaintable__m_update_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, StartIntermissionPaintable__uget_stringArray(j, this)) - 1))
-        var jfirst_N84468: Bool = True
+        var jfirst_N84546: Bool = True
         while True:
-            if (not jfirst_N84468):
+            if (not jfirst_N84546):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N84468 = False
+            jfirst_N84546 = False
             if (not (l_index >= 1)):
                 break
             _ = jr_aset(j, StartIntermissionPaintable__uget_stringArray(j, this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(j, this))

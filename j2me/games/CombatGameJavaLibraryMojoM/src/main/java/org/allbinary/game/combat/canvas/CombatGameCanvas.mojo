@@ -49,7 +49,7 @@ def CombatGameCanvas__m_initApp_1__pO(mut j: JS, var this: Int64, var p_abeClien
     _ = jm_CombatGameCanvas_init_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = AllBinaryGameCanvas__m_initApp_1__hO(j, this, l_abeClientInformation)
+    _ = AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(j, this, l_abeClientInformation)
     if (j.jexc != 0):
         return 0
     return 0
@@ -91,9 +91,9 @@ def CombatGameCanvas__m_processPlayingGame_0(mut j: JS, var this: Int64) -> Int6
         return 0
     if True:
         var l_index: Int64 = jr_alen(j, CombatGameCanvas__sget_basicLayerProcessor(j))
-        var jfirst_N84425: Bool = True
+        var jfirst_N84503: Bool = True
         while True:
-            jfirst_N84425 = False
+            jfirst_N84503 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             _ = jm_process_1__hU(j, jr_aget(j, CombatGameCanvas__sget_basicLayerProcessor(j), l_index), CombatGameCanvas__uget_gameLayerManager(j, this))
@@ -108,9 +108,9 @@ def CombatGameCanvas__m_cleanupGame_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_index: Int64 = jr_alen(j, CombatGameCanvas__sget_basicLayerProcessor(j))
-        var jfirst_N84620: Bool = True
+        var jfirst_N84698: Bool = True
         while True:
-            jfirst_N84620 = False
+            jfirst_N84698 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             _ = jm_clear_0(j, jm_getList_0(j, jr_aget(j, CombatGameCanvas__sget_basicLayerProcessor(j), l_index)))

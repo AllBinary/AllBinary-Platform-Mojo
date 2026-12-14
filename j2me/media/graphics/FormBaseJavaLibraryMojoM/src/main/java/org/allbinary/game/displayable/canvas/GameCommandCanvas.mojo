@@ -81,7 +81,7 @@ def GameCommandCanvas__init_4(mut j: JS, var this: Int64, var p_cmdListener: Int
     _ = GameCommandCanvas__uset_backgroundColor(j, this, jm_intValue_0(j, GameCommandCanvas__uget_backgroundBasicColor(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_initCommands_1__hO(j, this, l_cmdListener)
+    _ = jm_initCommands_1__hO__xCommandListener(j, this, l_cmdListener)
     if (j.jexc != 0):
         return 0
     if (l_cmdListener != NullCommandListener__sget_NULL_COMMAND_LISTENER(j)):
@@ -115,7 +115,7 @@ def GameCommandCanvas__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var
         var l_font: Int64 = jm_getFont_0(j, l_graphics)
         if (j.jexc != 0):
             break
-        _ = jm_putF_3__hSOS(j, GameCommandCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START(j, GameCommandCanvas__uget_commonStrings(j, this))), jgetf_FD_WIDTH(j, GameCommandCanvas__uget_canvasStrings(j, this))), MyFontProcessor__s_defaultCharWidth_1__hO(j, l_font)), jgetf_FD_HEIGHT(j, GameCommandCanvas__uget_canvasStrings(j, this))), jm_getHeight_0(j, l_font))), this, jgetf_UPDATE_MEASUREMENT(j, GameCommandCanvas__uget_canvasStrings(j, this)))
+        _ = jm_putF_3__hSOS(j, GameCommandCanvas__uget_logUtil(j, this), jm_toString_0(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_appendint_1__hI(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START(j, GameCommandCanvas__uget_commonStrings(j, this))), jgetf_FD_WIDTH(j, GameCommandCanvas__uget_canvasStrings(j, this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(j, l_font)), jgetf_FD_HEIGHT(j, GameCommandCanvas__uget_canvasStrings(j, this))), jm_getHeight_0(j, l_font))), this, jgetf_UPDATE_MEASUREMENT(j, GameCommandCanvas__uget_canvasStrings(j, this)))
         if (j.jexc != 0):
             break
         _ = GameCommandCanvas__uset_fontHeight(j, this, jm_getHeight_0(j, l_font))
@@ -164,7 +164,7 @@ def GameCommandCanvas__m_initCommands_1__pO(mut j: JS, var this: Int64, var p_cm
     _ = jm_addCommand_1__hU(j, this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(j, GameCommandsFactory__s_getInstance_0(j)))
     if (j.jexc != 0):
         return 0
-    _ = jm_setCommandListener_1__hO(j, this, l_cmdListener)
+    _ = jm_setCommandListener_1__hO__xCommandListener(j, this, l_cmdListener)
     if (j.jexc != 0):
         return 0
     return 0
@@ -174,7 +174,7 @@ def GameCommandCanvas__m_initMenu_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     _ = GameCommandCanvas__uset_menuForm(j, this, l_form)
     if (l_form != ScrollSelectionFormNoneFactory__s_getInstance_0(j)):
-        _ = jm_setMenuInputProcessor_1__hO(j, this, ImmediateCommandFormInputProcessor__new_4(j, BasicArrayListD__new_0(j), (-1), this, l_form))
+        _ = jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(j, this, ImmediateCommandFormInputProcessor__new_4(j, BasicArrayListD__new_0(j), (-1), this, l_form))
         if (j.jexc != 0):
             return 0
         _ = GameCommandCanvas__uset_menuPaintable(j, this, FormPaintable__new_1(j, l_form))
@@ -295,10 +295,10 @@ def GameCommandCanvas__m_addGameKeyEvent_3__pIIZ(mut j: JS, var this: Int64, var
             var l_gameKeyEvent: Int64 = jm_getInstanceForInput_2__hOO(j, GameCommandCanvas__uget_gameKeyEventFactory(j, this), this, l_gameKey)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, GameCommandCanvas__uget_downGameKeyEventHandler(j, this), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, GameCommandCanvas__uget_downGameKeyEventHandler(j, this), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, jm_getInstanceForDevice_1__hI(j, GameCommandCanvas__uget_downGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, jm_getInstanceForDevice_1__hI(j, GameCommandCanvas__uget_downGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
         else:
@@ -327,10 +327,10 @@ def GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(mut j: JS, var this: Int64, 
             var l_gameKeyEvent: Int64 = jm_getInstanceForInput_2__hOO(j, GameCommandCanvas__uget_gameKeyEventFactory(j, this), this, l_gameKey)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, GameCommandCanvas__uget_upGameKeyEventHandler(j, this), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, GameCommandCanvas__uget_upGameKeyEventHandler(j, this), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, jm_getInstanceForDevice_1__hI(j, GameCommandCanvas__uget_upGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, jm_getInstanceForDevice_1__hI(j, GameCommandCanvas__uget_upGameKeyEventHandler(j, this), l_deviceId), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
         else:
@@ -349,10 +349,10 @@ def GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(mut j: JS, var this: Int64, 
     return 0
 def GameCommandCanvas__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_process_1__hO(j, GameCommandCanvas__uget_myFontProcessor(j, this), l_graphics)
+    _ = jm_process_1__hO__xGraphics(j, GameCommandCanvas__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, GameCommandCanvas__uget_menuPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, GameCommandCanvas__uget_menuPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     _ = jm_repaint_1__hO(j, GameCommandCanvas__uget_repaintBehavior(j, this), this)

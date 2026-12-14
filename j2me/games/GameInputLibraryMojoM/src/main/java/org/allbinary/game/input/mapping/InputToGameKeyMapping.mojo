@@ -60,11 +60,11 @@ def InputToGameKeyMapping__new_0(mut j: JS) -> Int64:
 def InputToGameKeyMapping__m_clear_0(mut j: JS, var this: Int64) -> Int64:
     if True:
         var l_index: Int64 = ji(j, (jr_alen(j, InputToGameKeyMapping__uget_platformToGameKeyMapping(j, this)) - 1))
-        var jfirst_N75509: Bool = True
+        var jfirst_N75587: Bool = True
         while True:
-            if (not jfirst_N75509):
+            if (not jfirst_N75587):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N75509 = False
+            jfirst_N75587 = False
             if (not (l_index >= 0)):
                 break
             _ = jr_aset(j, InputToGameKeyMapping__uget_platformToGameKeyMapping(j, this), l_index, jgetf_NONE(j, InputToGameKeyMapping__uget_gameKeyFactory(j, this)))
@@ -85,18 +85,18 @@ def InputToGameKeyMapping__m_addMapping_1__pO(mut j: JS, var this: Int64, var p_
     var l_inputToGameKeyMapping: Int64 = p_inputToGameKeyMapping
     if True:
         var l_index: Int64 = ji(j, (jm_getMaxMappable_0(j, l_inputToGameKeyMapping) - 1))
-        var jfirst_N75745: Bool = True
+        var jfirst_N75823: Bool = True
         while True:
-            if (not jfirst_N75745):
+            if (not jfirst_N75823):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N75745 = False
+            jfirst_N75823 = False
             if (not (l_index >= 0)):
                 break
             var l_input: Int64 = jm_getInstance_1__hI(j, l_inputToGameKeyMapping, l_index)
             if (j.jexc != 0):
                 break
             if (l_input != jgetf_NONE(j, InputToGameKeyMapping__uget_gameKeyFactory(j, this))):
-                _ = jm_addAll_2__hOU(j, this, l_input, jm_getMappedInput_1__hO(j, l_inputToGameKeyMapping, l_input))
+                _ = jm_addAll_2__hOU(j, this, l_input, jm_getMappedInput_1__hO__xInput(j, l_inputToGameKeyMapping, l_input))
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):
@@ -107,17 +107,17 @@ def InputToGameKeyMapping__m_addAll_2__pOO(mut j: JS, var this: Int64, var p_inp
     var l_list: Int64 = p_list
     if True:
         var l_index: Int64 = ji(j, (jm_size_0(j, l_list) - 1))
-        var jfirst_N76064: Bool = True
+        var jfirst_N76142: Bool = True
         while True:
-            if (not jfirst_N76064):
+            if (not jfirst_N76142):
                 l_index = ji(j, (l_index - 1))
-            jfirst_N76064 = False
+            jfirst_N76142 = False
             if (not (l_index >= 0)):
                 break
             var l_mappedToInput: Int64 = jr_aget(j, jgetf_objectArray(j, l_list), l_index)
             if (j.jexc != 0):
                 break
-            _ = jm_add_2__hOO(j, this, l_input, l_mappedToInput)
+            _ = jm_add_2__hOO__xInput_Input(j, this, l_input, l_mappedToInput)
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -126,20 +126,20 @@ def InputToGameKeyMapping__m_addAll_2__pOO(mut j: JS, var this: Int64, var p_inp
 def InputToGameKeyMapping__m_add_2__pOO(mut j: JS, var this: Int64, var p_input: Int64, var p_mappedToInput: Int64) -> Int64:
     var l_input: Int64 = p_input
     var l_mappedToInput: Int64 = p_mappedToInput
-    _ = InputMapping__m_add_2__hOO(j, this, l_input, l_mappedToInput)
+    _ = InputMapping__m_add_2__hOO__xInput_Input(j, this, l_input, l_mappedToInput)
     if (j.jexc != 0):
         return 0
-    _ = jm_set_2__hOO(j, this, l_input, l_mappedToInput)
+    _ = jm_set_2__hOO__xInput_Input(j, this, l_input, l_mappedToInput)
     if (j.jexc != 0):
         return 0
     return 0
 def InputToGameKeyMapping__m_remove_2__pOO(mut j: JS, var this: Int64, var p_input: Int64, var p_mappedToInput: Int64) -> Int64:
     var l_input: Int64 = p_input
     var l_mappedToInput: Int64 = p_mappedToInput
-    _ = jm_putF_3__hSOS(j, InputToGameKeyMapping__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_LABEL(j, CommonLabels__s_getInstance_0(j))), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_input)), jr_str(j, " == ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_mappedToInput))), this, jr_str(j, "InputToGameKeyMapping::remove"))
+    _ = jm_putF_3__hSOS(j, InputToGameKeyMapping__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_LABEL(j, CommonLabels__s_getInstance_0(j))), jm_toString_1__hO__xInput(j, StringUtil__s_getInstance_0(j), l_input)), jr_str(j, " == ")), jm_toString_1__hO__xInput(j, StringUtil__s_getInstance_0(j), l_mappedToInput))), this, jr_str(j, "InputToGameKeyMapping::remove"))
     if (j.jexc != 0):
         return 0
-    _ = InputMapping__m_remove_2__hOO(j, this, l_input, l_mappedToInput)
+    _ = InputMapping__m_remove_2__hOO__xInput_Input(j, this, l_input, l_mappedToInput)
     if (j.jexc != 0):
         return 0
     _ = jm_set_2__hOU(j, this, l_input, jgetf_NONE(j, InputToGameKeyMapping__uget_gameKeyFactory(j, this)))
@@ -169,11 +169,11 @@ def InputToGameKeyMapping__m_getReverseInstance_1__pI(mut j: JS, var this: Int64
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N77178: Bool = True
+        var jfirst_N77256: Bool = True
         while True:
-            if (not jfirst_N77178):
+            if (not jfirst_N77256):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N77178 = False
+            jfirst_N77256 = False
             if (not (l_index < jr_alen(j, InputToGameKeyMapping__uget_platformToGameKeyMapping(j, this)))):
                 break
             if (jm_getId_0(j, jr_aget(j, InputToGameKeyMapping__uget_platformToGameKeyMapping(j, this), l_index)) == l_id):
@@ -181,7 +181,7 @@ def InputToGameKeyMapping__m_getReverseInstance_1__pI(mut j: JS, var this: Int64
                 if (j.jexc != 0):
                     break
                 if (l_input != 0):
-                    _ = jm_add_1__hO(j, l_list, l_input)
+                    _ = jm_add_1__hO__xInput(j, l_list, l_input)
                     if (j.jexc != 0):
                         break
     if (j.jexc != 0):
@@ -213,9 +213,9 @@ def InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(mut j: JS, var t
     var l_smallestKey: Int64 = 0
     if True:
         var l_index: Int64 = jr_alen(j, InputToGameKeyMapping__uget_mappedGameKeys(j, this))
-        var jfirst_N78087: Bool = True
+        var jfirst_N78165: Bool = True
         while True:
-            jfirst_N78087 = False
+            jfirst_N78165 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             l_nextKey = jm_getKeyCode_1__hI(j, l_canvas, jm_getId_0(j, jr_aget(j, InputToGameKeyMapping__uget_mappedGameKeys(j, this), l_index)))
@@ -232,7 +232,7 @@ def InputToGameKeyMapping__m_init_1__pO(mut j: JS, var this: Int64, var p_canvas
         var l_negativePlatformToGameKeyMapping: Int64 = jr_newArray(j, 0)
         if (j.jexc != 0):
             break
-        var l_smallestKey: Int64 = jm_getSmallestCanvasGameKeyCode_1__hO(j, this, l_canvas)
+        var l_smallestKey: Int64 = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(j, this, l_canvas)
         if (j.jexc != 0):
             break
         if (l_smallestKey < 0):
@@ -244,9 +244,9 @@ def InputToGameKeyMapping__m_init_1__pO(mut j: JS, var this: Int64, var p_canvas
                 break
             if True:
                 var l_index: Int64 = jr_alen(j, l_negativePlatformToGameKeyMapping)
-                var jfirst_N78612: Bool = True
+                var jfirst_N78690: Bool = True
                 while True:
-                    jfirst_N78612 = False
+                    jfirst_N78690 = False
                     if (not (jr_predec(l_index) >= 0)):
                         break
                     _ = jr_aset(j, l_negativePlatformToGameKeyMapping, l_index, jgetf_NONE(j, InputToGameKeyMapping__uget_gameKeyFactory(j, this)))
@@ -257,9 +257,9 @@ def InputToGameKeyMapping__m_init_1__pO(mut j: JS, var this: Int64, var p_canvas
             _ = InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(j, this, l_negativePlatformToGameKeyMapping)
         if True:
             var l_index_d1: Int64 = jr_alen(j, InputToGameKeyMapping__uget_mappedGameKeys(j, this))
-            var jfirst_N78762: Bool = True
+            var jfirst_N78840: Bool = True
             while True:
-                jfirst_N78762 = False
+                jfirst_N78840 = False
                 if (not (jr_predec(l_index_d1) >= 0)):
                     break
                 _ = jm_initGameKey_2__hOO(j, this, l_canvas, jr_aget(j, InputToGameKeyMapping__uget_mappedGameKeys(j, this), l_index_d1))

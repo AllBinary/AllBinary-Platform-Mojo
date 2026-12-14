@@ -39,7 +39,7 @@ def GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(mut j: JS,
     var l_geographicMap: Int64 = p_geographicMap
     var l_geographicMapCellPosition: Int64 = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(j, this)
     if (l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(j, this)):
-        _ = GeographicMapCellPositionTracking__uset_currentCellType(j, this, jm_getCellTypeAt_1__hO(j, l_geographicMap, l_geographicMapCellPosition))
+        _ = GeographicMapCellPositionTracking__uset_currentCellType(j, this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(j, l_geographicMap, l_geographicMapCellPosition))
         if (j.jexc != 0):
             return 0
     return GeographicMapCellPositionTracking__uget_currentCellType(j, this)

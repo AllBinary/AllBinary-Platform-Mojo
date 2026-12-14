@@ -35,7 +35,7 @@ def PreGameLockablePaintable__m_paint_4__pOIII(mut j: JS, var this: Int64, var p
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
     if (jt(j, jm_isLocked_0(j, LockedUtil__s_getInstance_0(j))) and (jm_getSelectedIndex_0(j, jm_getPaintableForm_0(j, this)) >= jm_getLockedIndex_0(j, this))):
-        _ = jm_paintXY_3__hOII(j, jm_getAnimation_0(j, this), l_graphics, ji(j, (jm_getDx_0(j, jm_getPaintableForm_0(j, this)) - PreGameLockablePaintable__uget_halfWidth(j, this))), ji(j, (jm_getDy_0(j, jm_getPaintableForm_0(j, this)) + 34)))
+        _ = jm_paintXY_3__hOII__xGraphics_int_int(j, jm_getAnimation_0(j, this), l_graphics, ji(j, (jm_getDx_0(j, jm_getPaintableForm_0(j, this)) - PreGameLockablePaintable__uget_halfWidth(j, this))), ji(j, (jm_getDy_0(j, jm_getPaintableForm_0(j, this)) + 34)))
         if (j.jexc != 0):
             return 0
     return 0

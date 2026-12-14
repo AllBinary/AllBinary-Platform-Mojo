@@ -32,7 +32,7 @@ def HudGraphicsPosition__init_2(mut j: JS, var this: Int64, var p_point: Int64, 
     _ = jm_setAnchor_1__hI(j, this, l_anchor)
     if (j.jexc != 0):
         return 0
-    _ = jm_setPoint_1__hO(j, this, l_point)
+    _ = jm_setPoint_1__hO__xGPoint(j, this, l_point)
     if (j.jexc != 0):
         return 0
     return 0

@@ -48,7 +48,7 @@ def SystemHardwareFactory__m_getInstance_1__pO(mut j: JS, var this: Int64, var p
     var l_operatingSystemInterface: Int64 = p_operatingSystemInterface
     while True:
         if (SystemHardwareFactory__uget_hardwareInterface(j, this) == NoHardware__s_getInstance_0(j)):
-            _ = SystemHardwareFactory__uset_hardwareInterface(j, this, jm_getInstance_1__hO(j, HardwareFactory__s_getInstance_0(j), l_operatingSystemInterface))
+            _ = SystemHardwareFactory__uset_hardwareInterface(j, this, jm_getInstance_1__hO__xGenericOperatingSystem(j, HardwareFactory__s_getInstance_0(j), l_operatingSystemInterface))
             if (j.jexc != 0):
                 break
         _ = jm_putF_3__hSOS(j, SystemHardwareFactory__uget_logUtil(j, this), jr_str(j, "Found Hardware"), this, jgetf_CONSTRUCTOR(j, SystemHardwareFactory__uget_commonStrings(j, this)))

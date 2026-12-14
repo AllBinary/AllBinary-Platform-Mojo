@@ -36,13 +36,13 @@ def CustomTextBoxIndexedAnimation__new_1(mut j: JS, var p_customTextBox: Int64) 
     return this
 def CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(mut j: JS, var this: Int64, var p_basicColor: Int64) -> Int64:
     var l_basicColor: Int64 = p_basicColor
-    _ = jm_setForegroundBasicColorP_1__hO(j, jm_getTextFieldItem_0(j, CustomTextBoxIndexedAnimation__uget_customTextBox(j, this)), l_basicColor)
+    _ = jm_setForegroundBasicColorP_1__hO__xBasicColor(j, jm_getTextFieldItem_0(j, CustomTextBoxIndexedAnimation__uget_customTextBox(j, this)), l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0
 def CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(mut j: JS, var this: Int64, var p_basicColor: Int64) -> Int64:
     var l_basicColor: Int64 = p_basicColor
-    _ = jm_setBackgroundBasicColorP_1__hO(j, jm_getTextFieldItem_0(j, CustomTextBoxIndexedAnimation__uget_customTextBox(j, this)), l_basicColor)
+    _ = jm_setBackgroundBasicColorP_1__hO__xBasicColor(j, jm_getTextFieldItem_0(j, CustomTextBoxIndexedAnimation__uget_customTextBox(j, this)), l_basicColor)
     if (j.jexc != 0):
         return 0
     return 0
@@ -91,7 +91,7 @@ def CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(mut j: JS, var this: Int64,
     var l_graphics: Int64 = p_graphics
     var l_x: Int64 = p_x
     var l_y: Int64 = p_y
-    _ = jm_paintXY_3__hOII(j, CustomTextBoxIndexedAnimation__uget_customTextBox(j, this), l_graphics, l_x, l_y)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, CustomTextBoxIndexedAnimation__uget_customTextBox(j, this), l_graphics, l_x, l_y)
     if (j.jexc != 0):
         return 0
     return 0

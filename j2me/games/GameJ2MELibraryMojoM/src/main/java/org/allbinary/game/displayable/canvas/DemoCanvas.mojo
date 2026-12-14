@@ -164,7 +164,7 @@ def DemoCanvas__init_7(mut j: JS, var this: Int64, var p_abeClientInformation: I
         return 0
     _ = DemoCanvas__uset_overlayPaintable(j, this, l_overlayPaintable)
     _ = DemoCanvas__uset_highScoresFactoryInterface(j, this, l_highScoresFactoryInterface)
-    _ = jm_setDefaultPaintableInterface_1__hO(j, this, l_paintable)
+    _ = jm_setDefaultPaintableInterface_1__hO__xPaintable(j, this, l_paintable)
     if (j.jexc != 0):
         return 0
     _ = jm_setPaintableInterface_1__hO(j, this, jm_getDefaultPaintableInterface_0(j, this))
@@ -214,7 +214,7 @@ def DemoCanvas__m_onDisplayChangeEvent_1__pO(mut j: JS, var this: Int64, var p_d
             var l_rectangle: Int64 = jm_createFormRectangle_0(j, DemoCanvas__uget_formUtil(j, this))
             if (j.jexc != 0):
                 break
-            _ = jm_init_2__hOO(j, l_scrollSelectionForm, l_rectangle, l_formType)
+            _ = jm_init_2__hOO__xRectangle_FormType(j, l_scrollSelectionForm, l_rectangle, l_formType)
             if (j.jexc != 0):
                 break
         _ = jm_init_0(j, DemoCanvas__uget_overlayPaintable(j, this))
@@ -253,7 +253,7 @@ def DemoCanvas__m_getCustomCommands_0(mut j: JS, var this: Int64) -> Int64:
             var l_list: Int64 = jm_getList_0(j, LockableFeatureFactory__s_getInstance_0(j))
             if (j.jexc != 0):
                 return 0
-            if ((jm_size_0(j, l_list) > 0) and jt(j, jnot(j, jm_isPurchased_1__hO(j, l_inApplicationPurchaseFactory, jm_get_1__hI(j, l_list, 0))))):
+            if ((jm_size_0(j, l_list) > 0) and jt(j, jnot(j, jm_isPurchased_1__hO__xLockableFeature(j, l_inApplicationPurchaseFactory, jm_get_1__hI(j, l_list, 0))))):
                 _ = jm_add_1__hU(j, l_commandList, jgetf_BUY_COMMAND(j, l_gameCommandsFactory))
                 if (j.jexc != 0):
                     return 0
@@ -303,14 +303,14 @@ def DemoCanvas__m_initCommands_1__pO(mut j: JS, var this: Int64, var p_cmdListen
     var l_size: Int64 = jr_alen(j, l_commandArray)
     if True:
         var l_index: Int64 = 0
-        var jfirst_N106225: Bool = True
+        var jfirst_N106765: Bool = True
         while True:
-            if (not jfirst_N106225):
+            if (not jfirst_N106765):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N106225 = False
+            jfirst_N106765 = False
             if (not (l_index < l_size)):
                 break
-            _ = jm_addCommand_1__hO(j, this, jr_aget(j, l_commandArray, l_index))
+            _ = jm_addCommand_1__hO__xCommand(j, this, jr_aget(j, l_commandArray, l_index))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -318,7 +318,7 @@ def DemoCanvas__m_initCommands_1__pO(mut j: JS, var this: Int64, var p_cmdListen
     _ = CustomGameMenuUtil__s_add_1__hO(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_setCommandListener_1__hO(j, this, l_cmdListener)
+    _ = jm_setCommandListener_1__hO__xCommandListener(j, this, l_cmdListener)
     if (j.jexc != 0):
         return 0
     return 0
@@ -357,7 +357,7 @@ def DemoCanvas__m_initMenu_0(mut j: JS, var this: Int64) -> Int64:
     var l_scrollSelectionForm: Int64 = CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(j, jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j)), l_items, l_rectangle, l_formType, 15, 1, jgetf_BLACK(j, DemoCanvas__uget_basicColorFactory(j, this)), jgetf_WHITE(j, DemoCanvas__uget_basicColorFactory(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_setMenuForm_1__hO(j, this, l_scrollSelectionForm)
+    _ = jm_setMenuForm_1__hO__xScrollSelectionForm(j, this, l_scrollSelectionForm)
     if (j.jexc != 0):
         return 0
     var l_formType2: Int64 = jm_getFormType_0(j, FormTypeFactory__s_getInstance_0(j))
@@ -366,11 +366,11 @@ def DemoCanvas__m_initMenu_0(mut j: JS, var this: Int64) -> Int64:
     var l_rectangle2: Int64 = jm_createFormRectangle_0(j, DemoCanvas__uget_formUtil(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_init_2__hOO(j, l_scrollSelectionForm, l_rectangle2, l_formType2)
+    _ = jm_init_2__hOO__xRectangle_FormType(j, l_scrollSelectionForm, l_rectangle2, l_formType2)
     if (j.jexc != 0):
         return 0
     if (jm_getMenuForm_0(j, this) != ScrollSelectionFormNoneFactory__s_getInstance_0(j)):
-        _ = jm_setMenuInputProcessor_1__hO(j, this, CommandFormInputProcessor__new_4(j, BasicArrayListD__new_0(j), (-1), this, jm_getMenuForm_0(j, this)))
+        _ = jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(j, this, CommandFormInputProcessor__new_4(j, BasicArrayListD__new_0(j), (-1), this, jm_getMenuForm_0(j, this)))
         if (j.jexc != 0):
             return 0
     _ = jm_open_0(j, this)
@@ -446,7 +446,7 @@ def DemoCanvas__m_addGameKeyEvent_2__pIZ(mut j: JS, var this: Int64, var p_keyCo
             var l_gameKeyEvent: Int64 = jm_getInstanceForInput_2__hOO(j, DemoCanvas__uget_gameKeyEventFactory(j, this), this, l_gameKey)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, DownGameKeyEventHandler__s_getInstance_0(j), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, DownGameKeyEventHandler__s_getInstance_0(j), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
         else:
@@ -476,7 +476,7 @@ def DemoCanvas__m_removeGameKeyEvent_2__pIZ(mut j: JS, var this: Int64, var p_ke
             var l_gameKeyEvent: Int64 = jm_getInstanceForInput_2__hOO(j, DemoCanvas__uget_gameKeyEventFactory(j, this), this, l_gameKey)
             if (j.jexc != 0):
                 break
-            _ = jm_fireEvent_1__hO(j, UpGameKeyEventHandler__s_getInstance_0(j), l_gameKeyEvent)
+            _ = jm_fireEvent_1__hO__xGameKeyEvent(j, UpGameKeyEventHandler__s_getInstance_0(j), l_gameKeyEvent)
             if (j.jexc != 0):
                 break
         else:
@@ -551,34 +551,34 @@ def DemoCanvas__m_setHighScoreSubmitted_1__pZ(mut j: JS, var this: Int64, var p_
     return 0
 def DemoCanvas__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint_1__hO(j, DemoCanvas__uget_paintableInterface(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, DemoCanvas__uget_paintableInterface(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, DemoCanvas__uget_paintedSpecialAnimationInterface(j, this), l_graphics, 0, 0)
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, DemoCanvas__uget_paintedSpecialAnimationInterface(j, this), l_graphics, 0, 0)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, DemoCanvas__uget_highScoresPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, DemoCanvas__uget_highScoresPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, jm_getBasicGameDemoPaintable_0(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, jm_getBasicGameDemoPaintable_0(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, DemoCanvas__uget_overlayPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, DemoCanvas__uget_overlayPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, DemoCanvas__uget_fullscreenPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, DemoCanvas__uget_fullscreenPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paint_1__hO(j, DemoCanvas__uget_progressPaintable(j, this), l_graphics)
+    _ = jm_paint_1__hO__xGraphics(j, DemoCanvas__uget_progressPaintable(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
 def DemoCanvas__m_paintThreed_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paintThreed_1__hO(j, DemoCanvas__uget_paintableInterface(j, this), l_graphics)
+    _ = jm_paintThreed_1__hO__xGraphics(j, DemoCanvas__uget_paintableInterface(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintThreedXYZ_4__hOIII(j, DemoCanvas__uget_paintedSpecialAnimationInterface(j, this), l_graphics, 0, 0, 0)
+    _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, DemoCanvas__uget_paintedSpecialAnimationInterface(j, this), l_graphics, 0, 0, 0)
     if (j.jexc != 0):
         return 0
     return 0
@@ -601,7 +601,7 @@ def DemoCanvas__m_demoStateChange_0(mut j: JS, var this: Int64) -> Int64:
             if (l_highScores == NullHighScoresSingletonFactory__s_getInstance_0(j)):
                 l_newState = 0
             else:
-                _ = jm_setHighScores_1__hO(j, jm_getRealHighScoresPaintable_0(j, this), l_highScores)
+                _ = jm_setHighScores_1__hO__xHighScores(j, jm_getRealHighScoresPaintable_0(j, this), l_highScores)
                 if (j.jexc != 0):
                     return 0
     _ = jm_setState_1__hI(j, this, l_newState)
@@ -692,10 +692,10 @@ def DemoCanvas__m_create_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def DemoCanvas__m_start_0(mut j: JS, var this: Int64) -> Int64:
     var l_gameCanvas: Int64 = DemoCanvas__uget_gameCanvas(j, this)
-    _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Game Thread in DemoCanvas: ")), jm_toString_1__hO(j, DemoCanvas__uget_stringUtil(j, this), l_gameCanvas))), this, jgetf_START(j, DemoCanvas__uget_commonStrings(j, this)))
+    _ = PreLogUtil__s_put_3__hSOS(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Game Thread in DemoCanvas: ")), jm_toString_1__hO__xAllBinaryGameCanvas(j, DemoCanvas__uget_stringUtil(j, this), l_gameCanvas))), this, jgetf_START(j, DemoCanvas__uget_commonStrings(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = DemoCanvas__uset_canvasThread(j, this, jm_getInstanceGameCanvasRunnable_1__hO(j, DemoCanvas__uget_threadFactoryUtil(j, this), l_gameCanvas))
+    _ = DemoCanvas__uset_canvasThread(j, this, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(j, DemoCanvas__uget_threadFactoryUtil(j, this), l_gameCanvas))
     if (j.jexc != 0):
         return 0
     _ = jm_setThread_1__hO(j, DemoCanvas__uget_gameCanvas(j, this), DemoCanvas__uget_canvasThread(j, this))
@@ -771,10 +771,10 @@ def DemoCanvas__m_process_0(mut j: JS, var this: Int64) -> Int64:
                 var l_thread: Int64 = jm_getInstanceForRunnable_1__hO(j, DemoCanvas__uget_threadFactoryUtil(j, this), DemoCanvas__uget_demoGameRunnable(j, this))
                 if (j.jexc != 0):
                     return 0
-                _ = jm_setThread_1__hO(j, DemoCanvas__uget_demoGameRunnable(j, this), l_thread)
+                _ = jm_setThread_1__hO__xThread(j, DemoCanvas__uget_demoGameRunnable(j, this), l_thread)
                 if (j.jexc != 0):
                     return 0
-                _ = jm_start_1__hO(j, DemoCanvas__uget_threadFactoryUtil(j, this), l_thread)
+                _ = jm_start_1__hO__xThread(j, DemoCanvas__uget_threadFactoryUtil(j, this), l_thread)
                 if (j.jexc != 0):
                     return 0
     return 0
@@ -903,7 +903,7 @@ def DemoCanvas__m_run_0(mut j: JS, var this: Int64) -> Int64:
             var l_currentDisplayableFactory: Int64 = CurrentDisplayableFactory__s_getInstance_0(j)
             if (j.jexc != 0):
                 break
-            _ = jm_setRunnable_1__hO(j, l_currentDisplayableFactory, l_demoGameRunnable)
+            _ = jm_setRunnable_1__hO__xDemoGameRunnable(j, l_currentDisplayableFactory, l_demoGameRunnable)
             if (j.jexc != 0):
                 break
             _ = jm_setMyCanvas_1__hO(j, l_currentDisplayableFactory, this)
@@ -919,20 +919,14 @@ def DemoCanvas__m_run_0(mut j: JS, var this: Int64) -> Int64:
             var l_currentDisplayableFactory_d1: Int64 = CurrentDisplayableFactory__s_getInstance_0(j)
             if (j.jexc != 0):
                 break
-            _ = jm_setRunnable_1__hO(j, l_currentDisplayableFactory_d1, l_demoGameRunnable_d1)
+            _ = jm_setRunnable_1__hO__xDemoGameRunnable(j, l_currentDisplayableFactory_d1, l_demoGameRunnable_d1)
             if (j.jexc != 0):
                 break
             _ = jm_setMyCanvas_1__hO(j, l_currentDisplayableFactory_d1, this)
             if (j.jexc != 0):
                 break
         else:
-            while jt(j, jm_isRunning_0(j, this)):
-                _ = jm_run3_0(j, this)
-                if (j.jexc != 0):
-                    break
-            if (j.jexc != 0):
-                break
-            _ = jm_end_0(j, this)
+            _ = jm_runCanvasLoop_0(j, this)
             if (j.jexc != 0):
                 break
         break
@@ -945,6 +939,17 @@ def DemoCanvas__m_run_0(mut j: JS, var this: Int64) -> Int64:
     if (j.jexc != 0):
         return 0
     _ = jm_putF_3__hSOS(j, DemoCanvas__uget_logUtil(j, this), jgetf_END_RUNNABLE(j, DemoCanvas__uget_commonStrings(j, this)), this, jgetf_RUN(j, DemoCanvas__uget_commonStrings(j, this)))
+    if (j.jexc != 0):
+        return 0
+    return 0
+def DemoCanvas__m_runCanvasLoop_0(mut j: JS, var this: Int64) -> Int64:
+    while jt(j, jm_isRunning_0(j, this)):
+        _ = jm_run3_0(j, this)
+        if (j.jexc != 0):
+            break
+    if (j.jexc != 0):
+        return 0
+    _ = jm_end_0(j, this)
     if (j.jexc != 0):
         return 0
     return 0

@@ -26,7 +26,7 @@ def SpecialFireGameInputInterfaceProcessor__new_1(mut j: JS, var p_collidableDes
 def SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO(mut j: JS, var this: Int64, var p_allbinaryLayerManager: Int64, var p_gameKeyEvent: Int64) -> Int64:
     var l_allbinaryLayerManager: Int64 = p_allbinaryLayerManager
     var l_gameKeyEvent: Int64 = p_gameKeyEvent
-    _ = jm_fire_2__hOO(j, SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(j, this), l_allbinaryLayerManager, l_gameKeyEvent)
+    _ = jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(j, SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(j, this), l_allbinaryLayerManager, l_gameKeyEvent)
     if (j.jexc != 0):
         return 0
     return 0

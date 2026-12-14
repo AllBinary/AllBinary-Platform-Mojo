@@ -45,7 +45,7 @@ def GameMidletStateFactory__m_getCurrentGameState_0(mut j: JS, var this: Int64) 
     return GameMidletStateFactory__uget_currentGameState(j, this)
 def GameMidletStateFactory__m_setCurrentGameState_1__pO(mut j: JS, var this: Int64, var p_currentGameState: Int64) -> Int64:
     var l_currentGameState: Int64 = p_currentGameState
-    _ = jm_putF_3__hSOS(j, GameMidletStateFactory__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_CURRENT(j, CommonLabels__s_getInstance_0(j))), jr_str(j, " GameState: ")), jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), l_currentGameState))), this, jr_str(j, "setCurrentGameState"))
+    _ = jm_putF_3__hSOS(j, GameMidletStateFactory__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_CURRENT(j, CommonLabels__s_getInstance_0(j))), jr_str(j, " GameState: ")), jm_toString_1__hO__xGameState(j, StringUtil__s_getInstance_0(j), l_currentGameState))), this, jr_str(j, "setCurrentGameState"))
     if (j.jexc != 0):
         return 0
     _ = GameMidletStateFactory__uset_currentGameState(j, this, l_currentGameState)

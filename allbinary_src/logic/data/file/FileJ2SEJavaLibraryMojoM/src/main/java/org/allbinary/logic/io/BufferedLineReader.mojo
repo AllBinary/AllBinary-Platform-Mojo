@@ -16,7 +16,7 @@ def BufferedLineReader__init_1(mut j: JS, var this: Int64, var p_file: Int64) ->
     if (j.jexc != 0):
         return 0
     _ = BufferedLineReader__initFields(j, this)
-    _ = BufferedLineReader__uset_tmpIn(j, this, BufferedReader__new_1(j, FileReader__new_1(j, AbFileNativeUtil__s_get_1__hO(j, l_file))))
+    _ = BufferedLineReader__uset_tmpIn(j, this, BufferedReader__new_1(j, FileReader__new_1(j, AbFileNativeUtil__s_get_1__hO__xAbFile(j, l_file))))
     if (j.jexc != 0):
         return 0
     return 0

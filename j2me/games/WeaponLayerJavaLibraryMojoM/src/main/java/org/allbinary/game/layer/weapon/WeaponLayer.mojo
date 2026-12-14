@@ -42,7 +42,7 @@ def WeaponLayer__init_8(mut j: JS, var this: Int64, var p_name: Int64, var p_rem
         return 0
     _ = WeaponLayer__initFields(j, this)
     _ = WeaponLayer__uset_initAnimationInterface(j, this, l_animationInterface)
-    _ = jm_setAnimationInterface_1__hO(j, this, l_animationInterface)
+    _ = jm_setAnimationInterface_1__hO__xAnimation(j, this, l_animationInterface)
     if (j.jexc != 0):
         return 0
     _ = WeaponLayer__uset_destroyedAnimationInterface(j, this, l_destroyedAnimationInterface)
@@ -58,7 +58,7 @@ def WeaponLayer__new_8(mut j: JS, var p_name: Int64, var p_remoteInfo: Int64, va
     return this
 def WeaponLayer__m_setCollidableInferface_1__pO(mut j: JS, var this: Int64, var p_collidableInferface: Int64) -> Int64:
     var l_collidableInferface: Int64 = p_collidableInferface
-    _ = MultiPlayerGameLayer__m_setCollidableInferface_1__hO(j, this, l_collidableInferface)
+    _ = MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(j, this, l_collidableInferface)
     if (j.jexc != 0):
         return 0
     _ = WeaponLayer__uset_collidableWeaponBehavior(j, this, jm_getCollidableInferface_0(j, this))
@@ -79,7 +79,7 @@ def WeaponLayer__m_init_5__pOIIOO(mut j: JS, var this: Int64, var p_sourceLayerI
     var l_otherAngle: Int64 = p_otherAngle
     var l_weaponProperties: Int64 = p_weaponProperties
     var l_scoreable: Int64 = p_scoreable
-    _ = jm_setWeaponPropertiesP_1__hO(j, this, l_weaponProperties)
+    _ = jm_setWeaponPropertiesP_1__hO__xWeaponProperties(j, this, l_weaponProperties)
     if (j.jexc != 0):
         return 0
     _ = jm_setReadyForExplosion_1__hZ(j, this, 0)
@@ -88,10 +88,10 @@ def WeaponLayer__m_init_5__pOIIOO(mut j: JS, var this: Int64, var p_sourceLayerI
     _ = jm_setAnimationInterface_1__hO(j, this, jm_getInitAnimationInterfaceP_0(j, this))
     if (j.jexc != 0):
         return 0
-    _ = jm_setOwnerLayerInterface_1__hO(j, this, l_sourceLayerInterface)
+    _ = jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(j, this, l_sourceLayerInterface)
     if (j.jexc != 0):
         return 0
-    _ = jm_init_1__hO(j, WeaponLayer__uget_collidableWeaponBehavior(j, this), l_sourceLayerInterface)
+    _ = jm_init_1__hO__xAllBinaryLayer(j, WeaponLayer__uget_collidableWeaponBehavior(j, this), l_sourceLayerInterface)
     if (j.jexc != 0):
         return 0
     _ = jm_setGroupInterfaces_0(j, this)
@@ -234,7 +234,7 @@ def WeaponLayer__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64
     var l_viewPosition: Int64 = jm_getViewPosition_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintXY_3__hOII(j, WeaponLayer__uget_animationInterface(j, this), l_graphics, ji(j, (jm_getX_0(j, l_viewPosition) - jm_getHalfWidth_0(j, this))), ji(j, (jm_getY_0(j, l_viewPosition) - jm_getHalfHeight_0(j, this))))
+    _ = jm_paintXY_3__hOII__xGraphics_int_int(j, WeaponLayer__uget_animationInterface(j, this), l_graphics, ji(j, (jm_getX_0(j, l_viewPosition) - jm_getHalfWidth_0(j, this))), ji(j, (jm_getY_0(j, l_viewPosition) - jm_getHalfHeight_0(j, this))))
     if (j.jexc != 0):
         return 0
     return 0
@@ -243,7 +243,7 @@ def WeaponLayer__m_paintThreed_1__pO(mut j: JS, var this: Int64, var p_graphics:
     var l_viewPosition: Int64 = jm_getViewPosition_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_paintThreedXYZ_4__hOIII(j, WeaponLayer__uget_animationInterface(j, this), l_graphics, ji(j, (jm_getX_0(j, l_viewPosition) - jm_getHalfWidth_0(j, this))), ji(j, (jm_getY_0(j, l_viewPosition) - jm_getHalfHeight_0(j, this))), ji(j, (jm_getZ_0(j, l_viewPosition) - jm_getHalfDepth_0(j, this))))
+    _ = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(j, WeaponLayer__uget_animationInterface(j, this), l_graphics, ji(j, (jm_getX_0(j, l_viewPosition) - jm_getHalfWidth_0(j, this))), ji(j, (jm_getY_0(j, l_viewPosition) - jm_getHalfHeight_0(j, this))), ji(j, (jm_getZ_0(j, l_viewPosition) - jm_getHalfDepth_0(j, this))))
     if (j.jexc != 0):
         return 0
     return 0
@@ -270,7 +270,7 @@ def WeaponLayer__m_implmentsTickableInterface_0(mut j: JS, var this: Int64) -> I
     return 1
 def WeaponLayer__m_set_1__pO(mut j: JS, var this: Int64, var p_gl: Int64) -> Int64:
     var l_gl: Int64 = p_gl
-    _ = jm_set_1__hO(j, WeaponLayer__uget_initAnimationInterface(j, this), l_gl)
+    _ = jm_set_1__hO__xGL(j, WeaponLayer__uget_initAnimationInterface(j, this), l_gl)
     if (j.jexc != 0):
         return 0
     return 0

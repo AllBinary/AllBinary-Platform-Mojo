@@ -47,7 +47,7 @@ def ProgressMidlet__m_exitProgress_1__pZ(mut j: JS, var this: Int64, var p_isPro
         var l_runnable: Int64 = ExitRunnable__new_3(j, this, l_processor, l_isProgress)
         if (j.jexc != 0):
             break
-        _ = jm_runTask_1__hO(j, l_primaryThreadPool, l_runnable)
+        _ = jm_runTask_1__hO__xRunnable(j, l_primaryThreadPool, l_runnable)
         if (j.jexc != 0):
             break
         break

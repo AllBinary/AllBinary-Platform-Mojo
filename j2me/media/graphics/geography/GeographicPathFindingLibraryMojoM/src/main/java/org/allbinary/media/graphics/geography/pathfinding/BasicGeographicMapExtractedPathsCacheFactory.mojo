@@ -48,7 +48,7 @@ def BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII(mut j: JS, var t
                 jfirst_N66640 = False
                 if (not (l_index >= BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(j, this))):
                     break
-                _ = jm_add_1__hO(j, BasicGeographicMapExtractedPathsCacheFactory__uget_list(j, this), BasicArrayListS__new_1(j, l_maxPaths))
+                _ = jm_add_1__hO__xBasicArrayListS(j, BasicGeographicMapExtractedPathsCacheFactory__uget_list(j, this), BasicArrayListS__new_1(j, l_maxPaths))
                 if (j.jexc != 0):
                     break
         if (j.jexc != 0):
@@ -73,7 +73,7 @@ def BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO(mut j: JS, var
             jfirst_N67035 = False
             if (not (l_index >= 0)):
                 break
-            _ = jm_release_1__hO(j, BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(j), jm_get_1__hI(j, l_list, l_index))
+            _ = jm_release_1__hO__xBasicArrayList(j, BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(j), jm_get_1__hI(j, l_list, l_index))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
@@ -81,7 +81,7 @@ def BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO(mut j: JS, var
     _ = jm_clear_0(j, l_list)
     if (j.jexc != 0):
         return 0
-    _ = jm_add_1__hO(j, BasicGeographicMapExtractedPathsCacheFactory__uget_list(j, this), l_list)
+    _ = jm_add_1__hO__xBasicArrayList(j, BasicGeographicMapExtractedPathsCacheFactory__uget_list(j, this), l_list)
     if (j.jexc != 0):
         return 0
     return 0

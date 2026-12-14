@@ -45,5 +45,5 @@ def TimeStampUtil__m_getAsString_0(mut j: JS, var this: Int64) -> Int64:
     var l_date: Int64 = jm_getTime_0(j, l_calendar)
     if (j.jexc != 0):
         return 0
-    return jm_format_1__hO(j, TimeStampUtil__uget_simpleDataFormat(j, this), l_date)
+    return jm_format_1__hO__xDate(j, TimeStampUtil__uget_simpleDataFormat(j, this), l_date)
 

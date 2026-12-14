@@ -39,10 +39,10 @@ def AllBinaryMediaManagerShutdown__s_shutdown_1__pO(mut j: JS, var p_soundsFacto
     var l_commonStrings: Int64 = CommonStrings__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    _ = jm_putF_3__hSOS(j, l_logUtil, jgetf_START(j, l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(j, 0), jr_str(j, "shutdown"))
+    _ = jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(j, l_logUtil, jgetf_START(j, l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(j, 0), jr_str(j, "shutdown"))
     if (j.jexc != 0):
         return 0
-    _ = AllBinaryMediaManager__s_shutdown_1__hO(j, l_soundsFactoryInterface)
+    _ = AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(j, l_soundsFactoryInterface)
     if (j.jexc != 0):
         return 0
     return 0

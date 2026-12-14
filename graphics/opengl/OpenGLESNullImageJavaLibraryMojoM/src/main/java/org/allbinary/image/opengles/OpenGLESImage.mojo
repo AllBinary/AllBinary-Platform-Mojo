@@ -57,7 +57,7 @@ def OpenGLESImage__init_3(mut j: JS, var this: Int64, var p_image: Int64, var p_
     if (j.jexc != 0):
         return 0
     _ = OpenGLESImage__initFields(j, this)
-    _ = OpenGLESImage__uset_openGLBitmap(j, this, jm_createBitmap_1__hO(j, l_bitmapFactory, l_image))
+    _ = OpenGLESImage__uset_openGLBitmap(j, this, jm_createBitmap_1__hO__xImage(j, l_bitmapFactory, l_image))
     if (j.jexc != 0):
         return 0
     _ = OpenGLESImage__uset_textureFactory(j, this, l_textureFactory)

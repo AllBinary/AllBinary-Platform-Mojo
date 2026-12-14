@@ -40,20 +40,20 @@ def BasicColorCacheFactory__new_0(mut j: JS) -> Int64:
     return this
 def BasicColorCacheFactory__m_add_1__pO(mut j: JS, var this: Int64, var p_basicDefaultColor: Int64) -> Int64:
     var l_basicDefaultColor: Int64 = p_basicDefaultColor
-    _ = jm_put_2__hOO(j, BasicColorCacheFactory__uget_hashtable(j, this), Integer__new_1(j, jm_intValue_0(j, l_basicDefaultColor)), l_basicDefaultColor)
+    _ = jm_put_2__hOO__xInteger_BasicColor(j, BasicColorCacheFactory__uget_hashtable(j, this), Integer__new_1(j, jm_intValue_0(j, l_basicDefaultColor)), l_basicDefaultColor)
     if (j.jexc != 0):
         return 0
     return 0
 def BasicColorCacheFactory__m_getAndOrCreate_1__pO(mut j: JS, var this: Int64, var p_integer: Int64) -> Int64:
     var l_integer: Int64 = p_integer
-    var l_basicColor: Int64 = jm_get_1__hO(j, BasicColorCacheFactory__uget_hashtable(j, this), l_integer)
+    var l_basicColor: Int64 = jm_get_1__hO__xInteger(j, BasicColorCacheFactory__uget_hashtable(j, this), l_integer)
     if (j.jexc != 0):
         return 0
     if (l_basicColor == 0):
         l_basicColor = jm_createInstance_1__hI(j, BasicColorFactory__s_getInstance_0(j), jm_intValue_0(j, l_integer))
         if (j.jexc != 0):
             return 0
-        _ = jm_put_2__hOO(j, BasicColorCacheFactory__uget_hashtable(j, this), l_integer, l_basicColor)
+        _ = jm_put_2__hOO__xInteger_BasicColor(j, BasicColorCacheFactory__uget_hashtable(j, this), l_integer, l_basicColor)
         if (j.jexc != 0):
             return 0
     return l_basicColor

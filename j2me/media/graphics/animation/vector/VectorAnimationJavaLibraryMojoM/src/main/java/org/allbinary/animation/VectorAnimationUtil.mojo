@@ -57,7 +57,7 @@ def VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame
             l_nextBasicArrayList = jr_aget(j, jgetf_objectArray(j, l_vector), l_index)
             if (j.jexc != 0):
                 break
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(j, this, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(j, this, l_nextBasicArrayList)
             if (j.jexc != 0):
                 break
             if True:
@@ -102,7 +102,7 @@ def VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(mut j: JS, 
             l_nextBasicArrayList = jr_aget(j, jgetf_objectArray(j, l_vector), l_index)
             if (j.jexc != 0):
                 break
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(j, this, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(j, this, l_nextBasicArrayList)
             if (j.jexc != 0):
                 break
             _ = jr_aset(j, l_points, l_index, jr_newArray2(j, jr_alen(j, l_framePoints), 2))

@@ -27,7 +27,7 @@ def ProgressPaintable__new_1(mut j: JS, var p_progressCanvas: Int64) -> Int64:
     return this
 def ProgressPaintable__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_paint2_1__hO(j, ProgressPaintable__uget_progressCanvas(j, this), l_graphics)
+    _ = jm_paint2_1__hO__xGraphics(j, ProgressPaintable__uget_progressCanvas(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

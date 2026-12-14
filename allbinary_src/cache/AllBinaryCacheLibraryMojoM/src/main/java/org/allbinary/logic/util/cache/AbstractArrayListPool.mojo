@@ -44,7 +44,7 @@ def AbstractArrayListPool__m_remove_1__pO(mut j: JS, var this: Int64, var p_key:
     return 0
 def AbstractArrayListPool__m_add_1__pO(mut j: JS, var this: Int64, var p_cacheableInterface: Int64) -> Int64:
     var l_cacheableInterface: Int64 = p_cacheableInterface
-    _ = jm_add_1__hO(j, AbstractArrayListPool__uget_buffers(j, this), l_cacheableInterface)
+    _ = jm_add_1__hO__xCacheableInterface(j, AbstractArrayListPool__uget_buffers(j, this), l_cacheableInterface)
     if (j.jexc != 0):
         return 0
     return 0

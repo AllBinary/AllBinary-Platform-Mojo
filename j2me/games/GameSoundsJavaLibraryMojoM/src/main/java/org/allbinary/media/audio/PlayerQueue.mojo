@@ -43,8 +43,8 @@ def PlayerQueue__new_1(mut j: JS, var p_max: Int64) -> Int64:
 def PlayerQueue__m_add_1__pO(mut j: JS, var this: Int64, var p_sound: Int64) -> Int64:
     var l_sound: Int64 = p_sound
     while True:
-        if jt(j, jnot(j, jm_contains_1__hO(j, PlayerQueue__uget_list(j, this), l_sound))):
-            _ = jm_add_1__hO(j, PlayerQueue__uget_list(j, this), l_sound)
+        if jt(j, jnot(j, jm_contains_1__hO__xSound(j, PlayerQueue__uget_list(j, this), l_sound))):
+            _ = jm_add_1__hO__xSound(j, PlayerQueue__uget_list(j, this), l_sound)
             if (j.jexc != 0):
                 break
         break

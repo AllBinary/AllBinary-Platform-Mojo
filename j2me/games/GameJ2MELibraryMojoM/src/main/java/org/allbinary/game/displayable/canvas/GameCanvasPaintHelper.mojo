@@ -29,7 +29,7 @@ def GameCanvasPaintHelper__m_process_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def GameCanvasPaintHelper__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = jm_draw_1__hO(j, GameCanvasPaintHelper__uget_gameCanvas(j, this), l_graphics)
+    _ = jm_draw_1__hO__xGraphics(j, GameCanvasPaintHelper__uget_gameCanvas(j, this), l_graphics)
     if (j.jexc != 0):
         return 0
     return 0

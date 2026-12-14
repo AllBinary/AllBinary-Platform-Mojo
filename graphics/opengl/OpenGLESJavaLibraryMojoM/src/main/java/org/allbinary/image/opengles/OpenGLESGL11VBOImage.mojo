@@ -85,7 +85,7 @@ def OpenGLESGL11VBOImage__m_initVertices_0(mut j: JS, var this: Int64) -> Int64:
 def OpenGLESGL11VBOImage__m_set_1__pO(mut j: JS, var this: Int64, var p_gl: Int64) -> Int64:
     var l_gl: Int64 = p_gl
     var l_gl10: Int64 = l_gl
-    if jt(j, OpenGLESImage__m_initTexture_1__hO(j, this, l_gl10)):
+    if jt(j, OpenGLESImage__m_initTexture_1__hO__xGL10(j, this, l_gl10)):
         _ = jm_load_6__hOIIOIZ(j, OpenGLESGL11VBOImage__uget_textureFactory(j, this), l_gl10, GL10__sget_GL_TEXTURE_2D(j), 0, this, 0, 1)
         if (j.jexc != 0):
             return 0

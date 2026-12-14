@@ -92,7 +92,7 @@ def CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(mut j: JS, v
     return 0
 def CollidableDestroyableDamageableLayer__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
-    _ = CollidableCompositeLayer__m_paint_1__hO(j, this, l_graphics)
+    _ = CollidableCompositeLayer__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
@@ -226,7 +226,7 @@ def CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(mut j: JS, var 
     var l_positionStrings: Int64 = PositionStrings__s_getInstance_0(j)
     if (j.jexc != 0):
         return 0
-    _ = CollidableCompositeLayer__m_toStringAppend_1__hO(j, this, l_stringBuffer)
+    _ = CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(j, this, l_stringBuffer)
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_NEW_LINE(j, l_commonSeps))
@@ -238,11 +238,11 @@ def CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(mut j: JS, var 
     var l_size: Int64 = jr_alen(j, l_groupInterfaceArray)
     if True:
         var l_index: Int64 = 0
-        var jfirst_N81261: Bool = True
+        var jfirst_N82082: Bool = True
         while True:
-            if (not jfirst_N81261):
+            if (not jfirst_N82082):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N81261 = False
+            jfirst_N82082 = False
             if (not (l_index < l_size)):
                 break
             _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_0(j, jr_aget(j, l_groupInterfaceArray, l_index)))
@@ -304,7 +304,7 @@ def CollidableDestroyableDamageableLayer__m_toString_0(mut j: JS, var this: Int6
     var l_stringBuffer: Int64 = StringMaker__new_0(j)
     if (j.jexc != 0):
         return 0
-    _ = jm_toStringAppend_1__hO(j, this, l_stringBuffer)
+    _ = jm_toStringAppend_1__hO__xStringMaker(j, this, l_stringBuffer)
     if (j.jexc != 0):
         return 0
     return jm_toString_0(j, l_stringBuffer)
