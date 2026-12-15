@@ -38,7 +38,7 @@ def Globals__new_0(mut j: JS) -> Int64:
     if (j.jexc != 0):
         return 0
     return this
-def Globals__m_init_2__pOS(mut j: JS, var this: Int64, var p_classLoader: Int64, var p_pathString: Int64) -> Int64:
+def Globals__m_init_2__pOS__xClassLoader_String(mut j: JS, var this: Int64, var p_classLoader: Int64, var p_pathString: Int64) -> Int64:
     var l_classLoader: Int64 = p_classLoader
     var l_pathString: Int64 = p_pathString
     var l_commonStrings: Int64 = CommonStrings__s_getInstance_0(j)
@@ -68,7 +68,7 @@ def Globals__m_init_2__pOS(mut j: JS, var this: Int64, var p_classLoader: Int64,
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " ClassLoader: "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jr_classNameOf(j, l_classLoader))
+    _ = jm_append_1__hS(j, l_stringBuffer, jm_getName_0(j, jr_classOfObject(j, l_classLoader)))
     if (j.jexc != 0):
         return 0
     _ = jm_putF_3__hSOS(j, Globals__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jgetf_INIT(j, l_commonStrings))

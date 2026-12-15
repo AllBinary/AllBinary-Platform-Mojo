@@ -35,7 +35,7 @@ def PaintableToImageUtil__s_getImage_3__pOII(mut j: JS, var p_paintableInterface
     var l_paintableInterface: Int64 = p_paintableInterface
     var l_width: Int64 = p_width
     var l_height: Int64 = p_height
-    var l_image: Int64 = jm_get_3__hSII(j, GameFeatureImageCacheFactory__s_getInstance_0(j), jr_classNameOf(j, PaintableToImageUtil__sget_instance(j)), l_width, l_height)
+    var l_image: Int64 = jm_get_3__hSII(j, GameFeatureImageCacheFactory__s_getInstance_0(j), jm_getName_0(j, jr_classOfObject(j, PaintableToImageUtil__sget_instance(j))), l_width, l_height)
     if (j.jexc != 0):
         return 0
     var l_graphics: Int64 = jm_getGraphics_0(j, l_image)

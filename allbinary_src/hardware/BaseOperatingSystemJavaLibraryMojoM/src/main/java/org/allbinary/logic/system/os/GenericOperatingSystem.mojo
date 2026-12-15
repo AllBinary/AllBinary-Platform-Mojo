@@ -36,13 +36,13 @@ def GenericOperatingSystem__init_0(mut j: JS, var this: Int64) -> Int64:
         _ = GenericOperatingSystem__uset_osName(j, this, jm_getName_0(j, l_systemProperties))
         if (j.jexc != 0):
             return 0
-    if jt(j, jm_isEmpty_1__hU(j, l_stringValidationUtil, jm_getArch_0(j, l_systemProperties))):
+    if jt(j, jm_isEmpty_1__hU__xString(j, l_stringValidationUtil, jm_getArch_0(j, l_systemProperties))):
         _ = GenericOperatingSystem__uset_osArch(j, this, l_EMPTY_STRING)
     else:
         _ = GenericOperatingSystem__uset_osArch(j, this, jm_getArch_0(j, l_systemProperties))
         if (j.jexc != 0):
             return 0
-    if jt(j, jm_isEmpty_1__hU(j, l_stringValidationUtil, jm_getVersion_0(j, l_systemProperties))):
+    if jt(j, jm_isEmpty_1__hU__xString(j, l_stringValidationUtil, jm_getVersion_0(j, l_systemProperties))):
         _ = GenericOperatingSystem__uset_osVersion(j, this, l_EMPTY_STRING)
     else:
         _ = GenericOperatingSystem__uset_osVersion(j, this, jm_getVersion_0(j, l_systemProperties))
@@ -90,13 +90,13 @@ def GenericOperatingSystem__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_append_1__hS(j, l_osBuffer, l_NEW_LINE)
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1(j, l_osBuffer, jr_strOf(j, jm_getArch_0(j, this)))
+    _ = jm_append_1__hO(j, l_osBuffer, jm_getArch_0(j, this))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_osBuffer, l_NEW_LINE)
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1(j, l_osBuffer, jr_strOf(j, jm_getVersion_0(j, this)))
+    _ = jm_append_1__hO(j, l_osBuffer, jm_getVersion_0(j, this))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_osBuffer, l_NEW_LINE)

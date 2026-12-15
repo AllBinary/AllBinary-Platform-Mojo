@@ -68,7 +68,7 @@ def Direction__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " Or: "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1(j, l_stringBuffer, jr_strOf(j, jm_getOtherName_0(j, this)))
+    _ = jm_append_1__hO(j, l_stringBuffer, jm_getOtherName_0(j, this))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " Value: "))

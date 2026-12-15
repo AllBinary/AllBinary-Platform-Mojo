@@ -60,11 +60,11 @@ def Sounds__m_init_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     if True:
         var l_i: Int64 = 0
-        var jfirst_N82586: Bool = True
+        var jfirst_N67383: Bool = True
         while True:
-            if (not jfirst_N82586):
+            if (not jfirst_N67383):
                 l_i = ji(j, (l_i + 1))
-            jfirst_N82586 = False
+            jfirst_N67383 = False
             if (not (l_i < jr_alen(j, l_soundInterfaceArray))):
                 break
             var l_soundInterface: Int64 = jr_aget(j, l_soundInterfaceArray, l_i)
@@ -86,10 +86,10 @@ def Sounds__m_init_0(mut j: JS, var this: Int64) -> Int64:
                 _ = jm_append_1__hS(j, l_stringBuffer, l_indexString)
                 if (j.jexc != 0):
                     break
-                _ = jm_append_1__hS(j, l_stringBuffer, jgetf_SOUND(j, Sounds__uget_soundStrings(j, this)))
+                _ = jm_append_1__hU(j, l_stringBuffer, jgetf_SOUND(j, Sounds__uget_soundStrings(j, this)))
                 if (j.jexc != 0):
                     break
-                _ = jm_append_1__hS(j, l_stringBuffer, jr_classNameOf(j, l_soundInterface))
+                _ = jm_append_1__hS(j, l_stringBuffer, jm_getName_0(j, jr_classOfObject(j, l_soundInterface)))
                 if (j.jexc != 0):
                     break
                 _ = jm_putF_3__hSOS(j, Sounds__uget_logUtil(j, this), jm_toString_0(j, l_stringBuffer), this, jgetf_INIT(j, Sounds__uget_commonStrings(j, this)))
@@ -98,7 +98,7 @@ def Sounds__m_init_0(mut j: JS, var this: Int64) -> Int64:
                 _ = jm_init_0(j, l_soundInterface)
                 if (j.jexc != 0):
                     break
-                _ = jm_addNormalPortion_2__hIS(j, l_progressCanvas, 100, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_INIT_SOUND(j, Sounds__uget_soundStrings(j, this))), l_indexString)))
+                _ = jm_addNormalPortion_2__hIS(j, l_progressCanvas, 100, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hU(j, StringMaker__new_0(j), jgetf_INIT_SOUND(j, Sounds__uget_soundStrings(j, this))), l_indexString)))
                 if (j.jexc != 0):
                     break
     if (j.jexc != 0):
@@ -111,7 +111,7 @@ def Sounds__m_init_0(mut j: JS, var this: Int64) -> Int64:
         return 0
     return 0
 def Sounds__m_stopAll_0(mut j: JS, var this: Int64) -> Int64:
-    _ = jm_putF_3__hSOS(j, Sounds__uget_logUtil(j, this), jgetf_START(j, Sounds__uget_commonStrings(j, this)), this, jgetf_STOP_ALL(j, Sounds__uget_soundStrings(j, this)))
+    _ = jm_putF_3__hSOU(j, Sounds__uget_logUtil(j, this), jgetf_START(j, Sounds__uget_commonStrings(j, this)), this, jgetf_STOP_ALL(j, Sounds__uget_soundStrings(j, this)))
     if (j.jexc != 0):
         return 0
     var l_soundInterfaceArray: Int64 = jm_getSoundInterfaceArray_0(j, Sounds__uget_soundsFactoryInterface(j, this))
@@ -123,11 +123,11 @@ def Sounds__m_stopAll_0(mut j: JS, var this: Int64) -> Int64:
     var l_player: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N83543: Bool = True
+        var jfirst_N68340: Bool = True
         while True:
-            if (not jfirst_N83543):
+            if (not jfirst_N68340):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N83543 = False
+            jfirst_N68340 = False
             if (not (l_index < jr_alen(j, l_soundInterfaceArray))):
                 break
             if (jr_aget(j, l_soundInterfaceArray, l_index) != 0):
@@ -138,14 +138,14 @@ def Sounds__m_stopAll_0(mut j: JS, var this: Int64) -> Int64:
                     _ = jm_stop_0(j, l_player)
                     if (j.jexc != 0):
                         break
-                    _ = jm_addPortion_3__hISI(j, l_progressCanvas, 100, jgetf_STOPPING_SOUND(j, Sounds__uget_soundStrings(j, this)), l_index)
+                    _ = jm_addPortion_3__hIUI(j, l_progressCanvas, 100, jgetf_STOPPING_SOUND(j, Sounds__uget_soundStrings(j, this)), l_index)
                     if (j.jexc != 0):
                         break
     if (j.jexc != 0):
         return 0
     return 0
 def Sounds__m_closeAll_0(mut j: JS, var this: Int64) -> Int64:
-    _ = jm_putF_3__hSOS(j, Sounds__uget_logUtil(j, this), jgetf_START(j, Sounds__uget_commonStrings(j, this)), this, jgetf_CLOSE_ALL(j, Sounds__uget_soundStrings(j, this)))
+    _ = jm_putF_3__hSOU(j, Sounds__uget_logUtil(j, this), jgetf_START(j, Sounds__uget_commonStrings(j, this)), this, jgetf_CLOSE_ALL(j, Sounds__uget_soundStrings(j, this)))
     if (j.jexc != 0):
         return 0
     var l_soundInterfaceArray: Int64 = jm_getSoundInterfaceArray_0(j, Sounds__uget_soundsFactoryInterface(j, this))
@@ -157,11 +157,11 @@ def Sounds__m_closeAll_0(mut j: JS, var this: Int64) -> Int64:
     var l_player: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N84048: Bool = True
+        var jfirst_N68845: Bool = True
         while True:
-            if (not jfirst_N84048):
+            if (not jfirst_N68845):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N84048 = False
+            jfirst_N68845 = False
             if (not (l_index < jr_alen(j, l_soundInterfaceArray))):
                 break
             if (jr_aget(j, l_soundInterfaceArray, l_index) != 0):
@@ -172,7 +172,7 @@ def Sounds__m_closeAll_0(mut j: JS, var this: Int64) -> Int64:
                     _ = jm_close_0(j, l_player)
                     if (j.jexc != 0):
                         break
-                    _ = jm_addPortion_3__hISI(j, l_progressCanvas, 100, jgetf_CLOSING_SOUND(j, Sounds__uget_soundStrings(j, this)), l_index)
+                    _ = jm_addPortion_3__hIUI(j, l_progressCanvas, 100, jgetf_CLOSING_SOUND(j, Sounds__uget_soundStrings(j, this)), l_index)
                     if (j.jexc != 0):
                         break
     if (j.jexc != 0):

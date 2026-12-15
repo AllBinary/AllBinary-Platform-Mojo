@@ -126,11 +126,11 @@ def DisplayInfoSingleton__init_0(mut j: JS, var this: Int64) -> Int64:
     var l_size: Int64 = jr_alen(j, DisplayInfoSingleton__uget_last(j, this))
     if True:
         var l_index: Int64 = 0
-        var jfirst_N78942: Bool = True
+        var jfirst_N69628: Bool = True
         while True:
-            if (not jfirst_N78942):
+            if (not jfirst_N69628):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N78942 = False
+            jfirst_N69628 = False
             if (not (l_index < l_size)):
                 break
             _ = jr_aset(j, DisplayInfoSingleton__uget_last(j, this), l_index, 0)
@@ -359,7 +359,7 @@ def DisplayInfoSingleton__m_processForced_0(mut j: JS, var this: Int64) -> Int64
     if (j.jexc != 0):
         return 0
     return 0
-def DisplayInfoSingleton__m_update_2__pOS(mut j: JS, var this: Int64, var p_displayable: Int64, var p_reason: Int64) -> Int64:
+def DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(mut j: JS, var this: Int64, var p_displayable: Int64, var p_reason: Int64) -> Int64:
     var l_displayable: Int64 = p_displayable
     var l_reason: Int64 = p_reason
     var l_aLastWidth: Int64 = jm_getWidth_0(j, l_displayable)
@@ -485,7 +485,7 @@ def DisplayInfoSingleton__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     if (j.jexc != 0):
         return 0
     return jm_toStringAppend_1__hO__xStringMaker(j, this, l_stringBuffer)
-def DisplayInfoSingleton__m_toStringAppend_1__pO(mut j: JS, var this: Int64, var p_stringBuffer: Int64) -> Int64:
+def DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(mut j: JS, var this: Int64, var p_stringBuffer: Int64) -> Int64:
     var l_stringBuffer: Int64 = p_stringBuffer
     _ = jm_append_1__hS(j, l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(j, this))
     if (j.jexc != 0):
@@ -562,7 +562,7 @@ def DisplayInfoSingleton__m_toStringAppend_1__pO(mut j: JS, var this: Int64, var
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_SPACE(j, DisplayInfoSingleton__uget_commonSeps(j, this)))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1(j, l_stringBuffer, jr_strOf(j, (DisplayInfoSingleton__uget_PORTRAIT(j, this) if jt(j, jm_isPortrait_0(j, this)) else DisplayInfoSingleton__uget_LANDSCAPE(j, this))))
+    _ = jm_append_1__hO(j, l_stringBuffer, (DisplayInfoSingleton__uget_PORTRAIT(j, this) if jt(j, jm_isPortrait_0(j, this)) else DisplayInfoSingleton__uget_LANDSCAPE(j, this)))
     if (j.jexc != 0):
         return 0
     return jm_toString_0(j, l_stringBuffer)
@@ -602,7 +602,7 @@ def DisplayInfoSingleton__m_setCustom_2__pII(mut j: JS, var this: Int64, var p_w
     if (j.jexc != 0):
         return 0
     return 0
-def DisplayInfoSingleton__m_setScalableListener_1__pO(mut j: JS, var this: Int64, var p_scalableListener: Int64) -> Int64:
+def DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(mut j: JS, var this: Int64, var p_scalableListener: Int64) -> Int64:
     var l_scalableListener: Int64 = p_scalableListener
     _ = DisplayInfoSingleton__uset_scalableListener(j, this, l_scalableListener)
     return 0

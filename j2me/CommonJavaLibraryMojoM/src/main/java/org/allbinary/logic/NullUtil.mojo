@@ -21,7 +21,7 @@ def NullUtil__initFields(mut j: JS, var this: Int64) -> Int64:
     _ = NullUtil__uset_NULL_OBJECT(j, this, Object__new_0(j))
     if (j.jexc != 0):
         return 0
-    _ = NullUtil__uset_NULL_CLASS(j, this, jr_classNameOf(j, NullUtil__uget_NULL_OBJECT(j, this)))
+    _ = NullUtil__uset_NULL_CLASS(j, this, jr_classOfObject(j, NullUtil__uget_NULL_OBJECT(j, this)))
     if (j.jexc != 0):
         return 0
     _ = NullUtil__uset_NULL_OBJECT_ARRAY(j, this, jr_newArray(j, 0))

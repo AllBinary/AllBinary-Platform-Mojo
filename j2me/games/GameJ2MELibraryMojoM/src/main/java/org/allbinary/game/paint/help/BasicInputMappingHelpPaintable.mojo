@@ -32,7 +32,7 @@ def BasicInputMappingHelpPaintable__new_2(mut j: JS, var p_gameInputMappingArray
     if (j.jexc != 0):
         return 0
     return this
-def BasicInputMappingHelpPaintable__m_update_2__pOO(mut j: JS, var this: Int64, var p_selectedGameKey: Int64, var p_selectedInput: Int64) -> Int64:
+def BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(mut j: JS, var this: Int64, var p_selectedGameKey: Int64, var p_selectedInput: Int64) -> Int64:
     var l_selectedGameKey: Int64 = p_selectedGameKey
     var l_selectedInput: Int64 = p_selectedInput
     var l_gameKeyMapping: Int64 = jm_getPersistentInputMappingInstance_0(j, PlatformInputMappingFactory__s_getInstance_0(j))
@@ -51,11 +51,11 @@ def BasicInputMappingHelpPaintable__m_update_2__pOO(mut j: JS, var this: Int64, 
     var l_list: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N69665: Bool = True
+        var jfirst_N67709: Bool = True
         while True:
-            if (not jfirst_N69665):
+            if (not jfirst_N67709):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N69665 = False
+            jfirst_N67709 = False
             if (not (l_index < l_size)):
                 break
             l_gameInputMapping = jr_aget(j, BasicInputMappingHelpPaintable__uget_gameInputMappingArray(j, this), l_index)
@@ -70,16 +70,16 @@ def BasicInputMappingHelpPaintable__m_update_2__pOO(mut j: JS, var this: Int64, 
             _ = jm_delete_2__hII(j, l_stringMaker, 0, jm_length_0(j, l_stringMaker))
             if (j.jexc != 0):
                 break
-            _ = jr_aset(j, l_keyInfo, l_index, jm_toString_0(j, jm_append_1(j, jm_append_1__hS(j, jm_append_1__hS(j, l_stringMaker, jm_getName_0(j, l_gameInputMapping)), l_EQUAL), jr_strOf(j, jm_get_1__hO__xBasicArrayList(j, this, l_list)))))
+            _ = jr_aset(j, l_keyInfo, l_index, jm_toString_0(j, jm_append_1__hO(j, jm_append_1__hS(j, jm_append_1__hS(j, l_stringMaker, jm_getName_0(j, l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(j, this, l_list))))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
         return 0
-    _ = HelpPaintable__m_setInputInfoP_1__hA(j, this, l_keyInfo)
+    _ = HelpPaintable__m_setInputInfoP_1__hA__xStringA(j, this, l_keyInfo)
     if (j.jexc != 0):
         return 0
     return 0
-def BasicInputMappingHelpPaintable__m_get_1__pO(mut j: JS, var this: Int64, var p_keyList: Int64) -> Int64:
+def BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(mut j: JS, var this: Int64, var p_keyList: Int64) -> Int64:
     var l_keyList: Int64 = p_keyList
     var l_commonSeps: Int64 = CommonSeps__s_getInstance_0(j)
     if (j.jexc != 0):
@@ -94,11 +94,11 @@ def BasicInputMappingHelpPaintable__m_get_1__pO(mut j: JS, var this: Int64, var 
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70340: Bool = True
+        var jfirst_N68384: Bool = True
         while True:
-            if (not jfirst_N70340):
+            if (not jfirst_N68384):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70340 = False
+            jfirst_N68384 = False
             if (not (l_index < l_size)):
                 break
             l_key = jr_aget(j, jgetf_objectArray(j, l_keyList), l_index)

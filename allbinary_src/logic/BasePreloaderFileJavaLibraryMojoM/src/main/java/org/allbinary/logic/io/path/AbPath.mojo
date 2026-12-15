@@ -52,7 +52,10 @@ def AbPath__s_createAbPath_0(mut j: JS) -> Int64:
         var l_EMPTY_STRING: Int64 = jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j))
         if (j.jexc != 0):
             break
-        return AbPath__new_2(j, l_EMPTY_STRING, l_EMPTY_STRING)
+        var jreturn_N66708: Int64 = AbPath__new_2(j, l_EMPTY_STRING, l_EMPTY_STRING)
+        if (j.jexc != 0):
+            break
+        return jreturn_N66708
     if ((j.jexc != 0) and (jr_catch(j, jcid_Exception))):
         var l_ex: Int64 = j.jexc
         j.jexc = 0
@@ -159,7 +162,7 @@ def AbPath__m_toString_0(mut j: JS, var this: Int64) -> Int64:
         _ = jm_append_1__hS(j, l_stringBuffer, AbPath__sget_NETWORK_SEP(j))
         if (j.jexc != 0):
             return 0
-    _ = jm_append_1(j, l_stringBuffer, jr_strOf(j, jm_getPath_0(j, this)))
+    _ = jm_append_1__hO(j, l_stringBuffer, jm_getPath_0(j, this))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, AbPath__uget_nameP(j, this))

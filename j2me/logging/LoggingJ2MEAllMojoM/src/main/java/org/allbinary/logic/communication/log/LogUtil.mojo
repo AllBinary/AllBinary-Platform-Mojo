@@ -41,7 +41,7 @@ def LogUtil__new_0(mut j: JS) -> Int64:
     if (j.jexc != 0):
         return 0
     return this
-def LogUtil__m_putL_1__pO(mut j: JS, var this: Int64, var p_log: Int64) -> Int64:
+def LogUtil__m_putL_1__pO__xLog(mut j: JS, var this: Int64, var p_log: Int64) -> Int64:
     var l_log: Int64 = p_log
     var l_specialMessage: Int64 = jm_getSpecialMessage_0(j, l_log)
     if (j.jexc != 0):
@@ -59,15 +59,15 @@ def LogUtil__m_putL_1__pO(mut j: JS, var this: Int64, var p_log: Int64) -> Int64
     if (j.jexc != 0):
         return 0
     return 0
-def LogUtil__m_putF_3__pSOS(mut j: JS, var this: Int64, var p_specialMessage: Int64, var p_anyType: Int64, var p_functionName: Int64) -> Int64:
+def LogUtil__m_putF_3__pSOS__xString_Any_String(mut j: JS, var this: Int64, var p_specialMessage: Int64, var p_anyType: Int64, var p_functionName: Int64) -> Int64:
     var l_specialMessage: Int64 = p_specialMessage
     var l_anyType: Int64 = p_anyType
     var l_functionName: Int64 = p_functionName
     var l_className: Int64 = jgetf_EMPTY(j, CommonStrings__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
-    if (jr_classNameOf(j, l_anyType) != 0):
-        l_className = jr_newString1(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_classNameOf(j, l_anyType)), jgetf_COLON(j, CommonSeps__s_getInstance_0(j))), Integer__s_toHexString_1__hI(j, jm_hashCode_1__hO__xAny(j, TsUtil__s_getInstance_0(j), l_anyType)))))
+    if (jm_getName_0(j, jr_classOfObject(j, l_anyType)) != 0):
+        l_className = jr_newString1(j, jm_toString_0(j, jm_append_1__hU(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_getName_0(j, jr_classOfObject(j, l_anyType))), jgetf_COLON(j, CommonSeps__s_getInstance_0(j))), Integer__s_toHexString_1__hI(j, jm_hashCode_1__hO__xAny(j, TsUtil__s_getInstance_0(j), l_anyType)))))
         if (j.jexc != 0):
             return 0
     var l_message: Int64 = jm_getS_3__hSSS(j, LogUtil__uget_logFormatUtil(j, this), l_className, l_functionName, l_specialMessage)
@@ -94,7 +94,7 @@ def LogUtil__m_putFS_3__pSSS(mut j: JS, var this: Int64, var p_specialMessage: I
     if (j.jexc != 0):
         return 0
     return 0
-def LogUtil__m_put_4__pSOSO(mut j: JS, var this: Int64, var p_specialMessage: Int64, var p_anyType: Int64, var p_functionName: Int64, var p_exception: Int64) -> Int64:
+def LogUtil__m_put_4__pSOSO__xString_Any_String_Any(mut j: JS, var this: Int64, var p_specialMessage: Int64, var p_anyType: Int64, var p_functionName: Int64, var p_exception: Int64) -> Int64:
     var l_specialMessage: Int64 = p_specialMessage
     var l_anyType: Int64 = p_anyType
     var l_functionName: Int64 = p_functionName
@@ -102,14 +102,14 @@ def LogUtil__m_put_4__pSOSO(mut j: JS, var this: Int64, var p_specialMessage: In
     var l_className: Int64 = jgetf_EMPTY(j, CommonStrings__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
-    if (jr_classNameOf(j, l_anyType) != 0):
+    if (jm_getName_0(j, jr_classOfObject(j, l_anyType)) != 0):
         var l_hashCodeValue: Int64 = jm_hashCode_1__hO__xAny(j, TsUtil__s_getInstance_0(j), l_anyType)
         if (j.jexc != 0):
             return 0
         var l_hexString: Int64 = Integer__s_toHexString_1__hI(j, l_hashCodeValue)
         if (j.jexc != 0):
             return 0
-        l_className = jr_newString1(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_classNameOf(j, l_anyType)), jgetf_COLON(j, CommonSeps__s_getInstance_0(j))), l_hexString)))
+        l_className = jr_newString1(j, jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_getName_0(j, jr_classOfObject(j, l_anyType))), jgetf_COLON(j, CommonSeps__s_getInstance_0(j))), l_hexString)))
         if (j.jexc != 0):
             return 0
     var l_message: Int64 = jm_get_4__hSSSO__xString_String_String_Any(j, LogUtil__uget_logFormatUtil(j, this), l_className, l_functionName, l_specialMessage, l_exception)

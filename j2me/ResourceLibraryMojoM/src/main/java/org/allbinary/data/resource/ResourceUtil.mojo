@@ -54,9 +54,9 @@ def ResourceUtil__m_setLoadingPaths_2__pSS(mut j: JS, var this: Int64, var p_pat
     if (j.jexc != 0):
         return 0
     return 0
-def ResourceUtil__m_setClassLoader_1__pO(mut j: JS, var this: Int64, var p_classLoader: Int64) -> Int64:
+def ResourceUtil__m_setClassLoader_1__pO__xClassLoader(mut j: JS, var this: Int64, var p_classLoader: Int64) -> Int64:
     var l_classLoader: Int64 = p_classLoader
-    _ = jm_putF_3__hSOS(j, ResourceUtil__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Resource Loader: ")), jr_classNameOf(j, l_classLoader))), this, jr_str(j, "setClassLoader"))
+    _ = jm_putF_3__hSOS(j, ResourceUtil__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Resource Loader: ")), jm_getName_0(j, jr_classOfObject(j, l_classLoader)))), this, jr_str(j, "setClassLoader"))
     if (j.jexc != 0):
         return 0
     _ = ResourceUtil__sset_classLoader(j, l_classLoader)
@@ -87,7 +87,7 @@ def ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(mut j: JS, var this: Int64
     var l_resourcePath: Int64 = jm_substring_1__hI(j, l_resource, ji(j, (l_index + l_startIndex)))
     if (j.jexc != 0):
         return 0
-    var l_inputStream: Int64 = jm_getResourceAsStream_1__hS(j, jr_classNameOf(j, l_resource), l_resourcePath)
+    var l_inputStream: Int64 = jm_getResourceAsStream_1__hS(j, jr_classOfObject(j, l_resource), l_resourcePath)
     if (j.jexc != 0):
         return 0
     if (l_inputStream != 0):
@@ -104,7 +104,7 @@ def ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(mut j: JS, var this: Int64
     if (l_inputStream != 0):
         return l_inputStream
     return l_inputStream
-def ResourceUtil__m_addResource_2__pSO(mut j: JS, var this: Int64, var p_resource: Int64, var p_value: Int64) -> Int64:
+def ResourceUtil__m_addResource_2__pSO__xString_Integer(mut j: JS, var this: Int64, var p_resource: Int64, var p_value: Int64) -> Int64:
     var l_resource: Int64 = p_resource
     var l_value: Int64 = p_value
     return 0

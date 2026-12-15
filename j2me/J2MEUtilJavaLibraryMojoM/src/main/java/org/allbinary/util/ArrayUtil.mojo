@@ -37,11 +37,11 @@ def ArrayUtil__new_0(mut j: JS) -> Int64:
 def ArrayUtil__s_getInstance_0(mut j: JS) -> Int64:
     _ = ArrayUtil__clinit(j)
     return ArrayUtil__sget_instance(j)
-def ArrayUtil__m_copyOf_2__pAI(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
+def ArrayUtil__m_copyOf_2__pAI__xAnyA_int(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
-    return jm_copyOfType_3__hAIU(j, this, l_original, l_newLength, jr_classNameOf(j, l_original))
-def ArrayUtil__m_copyOfType_3__pAIO(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64, var p_newType: Int64) -> Int64:
+    return jm_copyOfType_3__hAIU(j, this, l_original, l_newLength, jr_classOfObject(j, l_original))
+def ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64, var p_newType: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
     var l_newType: Int64 = p_newType
@@ -52,7 +52,7 @@ def ArrayUtil__m_copyOfType_3__pAIO(mut j: JS, var this: Int64, var p_original: 
     if (j.jexc != 0):
         return 0
     return l_copy
-def ArrayUtil__m_copyOfbyte_2__pAI(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
+def ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
     var l_copy: Int64 = jr_newArray(j, l_newLength)
@@ -62,7 +62,7 @@ def ArrayUtil__m_copyOfbyte_2__pAI(mut j: JS, var this: Int64, var p_original: I
     if (j.jexc != 0):
         return 0
     return l_copy
-def ArrayUtil__m_copyOfshort_2__pAI(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
+def ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
     var l_copy: Int64 = jr_newArray(j, l_newLength)
@@ -72,7 +72,7 @@ def ArrayUtil__m_copyOfshort_2__pAI(mut j: JS, var this: Int64, var p_original: 
     if (j.jexc != 0):
         return 0
     return l_copy
-def ArrayUtil__m_copyOfint_2__pAI(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
+def ArrayUtil__m_copyOfint_2__pAI__xintA_int(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
     var l_copy: Int64 = jr_newArray(j, l_newLength)
@@ -82,7 +82,7 @@ def ArrayUtil__m_copyOfint_2__pAI(mut j: JS, var this: Int64, var p_original: In
     if (j.jexc != 0):
         return 0
     return l_copy
-def ArrayUtil__m_copyOflong_2__pAI(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
+def ArrayUtil__m_copyOflong_2__pAI__xlongA_int(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
     var l_copy: Int64 = jr_newArray(j, l_newLength)
@@ -92,7 +92,7 @@ def ArrayUtil__m_copyOflong_2__pAI(mut j: JS, var this: Int64, var p_original: I
     if (j.jexc != 0):
         return 0
     return l_copy
-def ArrayUtil__m_copyOfchar_2__pAI(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
+def ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
     var l_copy: Int64 = jr_newArray(j, l_newLength)
@@ -102,7 +102,7 @@ def ArrayUtil__m_copyOfchar_2__pAI(mut j: JS, var this: Int64, var p_original: I
     if (j.jexc != 0):
         return 0
     return l_copy
-def ArrayUtil__m_copyOffloat_2__pAI(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
+def ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
     var l_copy: Int64 = jr_newArray(j, l_newLength)
@@ -112,7 +112,7 @@ def ArrayUtil__m_copyOffloat_2__pAI(mut j: JS, var this: Int64, var p_original: 
     if (j.jexc != 0):
         return 0
     return l_copy
-def ArrayUtil__m_copyOfdouble_2__pAI(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
+def ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
     var l_copy: Int64 = jr_newArray(j, l_newLength)
@@ -122,7 +122,7 @@ def ArrayUtil__m_copyOfdouble_2__pAI(mut j: JS, var this: Int64, var p_original:
     if (j.jexc != 0):
         return 0
     return l_copy
-def ArrayUtil__m_copyOfboolean_2__pAI(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
+def ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(mut j: JS, var this: Int64, var p_original: Int64, var p_newLength: Int64) -> Int64:
     var l_original: Int64 = p_original
     var l_newLength: Int64 = p_newLength
     var l_copy: Int64 = jr_newArray(j, l_newLength)
@@ -132,18 +132,18 @@ def ArrayUtil__m_copyOfboolean_2__pAI(mut j: JS, var this: Int64, var p_original
     if (j.jexc != 0):
         return 0
     return l_copy
-def ArrayUtil__m_reverse_1__pA(mut j: JS, var this: Int64, var p_intArray: Int64) -> Int64:
+def ArrayUtil__m_reverse_1__pA__xintA(mut j: JS, var this: Int64, var p_intArray: Int64) -> Int64:
     var l_intArray: Int64 = p_intArray
     var l_length: Int64 = ji(j, (jr_alen(j, l_intArray) - 1))
     var l_temp: Int64 = 0
     var l_size: Int64 = jidiv(j, l_length, 2)
     if True:
         var l_index: Int64 = 0
-        var jfirst_N70021: Bool = True
+        var jfirst_N68923: Bool = True
         while True:
-            if (not jfirst_N70021):
+            if (not jfirst_N68923):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N70021 = False
+            jfirst_N68923 = False
             if (not (l_index <= l_size)):
                 break
             l_temp = jr_aget(j, l_intArray, l_index)
@@ -158,7 +158,7 @@ def ArrayUtil__m_reverse_1__pA(mut j: JS, var this: Int64, var p_intArray: Int64
     if (j.jexc != 0):
         return 0
     return 0
-def ArrayUtil__m_flip_3__pAII(mut j: JS, var this: Int64, var p_intArray: Int64, var p_width: Int64, var p_height: Int64) -> Int64:
+def ArrayUtil__m_flip_3__pAII__xintA_int_int(mut j: JS, var this: Int64, var p_intArray: Int64, var p_width: Int64, var p_height: Int64) -> Int64:
     var l_intArray: Int64 = p_intArray
     var l_width: Int64 = p_width
     var l_height: Int64 = p_height
@@ -168,20 +168,20 @@ def ArrayUtil__m_flip_3__pAII(mut j: JS, var this: Int64, var p_intArray: Int64,
     var l_rowIndex: Int64 = 0
     if True:
         var l_y: Int64 = 0
-        var jfirst_N70424: Bool = True
+        var jfirst_N69326: Bool = True
         while True:
-            if (not jfirst_N70424):
+            if (not jfirst_N69326):
                 l_y = ji(j, (l_y + 1))
-            jfirst_N70424 = False
+            jfirst_N69326 = False
             if (not (l_y <= jidiv(j, l_length, 2))):
                 break
             if True:
                 var l_x: Int64 = 0
-                var jfirst_N70432: Bool = True
+                var jfirst_N69334: Bool = True
                 while True:
-                    if (not jfirst_N70432):
+                    if (not jfirst_N69334):
                         l_x = ji(j, (l_x + 1))
-                    jfirst_N70432 = False
+                    jfirst_N69334 = False
                     if (not (l_x < l_width)):
                         break
                     l_rowIndex = (ji(j, ((ji(j, (l_length - l_y))) * l_width)))
@@ -200,7 +200,7 @@ def ArrayUtil__m_flip_3__pAII(mut j: JS, var this: Int64, var p_intArray: Int64,
     if (j.jexc != 0):
         return 0
     return 0
-def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(mut j: JS, var this: Int64, var p_twoDimensionalIntArray: Int64) -> Int64:
+def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(mut j: JS, var this: Int64, var p_twoDimensionalIntArray: Int64) -> Int64:
     var l_twoDimensionalIntArray: Int64 = p_twoDimensionalIntArray
     var l_stringBuffer: Int64 = StringMaker__new_0(j)
     if (j.jexc != 0):
@@ -214,11 +214,11 @@ def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(mut j: JS, var this: Int64
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N71144: Bool = True
+        var jfirst_N70046: Bool = True
         while True:
-            if (not jfirst_N71144):
+            if (not jfirst_N70046):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N71144 = False
+            jfirst_N70046 = False
             if (not (l_index < l_endIndex)):
                 break
             _ = jm_append_1__hS(j, l_stringBuffer, jgetf_BRACE_OPEN(j, l_commonSeps))
@@ -226,11 +226,11 @@ def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(mut j: JS, var this: Int64
                 break
             if True:
                 var l_index2: Int64 = 0
-                var jfirst_N71191: Bool = True
+                var jfirst_N70093: Bool = True
                 while True:
-                    if (not jfirst_N71191):
+                    if (not jfirst_N70093):
                         l_index2 = ji(j, (l_index2 + 1))
-                    jfirst_N71191 = False
+                    jfirst_N70093 = False
                     if (not (l_index2 < l_endIndex2)):
                         break
                     _ = jm_appendint_1__hU(j, l_stringBuffer, ji(j, jr_aget(j, jr_aget(j, l_twoDimensionalIntArray, l_index), l_index2)))
@@ -250,7 +250,7 @@ def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(mut j: JS, var this: Int64
     if (j.jexc != 0):
         return 0
     return jm_toString_0(j, l_stringBuffer)
-def ArrayUtil__m_toStringFromObjectArray_1__pA(mut j: JS, var this: Int64, var p_objectArray: Int64) -> Int64:
+def ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(mut j: JS, var this: Int64, var p_objectArray: Int64) -> Int64:
     var l_objectArray: Int64 = p_objectArray
     var l_stringBuffer: Int64 = StringMaker__new_0(j)
     if (j.jexc != 0):
@@ -260,11 +260,11 @@ def ArrayUtil__m_toStringFromObjectArray_1__pA(mut j: JS, var this: Int64, var p
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N71693: Bool = True
+        var jfirst_N70595: Bool = True
         while True:
-            if (not jfirst_N71693):
+            if (not jfirst_N70595):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N71693 = False
+            jfirst_N70595 = False
             if (not (l_index < jr_alen(j, l_objectArray))):
                 break
             _ = jm_append_1__hS(j, l_stringBuffer, jm_toString_1__hO(j, StringUtil__s_getInstance_0(j), jr_aget(j, l_objectArray, l_index)))
@@ -276,7 +276,7 @@ def ArrayUtil__m_toStringFromObjectArray_1__pA(mut j: JS, var this: Int64, var p
     if (j.jexc != 0):
         return 0
     return jm_toString_0(j, l_stringBuffer)
-def ArrayUtil__m_toStringFromByteArray_1__pA(mut j: JS, var this: Int64, var p_byteArray: Int64) -> Int64:
+def ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(mut j: JS, var this: Int64, var p_byteArray: Int64) -> Int64:
     var l_byteArray: Int64 = p_byteArray
     var l_stringBuffer: Int64 = StringMaker__new_0(j)
     if (j.jexc != 0):
@@ -286,11 +286,11 @@ def ArrayUtil__m_toStringFromByteArray_1__pA(mut j: JS, var this: Int64, var p_b
         return 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N72073: Bool = True
+        var jfirst_N70975: Bool = True
         while True:
-            if (not jfirst_N72073):
+            if (not jfirst_N70975):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N72073 = False
+            jfirst_N70975 = False
             if (not (l_index < jr_alen(j, l_byteArray))):
                 break
             _ = jm_appendbyte_1__hI(j, l_stringBuffer, jr_aget(j, l_byteArray, l_index))

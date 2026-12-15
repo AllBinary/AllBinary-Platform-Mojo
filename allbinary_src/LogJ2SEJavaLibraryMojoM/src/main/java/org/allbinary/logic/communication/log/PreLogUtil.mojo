@@ -49,8 +49,8 @@ def PreLogUtil__s_putOE_4__pSOSO(mut j: JS, var p_specialMessage: Int64, var p_a
     var l_className: Int64 = jgetf_EMPTY(j, CommonStrings__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
-    if (jr_classNameOf(j, l_anyType) != 0):
-        l_className = jr_newString1(j, jr_classNameOf(j, l_anyType))
+    if (jm_getName_0(j, jr_classOfObject(j, l_anyType)) != 0):
+        l_className = jr_newString1(j, jm_getName_0(j, jr_classOfObject(j, l_anyType)))
         if (j.jexc != 0):
             return 0
     var l_message: Int64 = jm_get_4__hSSSO__xString_String_String_Any(j, LogFormatUtil__s_getInstance_0(j), l_className, l_functionName, l_specialMessage, l_exception)

@@ -32,5 +32,5 @@ def BaseTouchInput__new_0(mut j: JS) -> Int64:
 def BaseTouchInput__m_getList_0(mut j: JS, var this: Int64) -> Int64:
     return jm_getImmutableInstance_0(j, BaseTouchInput__uget_basicArrayListUtil(j, this))
 def BaseTouchInput__m_toString_0(mut j: JS, var this: Int64) -> Int64:
-    return jr_classNameOf(j, this)
+    return jm_getName_0(j, jr_classOfObject(j, this))
 

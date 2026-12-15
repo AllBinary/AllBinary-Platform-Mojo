@@ -43,14 +43,14 @@ def AllBinaryLayer__init_3(mut j: JS, var this: Int64, var p_name: Int64, var p_
         return 0
     _ = AllBinaryLayer__initFields(j, this)
     var l_localName: Int64 = 0
-    l_localName = jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), l_name), jgetf_COLON(j, CommonSeps__s_getInstance_0(j))), Integer__s_toHexString_1__hI(j, jm_hashCode_1__hO(j, TsUtil__s_getInstance_0(j), this))))
+    l_localName = jm_toString_0(j, jm_append_1__hU(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), l_name), jgetf_COLON(j, CommonSeps__s_getInstance_0(j))), Integer__s_toHexString_1__hI(j, jm_hashCode_1__hO(j, TsUtil__s_getInstance_0(j), this))))
     if (j.jexc != 0):
         return 0
     _ = AllBinaryLayer__uset_name(j, this, l_localName)
     var l_point: Int64 = jm_getPoint_0(j, l_rectangle)
     if (j.jexc != 0):
         return 0
-    _ = jm_setPosition_3__hIII(j, this, jm_getX_0(j, l_point), jm_getY_0(j, l_point), jm_getZ_0(j, l_point))
+    _ = jm_setPosition_3__hUUU(j, this, jm_getX_0(j, l_point), jm_getY_0(j, l_point), jm_getZ_0(j, l_point))
     if (j.jexc != 0):
         return 0
     _ = jm_setHalfWidth_1__hI(j, this, (jishr(j, jm_getWidth_0(j, this), 1)))
@@ -105,16 +105,16 @@ def AllBinaryLayer__m_setVisible_1__pZ(mut j: JS, var this: Int64, var p_visible
     return 0
 def AllBinaryLayer__m_isVisible_0(mut j: JS, var this: Int64) -> Int64:
     return Layer__m_isVisible_0(j, this)
-def AllBinaryLayer__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
+def AllBinaryLayer__m_paint_1__pO__xGraphics(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     _ = Layer__m_paint_1__hO__xGraphics(j, this, l_graphics)
     if (j.jexc != 0):
         return 0
     return 0
-def AllBinaryLayer__m_onChangeEvent_1__pO(mut j: JS, var this: Int64, var p_layerManagerEvent: Int64) -> Int64:
+def AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(mut j: JS, var this: Int64, var p_layerManagerEvent: Int64) -> Int64:
     var l_layerManagerEvent: Int64 = p_layerManagerEvent
     return 0
-def AllBinaryLayer__m_paintThreed_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
+def AllBinaryLayer__m_paintThreed_1__pO__xGraphics(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     return 0
 def AllBinaryLayer__m_getX2_0(mut j: JS, var this: Int64) -> Int64:
@@ -141,7 +141,7 @@ def AllBinaryLayer__m_getHalfDepth_0(mut j: JS, var this: Int64) -> Int64:
     return jidiv(j, ji(j, jm_getDepth_0(j, this)), 2)
 def AllBinaryLayer__m_getViewPosition_0(mut j: JS, var this: Int64) -> Int64:
     return AllBinaryLayer__uget_viewPosition(j, this)
-def AllBinaryLayer__m_setViewPosition_1__pO(mut j: JS, var this: Int64, var p_viewPosition: Int64) -> Int64:
+def AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(mut j: JS, var this: Int64, var p_viewPosition: Int64) -> Int64:
     var l_viewPosition: Int64 = p_viewPosition
     _ = AllBinaryLayer__uset_viewPosition(j, this, l_viewPosition)
     return 0
@@ -161,7 +161,7 @@ def AllBinaryLayer__m_getType_0(mut j: JS, var this: Int64) -> Int64:
     return (-1)
 def AllBinaryLayer__m_getMultiPlayerType_0(mut j: JS, var this: Int64) -> Int64:
     return (-1)
-def AllBinaryLayer__m_toStringAppend_1__pO(mut j: JS, var this: Int64, var p_stringBuffer: Int64) -> Int64:
+def AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(mut j: JS, var this: Int64, var p_stringBuffer: Int64) -> Int64:
     var l_stringBuffer: Int64 = p_stringBuffer
     var l_commonSeps: Int64 = CommonSeps__s_getInstance_0(j)
     if (j.jexc != 0):
@@ -178,7 +178,7 @@ def AllBinaryLayer__m_toStringAppend_1__pO(mut j: JS, var this: Int64, var p_str
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_COLON(j, l_commonSeps))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1(j, l_stringBuffer, jr_strOf(j, AllBinaryLayer__sget_TYPE(j)))
+    _ = jm_append_1__hS(j, l_stringBuffer, AllBinaryLayer__sget_TYPE(j))
     if (j.jexc != 0):
         return 0
     _ = jm_appendint_1__hI(j, l_stringBuffer, jm_getType_0(j, this))
@@ -187,7 +187,7 @@ def AllBinaryLayer__m_toStringAppend_1__pO(mut j: JS, var this: Int64, var p_str
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_SPACE(j, l_commonSeps))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jgetf_X_LABEL(j, l_positionStrings))
+    _ = jm_append_1__hU(j, l_stringBuffer, jgetf_X_LABEL(j, l_positionStrings))
     if (j.jexc != 0):
         return 0
     _ = jm_appendint_1__hI(j, l_stringBuffer, jm_getXP_0(j, this))
@@ -196,7 +196,7 @@ def AllBinaryLayer__m_toStringAppend_1__pO(mut j: JS, var this: Int64, var p_str
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_SPACE(j, l_commonSeps))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jgetf_Y_LABEL(j, l_positionStrings))
+    _ = jm_append_1__hU(j, l_stringBuffer, jgetf_Y_LABEL(j, l_positionStrings))
     if (j.jexc != 0):
         return 0
     _ = jm_appendint_1__hI(j, l_stringBuffer, jm_getYP_0(j, this))
@@ -205,7 +205,7 @@ def AllBinaryLayer__m_toStringAppend_1__pO(mut j: JS, var this: Int64, var p_str
     _ = jm_append_1__hS(j, l_stringBuffer, jgetf_SPACE(j, l_commonSeps))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, jgetf_Z_LABEL(j, l_positionStrings))
+    _ = jm_append_1__hU(j, l_stringBuffer, jgetf_Z_LABEL(j, l_positionStrings))
     if (j.jexc != 0):
         return 0
     _ = jm_appendint_1__hI(j, l_stringBuffer, jm_getZP_0(j, this))

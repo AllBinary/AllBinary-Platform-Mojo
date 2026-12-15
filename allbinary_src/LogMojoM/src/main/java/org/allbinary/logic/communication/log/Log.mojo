@@ -46,7 +46,7 @@ def Log__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     var l_className: Int64 = jgetf_EMPTY(j, CommonStrings__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
-    var l_clazz: Int64 = jr_classNameOf(j, Log__uget_anyType(j, this))
+    var l_clazz: Int64 = jr_classOfObject(j, Log__uget_anyType(j, this))
     if (j.jexc != 0):
         return 0
     if (jm_getName_0(j, l_clazz) != 0):

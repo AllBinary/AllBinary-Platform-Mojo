@@ -33,11 +33,11 @@ def AnimationFrameToImageUtil__new_0(mut j: JS) -> Int64:
 def AnimationFrameToImageUtil__s_getInstance_0(mut j: JS) -> Int64:
     _ = AnimationFrameToImageUtil__clinit(j)
     return AnimationFrameToImageUtil__sget_instance(j)
-def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(mut j: JS, var this: Int64, var p_width: Int64, var p_height: Int64, var p_animationInterface: Int64) -> Int64:
+def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(mut j: JS, var this: Int64, var p_width: Int64, var p_height: Int64, var p_animationInterface: Int64) -> Int64:
     var l_width: Int64 = p_width
     var l_height: Int64 = p_height
     var l_animationInterface: Int64 = p_animationInterface
-    var l_image: Int64 = jm_get_3__hSII(j, GameFeatureImageCacheFactory__s_getInstance_0(j), jr_classNameOf(j, AnimationFrameToImageUtil__sget_instance(j)), (jishr(j, (ji(j, (l_width * 3))), 1)), (jishr(j, (ji(j, (l_height * 3))), 1)))
+    var l_image: Int64 = jm_get_3__hSII(j, GameFeatureImageCacheFactory__s_getInstance_0(j), jm_getName_0(j, jr_classOfObject(j, AnimationFrameToImageUtil__sget_instance(j))), (jishr(j, (ji(j, (l_width * 3))), 1)), (jishr(j, (ji(j, (l_height * 3))), 1)))
     if (j.jexc != 0):
         return 0
     var l_graphics: Int64 = jm_getGraphics_0(j, l_image)
@@ -55,11 +55,11 @@ def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(mut j: JS, var thi
     if (j.jexc != 0):
         return 0
     return l_image
-def AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(mut j: JS, var this: Int64, var p_width: Int64, var p_height: Int64, var p_animationInterface: Int64) -> Int64:
+def AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(mut j: JS, var this: Int64, var p_width: Int64, var p_height: Int64, var p_animationInterface: Int64) -> Int64:
     var l_width: Int64 = p_width
     var l_height: Int64 = p_height
     var l_animationInterface: Int64 = p_animationInterface
-    var l_image: Int64 = jm_get_3__hSII(j, GameFeatureImageCacheFactory__s_getInstance_0(j), jr_classNameOf(j, AnimationFrameToImageUtil__sget_instance(j)), l_width, l_height)
+    var l_image: Int64 = jm_get_3__hSII(j, GameFeatureImageCacheFactory__s_getInstance_0(j), jm_getName_0(j, jr_classOfObject(j, AnimationFrameToImageUtil__sget_instance(j))), l_width, l_height)
     if (j.jexc != 0):
         return 0
     var l_graphics: Int64 = jm_getGraphics_0(j, l_image)

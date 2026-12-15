@@ -35,7 +35,7 @@ def ArcedMultiBeamWeaponPart__new_7(mut j: JS, var p_animationInterface: Int64, 
     if (j.jexc != 0):
         return 0
     return this
-def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(mut j: JS, var this: Int64, var p_allbinaryLayerManager: Int64, var p_angle: Int64, var p_otherAngle: Int64, var p_weaponProperties: Int64, var p_scoreableInterface: Int64) -> Int64:
+def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(mut j: JS, var this: Int64, var p_allbinaryLayerManager: Int64, var p_angle: Int64, var p_otherAngle: Int64, var p_weaponProperties: Int64, var p_scoreableInterface: Int64) -> Int64:
     var l_allbinaryLayerManager: Int64 = p_allbinaryLayerManager
     var l_angle: Int64 = p_angle
     var l_otherAngle: Int64 = p_otherAngle
@@ -47,17 +47,17 @@ def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(mut j: JS, var this: Int6
     var l_weaponLayer: Int64 = 0
     if True:
         var l_index: Int64 = 0
-        var jfirst_N73862: Bool = True
+        var jfirst_N68501: Bool = True
         while True:
-            if (not jfirst_N73862):
+            if (not jfirst_N68501):
                 l_index = ji(j, (l_index + 1))
-            jfirst_N73862 = False
+            jfirst_N68501 = False
             if (not (l_index < ArcedMultiBeamWeaponPart__uget_total(j, this))):
                 break
             l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(j, ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(j, this), jm_getOwnerLayerInterface_0(j, this), jm_getX_0(j, ArcedMultiBeamWeaponPart__uget_relativeRelationship(j, this)), jm_getY_0(j, ArcedMultiBeamWeaponPart__uget_relativeRelationship(j, this)), 0, (ji(j, (l_minAngle + l_increment))), l_otherAngle, l_weaponProperties, l_scoreableInterface)
             if (j.jexc != 0):
                 break
-            _ = jm_append_1(j, l_allbinaryLayerManager, jr_strOf(j, l_weaponLayer))
+            _ = jm_append_1__hO__xWeaponLayer(j, l_allbinaryLayerManager, l_weaponLayer)
             if (j.jexc != 0):
                 break
             l_next = ji(j, (l_next + l_increment))

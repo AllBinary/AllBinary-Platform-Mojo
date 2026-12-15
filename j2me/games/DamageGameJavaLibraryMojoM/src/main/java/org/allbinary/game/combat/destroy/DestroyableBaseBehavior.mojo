@@ -34,7 +34,7 @@ def DestroyableBaseBehavior__s_getInstance_0(mut j: JS) -> Int64:
     _ = DestroyableBaseBehavior__clinit(j)
     return DestroyableBaseBehavior__sget_instance(j)
 def DestroyableBaseBehavior__m_getName_0(mut j: JS, var this: Int64) -> Int64:
-    return jr_classNameOf(j, this)
+    return jm_getName_0(j, jr_classOfObject(j, this))
 def DestroyableBaseBehavior__m_isDestroyed_0(mut j: JS, var this: Int64) -> Int64:
     _ = jthrow(j, Exception__new_1(j, jgetf_NOT_IMPLEMENTED(j, CommonStrings__s_getInstance_0(j))))
     if (j.jexc != 0):

@@ -57,7 +57,7 @@ def BasicAI__new_2(mut j: JS, var p_ownerLayerInterface: Int64, var p_gameInput:
     if (j.jexc != 0):
         return 0
     return this
-def BasicAI__m_processAI_1__pO(mut j: JS, var this: Int64, var p_allBinaryLayerManager: Int64) -> Int64:
+def BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(mut j: JS, var this: Int64, var p_allBinaryLayerManager: Int64) -> Int64:
     var l_allBinaryLayerManager: Int64 = p_allBinaryLayerManager
     _ = jthrow(j, Exception__new_1(j, jgetf_NOT_IMPLEMENTED(j, BasicAI__uget_commonStrings(j, this))))
     if (j.jexc != 0):
@@ -81,7 +81,7 @@ def BasicAI__m_getOwnerLayerInterface_0(mut j: JS, var this: Int64) -> Int64:
 def BasicAI__m_getGameInput_0(mut j: JS, var this: Int64) -> Int64:
     return BasicAI__uget_gameInput(j, this)
 def BasicAI__m_getName_0(mut j: JS, var this: Int64) -> Int64:
-    return jr_classNameOf(j, this)
+    return jm_getName_0(j, jr_classOfObject(j, this))
 def BasicAI__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     var l_stringBuffer: Int64 = StringMaker__new_0(j)
     if (j.jexc != 0):
@@ -95,7 +95,7 @@ def BasicAI__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_append_1__hS(j, l_stringBuffer, jr_str(j, " LastKey: "))
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1__hS(j, l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(j, jm_getLastKey_0(j, this)))
+    _ = jm_append_1__hU(j, l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(j, jm_getLastKey_0(j, this)))
     if (j.jexc != 0):
         return 0
     return jm_toString_0(j, l_stringBuffer)

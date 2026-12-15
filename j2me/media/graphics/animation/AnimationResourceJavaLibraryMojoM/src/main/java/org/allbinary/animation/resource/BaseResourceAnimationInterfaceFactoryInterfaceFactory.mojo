@@ -51,11 +51,11 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(mut j: J
     if (j.jexc != 0):
         return 0
     return 0
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(mut j: JS, var this: Int64, var p_imageCache: Int64, var p_level: Int64) -> Int64:
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(mut j: JS, var this: Int64, var p_imageCache: Int64, var p_level: Int64) -> Int64:
     var l_imageCache: Int64 = p_imageCache
     var l_level: Int64 = p_level
     return 0
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(mut j: JS, var this: Int64, var p_resource: Int64, var p_animationInterfaceFactoryInterface: Int64) -> Int64:
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(mut j: JS, var this: Int64, var p_resource: Int64, var p_animationInterfaceFactoryInterface: Int64) -> Int64:
     var l_resource: Int64 = p_resource
     var l_animationInterfaceFactoryInterface: Int64 = p_animationInterfaceFactoryInterface
     if jt(j, jm_containsKey_1__hO__xAny(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(j, this), l_resource)):
@@ -82,7 +82,7 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS(
     if (l_rectangleCanBeNull == 0):
         return RectangleFactory__sget_SINGLETON(j)
     return l_rectangleCanBeNull
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(mut j: JS, var this: Int64, var p_resource: Int64, var p_rectangle: Int64) -> Int64:
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(mut j: JS, var this: Int64, var p_resource: Int64, var p_rectangle: Int64) -> Int64:
     var l_resource: Int64 = p_resource
     var l_rectangle: Int64 = p_rectangle
     _ = jm_put_2__hSO__xString_Rectangle(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(j, this), l_resource, l_rectangle)
@@ -100,10 +100,10 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOf
     else:
         return RectangleFactory__sget_ARRAY_OF_ARRAYS(j)
     return 0
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(mut j: JS, var this: Int64, var p_resource: Int64, var p_rectangleArrayOfArrays: Int64) -> Int64:
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(mut j: JS, var this: Int64, var p_resource: Int64, var p_rectangleArrayOfArrays: Int64) -> Int64:
     var l_resource: Int64 = p_resource
     var l_rectangleArrayOfArrays: Int64 = p_rectangleArrayOfArrays
-    _ = jm_put_2__hSA(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(j, this), l_resource, l_rectangleArrayOfArrays)
+    _ = jm_put_2__hSA__xString_RectangleAA(j, BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(j, this), l_resource, l_rectangleArrayOfArrays)
     if (j.jexc != 0):
         return 0
     return 0
@@ -120,7 +120,7 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__p
         return 0
     return 0
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(mut j: JS, var this: Int64) -> Int64:
-    return jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_classNameOf(j, this)), jgetf_SEMICOLON(j, CommonSeps__s_getInstance_0(j))), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(j, this)))
+    return jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jm_getName_0(j, jr_classOfObject(j, this))), jgetf_SEMICOLON(j, CommonSeps__s_getInstance_0(j))), jgetf_SPACE(j, CommonSeps__s_getInstance_0(j))), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(j, this)))
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(mut j: JS, var this: Int64) -> Int64:
     return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(j, this)
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleHashtable_0(mut j: JS, var this: Int64) -> Int64:

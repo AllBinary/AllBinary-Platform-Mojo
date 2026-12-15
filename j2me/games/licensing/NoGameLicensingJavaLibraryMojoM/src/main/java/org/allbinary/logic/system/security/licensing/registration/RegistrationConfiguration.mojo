@@ -46,7 +46,7 @@ def RegistrationConfiguration__m_read_0(mut j: JS, var this: Int64) -> Int64:
 def RegistrationConfiguration__m_write_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def RegistrationConfiguration__m_toString_0(mut j: JS, var this: Int64) -> Int64:
-    return jm_toString_0(j, jm_append_1(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Registration Code: ")), jr_strOf(j, jm_getRegistrationCode_0(j, this))))
+    return jm_toString_0(j, jm_append_1__hO(j, jm_append_1__hS(j, StringMaker__new_0(j), jr_str(j, "Registration Code: ")), jm_getRegistrationCode_0(j, this)))
 def RegistrationConfiguration__m_setRegistrationCode_1__pS(mut j: JS, var this: Int64, var p_registrationCode: Int64) -> Int64:
     var l_registrationCode: Int64 = p_registrationCode
     _ = RegistrationConfiguration__uset_registrationCode(j, this, l_registrationCode)

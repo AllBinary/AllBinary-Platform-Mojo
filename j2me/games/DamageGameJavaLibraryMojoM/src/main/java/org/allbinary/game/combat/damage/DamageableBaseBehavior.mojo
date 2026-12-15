@@ -34,7 +34,7 @@ def DamageableBaseBehavior__s_getInstance_0(mut j: JS) -> Int64:
     _ = DamageableBaseBehavior__clinit(j)
     return DamageableBaseBehavior__sget_instance(j)
 def DamageableBaseBehavior__m_getName_0(mut j: JS, var this: Int64) -> Int64:
-    return jr_classNameOf(j, this)
+    return jm_getName_0(j, jr_classOfObject(j, this))
 def DamageableBaseBehavior__m_damage_2__pII(mut j: JS, var this: Int64, var p_damage: Int64, var p_damageType: Int64) -> Int64:
     var l_damage: Int64 = p_damage
     var l_damageType: Int64 = p_damageType

@@ -55,7 +55,7 @@ def SoftwareInformation__m_toString_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_append_1__hS(j, l_stringBuffer, l_VERSION)
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1(j, l_stringBuffer, jr_strOf(j, jm_getVersion_0(j, this)))
+    _ = jm_append_1__hO(j, l_stringBuffer, jm_getVersion_0(j, this))
     if (j.jexc != 0):
         return 0
     return jm_toString_0(j, l_stringBuffer)

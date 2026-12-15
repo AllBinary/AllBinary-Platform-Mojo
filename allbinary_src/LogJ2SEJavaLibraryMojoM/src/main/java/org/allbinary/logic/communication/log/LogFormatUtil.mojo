@@ -74,7 +74,7 @@ def LogFormatUtil__new_0(mut j: JS) -> Int64:
     if (j.jexc != 0):
         return 0
     return this
-def LogFormatUtil__m_get_4__pSSSO(mut j: JS, var this: Int64, var p_className: Int64, var p_functionName: Int64, var p_specialMessage: Int64, var p_exception: Int64) -> Int64:
+def LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(mut j: JS, var this: Int64, var p_className: Int64, var p_functionName: Int64, var p_specialMessage: Int64, var p_exception: Int64) -> Int64:
     var l_className: Int64 = p_className
     var l_functionName: Int64 = p_functionName
     var l_specialMessage: Int64 = p_specialMessage
@@ -82,7 +82,7 @@ def LogFormatUtil__m_get_4__pSSSO(mut j: JS, var this: Int64, var p_className: I
     var l_stringBuffer: Int64 = jm_getF_2__hSS(j, this, l_className, l_functionName)
     if (j.jexc != 0):
         return 0
-    _ = jm_append_1(j, l_stringBuffer, jr_strOf(j, jm_getO_1__hO__xAny(j, this, l_exception)))
+    _ = jm_append_1__hO(j, l_stringBuffer, jm_getO_1__hO__xAny(j, this, l_exception))
     if (j.jexc != 0):
         return 0
     _ = jm_append_1__hS(j, l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(j, this))
@@ -137,7 +137,7 @@ def LogFormatUtil__m_getF_2__pSS(mut j: JS, var this: Int64, var p_className: In
     if (j.jexc != 0):
         return 0
     return l_stringBuffer
-def LogFormatUtil__m_getO_1__pO(mut j: JS, var this: Int64, var p_exception: Int64) -> Int64:
+def LogFormatUtil__m_getO_1__pO__xAny(mut j: JS, var this: Int64, var p_exception: Int64) -> Int64:
     var l_exception: Int64 = p_exception
     if (l_exception != jgetf_NULL_OBJECT(j, LogFormatUtil__uget_nullUtil(j, this))):
         var l_stringBuffer: Int64 = StringMaker__new_0(j)
@@ -156,7 +156,7 @@ def LogFormatUtil__m_getO_1__pO(mut j: JS, var this: Int64, var p_exception: Int
         if (j.jexc != 0):
             return 0
         if (l_exception != jgetf_NULL_OBJECT(j, LogFormatUtil__uget_nullUtil(j, this))):
-            _ = jm_append_1__hS(j, l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(j, LogFormatUtil__uget_exceptionUtil(j, this), l_exception))
+            _ = jm_append_1__hU(j, l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(j, LogFormatUtil__uget_exceptionUtil(j, this), l_exception))
             if (j.jexc != 0):
                 return 0
         else:

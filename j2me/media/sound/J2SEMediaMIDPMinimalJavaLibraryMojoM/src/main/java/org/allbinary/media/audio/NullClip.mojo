@@ -30,13 +30,13 @@ def NullClip__new_0(mut j: JS) -> Int64:
     if (j.jexc != 0):
         return 0
     return this
-def NullClip__m_open_4__pOAII(mut j: JS, var this: Int64, var p_format: Int64, var p_data: Int64, var p_offset: Int64, var p_bufferSize: Int64) -> Int64:
+def NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(mut j: JS, var this: Int64, var p_format: Int64, var p_data: Int64, var p_offset: Int64, var p_bufferSize: Int64) -> Int64:
     var l_format: Int64 = p_format
     var l_data: Int64 = p_data
     var l_offset: Int64 = p_offset
     var l_bufferSize: Int64 = p_bufferSize
     return 0
-def NullClip__m_open_1__pO(mut j: JS, var this: Int64, var p_stream: Int64) -> Int64:
+def NullClip__m_open_1__pO__xAudioInputStream(mut j: JS, var this: Int64, var p_stream: Int64) -> Int64:
     var l_stream: Int64 = p_stream
     return 0
 def NullClip__m_getFrameLength_0(mut j: JS, var this: Int64) -> Int64:
@@ -83,7 +83,7 @@ def NullClip__m_getMicrosecondPosition_0(mut j: JS, var this: Int64) -> Int64:
 def NullClip__m_getLevel_0(mut j: JS, var this: Int64) -> Int64:
     return jd(j, 0.0)
 def NullClip__m_getLineInfo_0(mut j: JS, var this: Int64) -> Int64:
-    return Info__new_2(j, jr_classNameOf(j, this), NullAudioFormat__sget_NULL_AUDIO_FORMAT(j))
+    return Info__new_2(j, jr_classOfObject(j, this), NullAudioFormat__sget_NULL_AUDIO_FORMAT(j))
 def NullClip__m_open_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def NullClip__m_close_0(mut j: JS, var this: Int64) -> Int64:
@@ -92,16 +92,16 @@ def NullClip__m_isOpen_0(mut j: JS, var this: Int64) -> Int64:
     return 0
 def NullClip__m_getControls_0(mut j: JS, var this: Int64) -> Int64:
     return jr_newArray(j, 0)
-def NullClip__m_isControlSupported_1__pO(mut j: JS, var this: Int64, var p_control: Int64) -> Int64:
+def NullClip__m_isControlSupported_1__pO__xType(mut j: JS, var this: Int64, var p_control: Int64) -> Int64:
     var l_control: Int64 = p_control
     return 0
-def NullClip__m_getControl_1__pO(mut j: JS, var this: Int64, var p_control: Int64) -> Int64:
+def NullClip__m_getControl_1__pO__xType(mut j: JS, var this: Int64, var p_control: Int64) -> Int64:
     var l_control: Int64 = p_control
     return NullClip__sget_NULL_CONTROL(j)
-def NullClip__m_addLineListener_1__pO(mut j: JS, var this: Int64, var p_listener: Int64) -> Int64:
+def NullClip__m_addLineListener_1__pO__xLineListener(mut j: JS, var this: Int64, var p_listener: Int64) -> Int64:
     var l_listener: Int64 = p_listener
     return 0
-def NullClip__m_removeLineListener_1__pO(mut j: JS, var this: Int64, var p_listener: Int64) -> Int64:
+def NullClip__m_removeLineListener_1__pO__xLineListener(mut j: JS, var this: Int64, var p_listener: Int64) -> Int64:
     var l_listener: Int64 = p_listener
     return 0
 
