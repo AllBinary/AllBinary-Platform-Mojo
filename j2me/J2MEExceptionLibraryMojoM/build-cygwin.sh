@@ -30,7 +30,8 @@
 #   what the static initializers reach: built and run as above) + check parts jpart_1.mojo .. jpart_P.mojo (every other kept
 #   function with its body, stubs of what it calls, P in jpart.count); the WSL half builds every part first, a failing part
 #   fails the module.
-# mojo build and the program run in WSL (wsl.exe -d Ubuntu-26.04, mojo_wsl_check.sh); the generator runs here (Windows Java).
+# mojo build and the program run in WSL (wsl.exe -d Ubuntu-26.04, mojo_wsl_check.sh; since s4 on the remote PC fudd1 through
+# mojo_wsl_remote.sh, MOJO_WSL_HOST=local for this computer's WSL); the generator runs here (Windows Java).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -54,6 +55,12 @@ generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/ma
 wsl_check="${MOJO_WSL_CHECK:-/mnt/g/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/mojo/mojo_wsl_check.sh}"
 wsl="/cygdrive/c/Windows/System32/wsl.exe"
 distribution="${MOJO_WSL_DISTRIBUTION:-Ubuntu-26.04}"
+# Mojo integration s4 (2026-12-15): WSL runs on the remote Windows PC fudd1. MOJO_WSL_HOST (default fudd1) selects the transport
+# of the same WSL call: mojo_wsl_remote.sh (MOJO_WSL_REMOTE overrides) copies the WSL half and the inputs there with scp, runs
+# the call there through ssh + wsl.exe and copies mojo.log and run.out back, with the remote exit status (a lost connection
+# fails); MOJO_WSL_HOST=local runs this computer's wsl.exe as before
+wsl_host="${MOJO_WSL_HOST:-fudd1}"
+wsl_remote="$(cygpath -u "${MOJO_WSL_REMOTE:-G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/mojo/mojo_wsl_remote.sh}")"
 
 if [ ! -d "$source_dir" ]; then
     echo "No Mojo sources: $source_dir"
@@ -167,8 +174,13 @@ if [ -n "${MOJO_COMPILE_TIMEOUT:-}" ]; then
 fi
 # The run output the WSL half copies back (emptied first: an old one never counts)
 : > "$object_dir/run.out"
-timeout -k 30 "${MOJO_WSL_TIMEOUT:-1500}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
-status=$?
+if [ "$wsl_host" = "local" ]; then
+    timeout -k 30 "${MOJO_WSL_TIMEOUT:-1500}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
+    status=$?
+else
+    timeout -k 30 "${MOJO_WSL_TIMEOUT:-1500}" bash "$wsl_remote" "$distribution" "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
+    status=$?
+fi
 tr -d '\000' < "$object_dir/wsl.out" | tr -d '\r' | grep -v -i -E 'hyper-v|mirrored|dns tunn|^wsl:|Falling back to NAT'
 errors=0
 if [ "$status" != "0" ]; then
