@@ -2,11 +2,20 @@
 # jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 # jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 var CommandCurrentSelectionForm__sinit: Int64 = 0
+var CommandCurrentSelectionForm__sv_BUTTON_GAP: Int64 = 0
+def CommandCurrentSelectionForm__sget_BUTTON_GAP(mut j: JS) -> Int64:
+    _ = CommandCurrentSelectionForm__clinit(j)
+    return j.CommandCurrentSelectionForm__sv_BUTTON_GAP
+def CommandCurrentSelectionForm__sset_BUTTON_GAP(mut j: JS, var v: Int64) -> Int64:
+    _ = CommandCurrentSelectionForm__clinit(j)
+    j.CommandCurrentSelectionForm__sv_BUTTON_GAP = v
+    return v
 def CommandCurrentSelectionForm__clinit(mut j: JS) -> Int64:
     if (j.CommandCurrentSelectionForm__sinit != 0):
         return 0
     j.CommandCurrentSelectionForm__sinit = 1
     _ = ScrollCurrentSelectionForm__clinit(j)
+    j.CommandCurrentSelectionForm__sv_BUTTON_GAP = 3
     return 0
 def CommandCurrentSelectionForm__initFields(mut j: JS, var this: Int64) -> Int64:
     _ = CommandCurrentSelectionForm__uset_selectedAnimationArray(j, this, jr_newArray(j, 16))
@@ -16,6 +25,24 @@ def CommandCurrentSelectionForm__initFields(mut j: JS, var this: Int64) -> Int64
     if (j.jexc != 0):
         return 0
     return 0
+def CommandCurrentSelectionForm__m_centeredLeft_1__pI(mut j: JS, var this: Int64, var p_width: Int64) -> Int64:
+    var l_width: Int64 = p_width
+    return jidiv(j, (ji(j, (jm_getMaxX_0(j, CommandCurrentSelectionForm__uget_rectangle(j, this)) - l_width))), 2)
+def CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(mut j: JS, var this: Int64, var p_index: Int64, var p_item: Int64, var p_dx: Int64, var p_dy: Int64) -> Int64:
+    var l_index: Int64 = p_index
+    var l_item: Int64 = p_item
+    var l_dx: Int64 = p_dx
+    var l_dy: Int64 = p_dy
+    var l_buttonWidth: Int64 = ji(j, (ji(j, (jm_getMinimumWidth_0(j, l_item) + CommandCurrentSelectionForm__uget_border(j, this))) - CommandCurrentSelectionForm__sget_BUTTON_GAP(j)))
+    if (j.jexc != 0):
+        return 0
+    return ji(j, (ji(j, (ji(j, (jm_centeredLeft_1__hI(j, this, l_buttonWidth) - l_dx)) + CommandCurrentSelectionForm__uget_halfBorder(j, this))) + CommandCurrentSelectionForm__sget_BUTTON_GAP(j)))
+def CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(mut j: JS, var this: Int64, var p_index: Int64, var p_item: Int64, var p_dx: Int64, var p_dy: Int64) -> Int64:
+    var l_index: Int64 = p_index
+    var l_item: Int64 = p_item
+    var l_dx: Int64 = p_dx
+    var l_dy: Int64 = p_dy
+    return jm_centeredLeft_1__hU(j, this, ji(j, (jm_getMinimumWidth_0(j, l_item) + CommandCurrentSelectionForm__uget_border(j, this))))
 def CommandCurrentSelectionForm__init_6(mut j: JS, var this: Int64, var p_title: Int64, var p_items: Int64, var p_border: Int64, var p_moveForSmallScreen: Int64, var p_backgroundBasicColor: Int64, var p_foregroundBasicColor: Int64) -> Int64:
     var l_title: Int64 = p_title
     var l_items: Int64 = p_items
@@ -30,7 +57,7 @@ def CommandCurrentSelectionForm__init_6(mut j: JS, var this: Int64, var p_title:
     _ = jm_initAnimations_0(j, this)
     if (j.jexc != 0):
         return 0
-    _ = jm_addAll_1__hA(j, this, l_items)
+    _ = jm_addAll_1__hA__xABCustomItemA(j, this, l_items)
     if (j.jexc != 0):
         return 0
     return 0
@@ -41,7 +68,7 @@ def CommandCurrentSelectionForm__new_6(mut j: JS, var p_title: Int64, var p_item
     if (j.jexc != 0):
         return 0
     return this
-def CommandCurrentSelectionForm__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     _ = jm_updateAll_2__hOU(j, this, l_graphics, jm_getAllitems_0(j, this))
     if (j.jexc != 0):
@@ -56,9 +83,9 @@ def CommandCurrentSelectionForm__m_initAnimations_0(mut j: JS, var this: Int64) 
         return 0
     if True:
         var l_index: Int64 = jr_alen(j, CommandCurrentSelectionForm__uget_selectedAnimationArray(j, this))
-        var jfirst_N75437: Bool = True
+        var jfirst_N78812: Bool = True
         while True:
-            jfirst_N75437 = False
+            jfirst_N78812 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             _ = jr_aset(j, CommandCurrentSelectionForm__uget_selectedAnimationArray(j, this), l_index, l_nullAnimation)
@@ -68,9 +95,9 @@ def CommandCurrentSelectionForm__m_initAnimations_0(mut j: JS, var this: Int64) 
         return 0
     if True:
         var l_index_d1: Int64 = jr_alen(j, CommandCurrentSelectionForm__uget_unSelectedAnimationArray(j, this))
-        var jfirst_N75551: Bool = True
+        var jfirst_N78926: Bool = True
         while True:
-            jfirst_N75551 = False
+            jfirst_N78926 = False
             if (not (jr_predec(l_index_d1) >= 0)):
                 break
             _ = jr_aset(j, CommandCurrentSelectionForm__uget_unSelectedAnimationArray(j, this), l_index_d1, l_nullAnimation)
@@ -79,22 +106,22 @@ def CommandCurrentSelectionForm__m_initAnimations_0(mut j: JS, var this: Int64) 
     if (j.jexc != 0):
         return 0
     return 0
-def CommandCurrentSelectionForm__m_addAll_1__pA(mut j: JS, var this: Int64, var p_items: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(mut j: JS, var this: Int64, var p_items: Int64) -> Int64:
     var l_items: Int64 = p_items
     if True:
         var l_index: Int64 = jr_alen(j, l_items)
-        var jfirst_N75690: Bool = True
+        var jfirst_N79065: Bool = True
         while True:
-            jfirst_N75690 = False
+            jfirst_N79065 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
-            _ = jm_addAt_2__hIO(j, this, l_index, jr_aget(j, l_items, l_index))
+            _ = jm_addAt_2__hIO__xint_ABCustomItem(j, this, l_index, jr_aget(j, l_items, l_index))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
         return 0
     return 0
-def CommandCurrentSelectionForm__m_addAt_2__pIO(mut j: JS, var this: Int64, var p_index: Int64, var p_item: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(mut j: JS, var this: Int64, var p_index: Int64, var p_item: Int64) -> Int64:
     var l_index: Int64 = p_index
     var l_item: Int64 = p_item
     var l_basicColorFactory: Int64 = BasicColorFactory__s_getInstance_0(j)
@@ -108,7 +135,7 @@ def CommandCurrentSelectionForm__m_addAt_2__pIO(mut j: JS, var this: Int64, var 
     var l_height: Int64 = jm_getMinimumHeight_0(j, l_item)
     if (j.jexc != 0):
         return 0
-    var l_adjustedBorder: Int64 = 3
+    var l_adjustedBorder: Int64 = CommandCurrentSelectionForm__sget_BUTTON_GAP(j)
     var l_offset: Int64 = ji(j, (0 - (ji(j, (CommandCurrentSelectionForm__uget_halfBorder(j, this) + l_adjustedBorder)))))
     var l_rectWidth: Int64 = ji(j, (ji(j, (l_width + CommandCurrentSelectionForm__uget_border(j, this))) - l_adjustedBorder))
     var l_rectHeight: Int64 = ji(j, (ji(j, (l_height + CommandCurrentSelectionForm__uget_border(j, this))) - l_adjustedBorder))
@@ -130,26 +157,26 @@ def CommandCurrentSelectionForm__m_addAt_2__pIO(mut j: JS, var this: Int64, var 
         if (j.jexc != 0):
             return 0
     return 0
-def CommandCurrentSelectionForm__m_updateAll_2__pOA(mut j: JS, var this: Int64, var p_graphics: Int64, var p_items: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(mut j: JS, var this: Int64, var p_graphics: Int64, var p_items: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     var l_items: Int64 = p_items
     if True:
         var l_index: Int64 = jr_alen(j, l_items)
-        var jfirst_N76875: Bool = True
+        var jfirst_N80262: Bool = True
         while True:
-            jfirst_N76875 = False
+            jfirst_N80262 = False
             if (not (jr_predec(l_index) >= 0)):
                 break
             _ = jm_preMeasurement_1__hO__xGraphics(j, jr_aget(j, l_items, l_index), l_graphics)
             if (j.jexc != 0):
                 break
-            _ = jm_updateAt_2__hIO(j, this, l_index, jr_aget(j, l_items, l_index))
+            _ = jm_updateAt_2__hIO__xint_ABCustomItem(j, this, l_index, jr_aget(j, l_items, l_index))
             if (j.jexc != 0):
                 break
     if (j.jexc != 0):
         return 0
     return 0
-def CommandCurrentSelectionForm__m_updateAt_2__pIO(mut j: JS, var this: Int64, var p_index: Int64, var p_item: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(mut j: JS, var this: Int64, var p_index: Int64, var p_item: Int64) -> Int64:
     var l_index: Int64 = p_index
     var l_item: Int64 = p_item
     var l_basicColorFactory: Int64 = BasicColorFactory__s_getInstance_0(j)
@@ -163,7 +190,7 @@ def CommandCurrentSelectionForm__m_updateAt_2__pIO(mut j: JS, var this: Int64, v
     var l_height: Int64 = jm_getMinimumHeight_0(j, l_item)
     if (j.jexc != 0):
         return 0
-    var l_adjustedBorder: Int64 = 3
+    var l_adjustedBorder: Int64 = CommandCurrentSelectionForm__sget_BUTTON_GAP(j)
     var l_offset: Int64 = ji(j, (0 - (ji(j, (CommandCurrentSelectionForm__uget_halfBorder(j, this) + l_adjustedBorder)))))
     var l_rectWidth: Int64 = ji(j, (ji(j, (l_width + CommandCurrentSelectionForm__uget_border(j, this))) - l_adjustedBorder))
     var l_rectHeight: Int64 = ji(j, (ji(j, (l_height + CommandCurrentSelectionForm__uget_border(j, this))) - l_adjustedBorder))
@@ -253,7 +280,7 @@ def CommandCurrentSelectionForm__m_getSelectedCommand_0(mut j: JS, var this: Int
     if (j.jexc != 0):
         return 0
     return jm_getCommand_0(j, l_commandTextItem)
-def CommandCurrentSelectionForm__m_append_1__pO(mut j: JS, var this: Int64, var p_item: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem(mut j: JS, var this: Int64, var p_item: Int64) -> Int64:
     var l_item: Int64 = p_item
     var l_result: Int64 = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(j, this, l_item)
     if (j.jexc != 0):
@@ -276,21 +303,21 @@ def CommandCurrentSelectionForm__m_deleteAll_0(mut j: JS, var this: Int64) -> In
     if (j.jexc != 0):
         return 0
     return 0
-def CommandCurrentSelectionForm__m_insert_2__pIO(mut j: JS, var this: Int64, var p_itemNum: Int64, var p_item: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem(mut j: JS, var this: Int64, var p_itemNum: Int64, var p_item: Int64) -> Int64:
     var l_itemNum: Int64 = p_itemNum
     var l_item: Int64 = p_item
     _ = ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(j, this, l_itemNum, l_item)
     if (j.jexc != 0):
         return 0
     return 0
-def CommandCurrentSelectionForm__m_set_2__pIO(mut j: JS, var this: Int64, var p_itemNum: Int64, var p_item: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem(mut j: JS, var this: Int64, var p_itemNum: Int64, var p_item: Int64) -> Int64:
     var l_itemNum: Int64 = p_itemNum
     var l_item: Int64 = p_item
     _ = ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(j, this, l_itemNum, l_item)
     if (j.jexc != 0):
         return 0
     return 0
-def CommandCurrentSelectionForm__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_paint_1__pO__xGraphics(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     _ = jm_process_1__hO__xGraphics(j, CommandCurrentSelectionForm__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):
@@ -299,7 +326,7 @@ def CommandCurrentSelectionForm__m_paint_1__pO(mut j: JS, var this: Int64, var p
     if (j.jexc != 0):
         return 0
     return 0
-def CommandCurrentSelectionForm__m_paintItem_5__pOIOII(mut j: JS, var this: Int64, var p_graphics: Int64, var p_index: Int64, var p_item: Int64, var p_x: Int64, var p_y: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(mut j: JS, var this: Int64, var p_graphics: Int64, var p_index: Int64, var p_item: Int64, var p_x: Int64, var p_y: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     var l_index: Int64 = p_index
     var l_item: Int64 = p_item
@@ -309,7 +336,7 @@ def CommandCurrentSelectionForm__m_paintItem_5__pOIOII(mut j: JS, var this: Int6
     if (j.jexc != 0):
         return 0
     return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(j, this, l_graphics, l_index, l_item, l_x, l_y)
-def CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(mut j: JS, var this: Int64, var p_graphics: Int64, var p_index: Int64, var p_item: Int64, var p_x: Int64, var p_y: Int64) -> Int64:
+def CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(mut j: JS, var this: Int64, var p_graphics: Int64, var p_index: Int64, var p_item: Int64, var p_x: Int64, var p_y: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     var l_index: Int64 = p_index
     var l_item: Int64 = p_item

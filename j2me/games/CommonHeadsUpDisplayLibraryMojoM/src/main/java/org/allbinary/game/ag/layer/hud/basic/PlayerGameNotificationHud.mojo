@@ -78,7 +78,7 @@ def PlayerGameNotificationHud__new_4(mut j: JS, var p_location: Int64, var p_dir
     if (j.jexc != 0):
         return 0
     return this
-def PlayerGameNotificationHud__m_updateMeasurement_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
+def PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     while True:
         _ = GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(j, this, l_graphics)
@@ -125,7 +125,7 @@ def PlayerGameNotificationHud__m_getPoint_2__pII(mut j: JS, var this: Int64, var
     if (j.jexc != 0):
         return 0
     return PlayerGameNotificationHud__uget_point(j, this)
-def PlayerGameNotificationHud__m_add_4__pSOOO(mut j: JS, var this: Int64, var p_string: Int64, var p_seconds: Int64, var p_basicColor: Int64, var p_permanent: Int64) -> Int64:
+def PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(mut j: JS, var this: Int64, var p_string: Int64, var p_seconds: Int64, var p_basicColor: Int64, var p_permanent: Int64) -> Int64:
     var l_string: Int64 = p_string
     var l_seconds: Int64 = p_seconds
     var l_basicColor: Int64 = p_basicColor
@@ -172,6 +172,7 @@ def PlayerGameNotificationHud__m_setAndRemove_0(mut j: JS, var this: Int64) -> I
     if (j.jexc != 0):
         return 0
     _ = PlayerGameNotificationHud__uset_processor(j, this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(j, this))
+    _ = PlayerGameNotificationHud__uset_myFontProcessor(j, this, PlayerGameNotificationHud__uget_updateMyFontProcessor(j, this))
     return 0
 def PlayerGameNotificationHud__m_setAndRemoveProcess_0(mut j: JS, var this: Int64) -> Int64:
     _ = jm_setX_1__hI(j, this, jishr(j, (ji(j, (jm_getLastWidth_0(j, PlayerGameNotificationHud__uget_displayInfo(j, this)) - PlayerGameNotificationHud__uget_width(j, this)))), 1))
@@ -204,6 +205,7 @@ def PlayerGameNotificationHud__m_setNextUnremoveable_0(mut j: JS, var this: Int6
     if (j.jexc != 0):
         return 0
     _ = PlayerGameNotificationHud__uset_processor(j, this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(j, this))
+    _ = PlayerGameNotificationHud__uset_myFontProcessor(j, this, PlayerGameNotificationHud__uget_updateMyFontProcessor(j, this))
     return 0
 def PlayerGameNotificationHud__m_setNextUnremoveableProcess_0(mut j: JS, var this: Int64) -> Int64:
     var l_index: Int64 = jm_getIndex_0(j, PlayerGameNotificationHud__uget_circularIndexUtil(j, this))
@@ -239,7 +241,7 @@ def PlayerGameNotificationHud__m_clear_0(mut j: JS, var this: Int64) -> Int64:
     if (j.jexc != 0):
         return 0
     return 0
-def PlayerGameNotificationHud__m_paint_1__pO(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
+def PlayerGameNotificationHud__m_paint_1__pO__xGraphics(mut j: JS, var this: Int64, var p_graphics: Int64) -> Int64:
     var l_graphics: Int64 = p_graphics
     _ = jm_process_1__hO__xGraphics(j, PlayerGameNotificationHud__uget_myFontProcessor(j, this), l_graphics)
     if (j.jexc != 0):

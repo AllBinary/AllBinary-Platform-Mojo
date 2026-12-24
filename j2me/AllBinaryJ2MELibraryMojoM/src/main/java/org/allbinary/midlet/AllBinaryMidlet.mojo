@@ -63,7 +63,7 @@ def AllBinaryMidlet__new_0(mut j: JS) -> Int64:
     if (j.jexc != 0):
         return 0
     return this
-def AllBinaryMidlet__m_setDisplay_1__pO(mut j: JS, var this: Int64, var p_newDisplay: Int64) -> Int64:
+def AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(mut j: JS, var this: Int64, var p_newDisplay: Int64) -> Int64:
     var l_newDisplay: Int64 = p_newDisplay
     var l_title: Int64 = jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j))
     if (j.jexc != 0):
@@ -72,6 +72,10 @@ def AllBinaryMidlet__m_setDisplay_1__pO(mut j: JS, var this: Int64, var p_newDis
         l_title = jm_getTitle_0(j, l_newDisplay)
         if (j.jexc != 0):
             return 0
+        if (l_title == 0):
+            l_title = jgetf_EMPTY_STRING(j, StringUtil__s_getInstance_0(j))
+            if (j.jexc != 0):
+                return 0
         _ = jm_putF_3__hSOS(j, AllBinaryMidlet__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), AllBinaryMidlet__uget_SETTING_(j, this)), l_title), AllBinaryMidlet__uget__DISPLAY_(j, this)), jm_toString_1__hO__xDisplayable(j, StringUtil__s_getInstance_0(j), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(j, this))
         if (j.jexc != 0):
             return 0
@@ -129,7 +133,7 @@ def AllBinaryMidlet__m_destroyApp_1__pZ(mut j: JS, var this: Int64, var p_uncond
     if (j.jexc != 0):
         return 0
     return 0
-def AllBinaryMidlet__m_setStartStateHashtable_1__pO(mut j: JS, var this: Int64, var p_hashtable: Int64) -> Int64:
+def AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(mut j: JS, var this: Int64, var p_hashtable: Int64) -> Int64:
     var l_hashtable: Int64 = p_hashtable
     _ = jm_putF_3__hSOS(j, AllBinaryMidlet__uget_logUtil(j, this), jm_toString_0(j, jm_append_1__hS(j, jm_append_1__hS(j, StringMaker__new_0(j), jgetf_START_LABEL(j, CommonLabels__s_getInstance_0(j))), jm_toString_1__hO__xABHashtable(j, StringUtil__s_getInstance_0(j), l_hashtable))), this, jr_str(j, "setStartStateHashtable"))
     if (j.jexc != 0):
@@ -146,7 +150,7 @@ def AllBinaryMidlet__m_getCurrentStateHashtable_0(mut j: JS, var this: Int64) ->
     if (j.jexc != 0):
         return 0
     return jgetf_NULL_TABLE(j, StdUtil__s_getInstance_0(j))
-def AllBinaryMidlet__m_commandAction_2__pOO(mut j: JS, var this: Int64, var p_command: Int64, var p_displayable: Int64) -> Int64:
+def AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(mut j: JS, var this: Int64, var p_command: Int64, var p_displayable: Int64) -> Int64:
     var l_command: Int64 = p_command
     var l_displayable: Int64 = p_displayable
     return 0

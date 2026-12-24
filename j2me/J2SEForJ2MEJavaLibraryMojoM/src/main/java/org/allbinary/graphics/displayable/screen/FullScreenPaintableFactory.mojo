@@ -18,7 +18,7 @@ def FullScreenPaintableFactory__clinit(mut j: JS) -> Int64:
     j.FullScreenPaintableFactory__sv_instance = FullScreenPaintableFactory__new_0(j)
     return 0
 def FullScreenPaintableFactory__initFields(mut j: JS, var this: Int64) -> Int64:
-    _ = FullScreenPaintableFactory__uset_paintable(j, this, NullPaintable__s_getInstance_0(j))
+    _ = FullScreenPaintableFactory__uset_paintable(j, this, FullScreenPaintable__s_getInstance_0(j))
     if (j.jexc != 0):
         return 0
     return 0

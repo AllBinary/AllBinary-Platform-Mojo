@@ -111,7 +111,7 @@ def OpenGLCapabilities__m_isInitialized_0(mut j: JS, var this: Int64) -> Int64:
     return OpenGLCapabilities__uget_initialized(j, this)
 def OpenGLCapabilities__m_requireInitialization_0(mut j: JS, var this: Int64) -> Int64:
     return 0
-def OpenGLCapabilities__m_initCapabilities_1__pO(mut j: JS, var this: Int64, var p_gl: Int64) -> Int64:
+def OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(mut j: JS, var this: Int64, var p_gl: Int64) -> Int64:
     var l_gl: Int64 = p_gl
     var l_METHOD_NAME: Int64 = jr_str(j, "initGLCapabilities")
     while True:
@@ -131,7 +131,10 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(mut j: JS, var this: Int64, var
         if (j.jexc != 0):
             break
         var l_GL_SHADING_LANGUAGE_VERSION: Int64 = 35724
-        _ = OpenGLCapabilities__uset_glShaderVersionString(j, this, jm_glGetString_1__hI(j, l_gl, l_GL_SHADING_LANGUAGE_VERSION))
+        var l_fixedES: Int64 = jb(j, ((OpenGLCapabilities__uget_glVersionString(j, this) != 0) and ((jt(j, jm_startsWith_1__hS(j, OpenGLCapabilities__uget_glVersionString(j, this), jr_str(j, "OpenGL ES-CM 1."))) or jt(j, jm_startsWith_1__hS(j, OpenGLCapabilities__uget_glVersionString(j, this), jr_str(j, "OpenGL ES-CL 1.")))) or jt(j, jm_startsWith_1__hS(j, OpenGLCapabilities__uget_glVersionString(j, this), jr_str(j, "OpenGL ES 1."))))))
+        if (j.jexc != 0):
+            break
+        _ = OpenGLCapabilities__uset_glShaderVersionString(j, this, (0 if jt(j, l_fixedES) else jm_glGetString_1__hI(j, l_gl, l_GL_SHADING_LANGUAGE_VERSION)))
         if (j.jexc != 0):
             break
         if (OpenGLCapabilities__uget_glShaderVersionString(j, this) == 0):
@@ -193,6 +196,14 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(mut j: JS, var this: Int64, var
             _ = OpenGLCapabilities__uset_glVersion(j, this, OpenGLCapabilities__uget_VERSION_1_0(j, this))
         elif (jm_indexOf_1__hS(j, OpenGLCapabilities__uget_glVersionString(j, this), jr_str(j, " 1.1")) >= 0):
             _ = OpenGLCapabilities__uset_glVersion(j, this, OpenGLCapabilities__uget_VERSION_1_1(j, this))
+        elif jt(j, jm_startsWith_1__hS(j, OpenGLCapabilities__uget_glVersionString(j, this), jr_str(j, "OpenGL ES 2.0"))):
+            _ = OpenGLCapabilities__uset_glVersion(j, this, OpenGLCapabilities__uget_VERSION_2_0(j, this))
+        elif jt(j, jm_startsWith_1__hS(j, OpenGLCapabilities__uget_glVersionString(j, this), jr_str(j, "OpenGL ES 3.0"))):
+            _ = OpenGLCapabilities__uset_glVersion(j, this, OpenGLCapabilities__uget_VERSION_3_0(j, this))
+        elif jt(j, jm_startsWith_1__hS(j, OpenGLCapabilities__uget_glVersionString(j, this), jr_str(j, "OpenGL ES 3.1"))):
+            _ = OpenGLCapabilities__uset_glVersion(j, this, OpenGLCapabilities__uget_VERSION_3_1(j, this))
+        elif jt(j, jm_startsWith_1__hS(j, OpenGLCapabilities__uget_glVersionString(j, this), jr_str(j, "OpenGL ES 3.2"))):
+            _ = OpenGLCapabilities__uset_glVersion(j, this, OpenGLCapabilities__uget_VERSION_3_2(j, this))
         else:
             _ = OpenGLCapabilities__uset_glVersion(j, this, OpenGLCapabilities__uget_VERSION_UNK(j, this))
         if jisa(j, jclass(j, l_gl), jcid_GL11):
@@ -256,7 +267,7 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(mut j: JS, var this: Int64, var
         var l_maxTextureSizeArray: Int64 = jr_newArray(j, 1)
         if (j.jexc != 0):
             break
-        _ = jm_glGetIntegerv_3__hIAI(j, l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(j), l_maxTextureSizeArray, 0)
+        _ = jm_glGetIntegerv_3__hIAI__xint_intA_int(j, l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(j), l_maxTextureSizeArray, 0)
         if (j.jexc != 0):
             break
         _ = OpenGLCapabilities__uset_maxTextureSize(j, this, jr_aget(j, l_maxTextureSizeArray, 0))
@@ -276,7 +287,7 @@ def OpenGLCapabilities__m_initCapabilities_1__pO(mut j: JS, var this: Int64, var
     if (j.jexc != 0):
         return 0
     return 0
-def OpenGLCapabilities__m_isExtension_1__pO(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
+def OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(mut j: JS, var this: Int64, var p_gameFeature: Int64) -> Int64:
     var l_gameFeature: Int64 = p_gameFeature
     var l_index: Int64 = jm_indexOf_1__hS(j, OpenGLCapabilities__uget_glExtensions(j, this), jm_getName_0(j, l_gameFeature))
     if (j.jexc != 0):
@@ -412,11 +423,11 @@ def OpenGLCapabilities__m_toString_0(mut j: JS, var this: Int64) -> Int64:
             break
         if True:
             var l_index: Int64 = 0
-            var jfirst_N80327: Bool = True
+            var jfirst_N77966: Bool = True
             while True:
-                if (not jfirst_N80327):
+                if (not jfirst_N77966):
                     l_index = ji(j, (l_index + 1))
-                jfirst_N80327 = False
+                jfirst_N77966 = False
                 if (not (l_index < l_size)):
                     break
                 _ = jm_append_1__hS(j, l_stringBuffer, jgetf_NEW_LINE(j, l_commonSeps))
